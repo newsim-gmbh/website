@@ -204,8 +204,8 @@ export const mainNav: NavItem[] = [
 ];
 
 export const proofPoints: { value: string; suffix?: string; label: string }[] = [
-  { value: "30+", label: "Kooperationspartner unter Vertrag" },
-  { value: "200+", label: "Tarife im White-Label-Portfolio" },
+  { value: "38+", label: "Kooperationspartner unter Vertrag" },
+  { value: "350+", label: "Tarife im White-Label-Portfolio" },
   { value: "5–500", suffix: "GB", label: "Datenpakete, Allnetflat & SMS-Flat" },
   { value: "4–6", suffix: "Wochen", label: "bis zum kommerziellen Launch" },
 ];
@@ -215,7 +215,7 @@ export const proofPoints: { value: string; suffix?: string; label: string }[] = 
 export const trustBar: { icon: IconName; text: string }[] = [
   { icon: "shield", text: "Diensteanbieter gemäß TKG" },
   { icon: "wifi", text: "MVNO im Netz der Telefónica" },
-  { icon: "link", text: "30+ Kooperationspartner unter Vertrag" },
+  { icon: "link", text: "38+ Kooperationspartner unter Vertrag" },
 ];
 
 export const hero = {
@@ -495,7 +495,7 @@ export const capabilities = {
   title: "Sie liefern Marke und Vertrieb – newSIM übernimmt den Rest.",
   items: [
     { title: "Netz", body: "MVNO im Netz der Telefónica, LTE/5G, bundesweite Abdeckung.", icon: "wifi" as const },
-    { title: "Tarife", body: "200+ Tarife im White-Label-Portfolio, 5–500 GB, Allnetflat & SMS-Flat.", icon: "tariff" as const },
+    { title: "Tarife", body: "350+ Tarife im White-Label-Portfolio, 5–500 GB, Allnetflat & SMS-Flat.", icon: "tariff" as const },
     { title: "Billing", body: "Rating & Billing inkl. der CDR, Rufnummern-Verwaltung.", icon: "invoice" as const },
     { title: "SIM / eSIM", body: "SIM-Karten-Verwaltung und Endkundenlogistik & Retourenmanagement.", icon: "simCard" as const },
     { title: "MNP", body: "Rufnummernportierung und Aktivierungsprozesse End-to-End.", icon: "portability" as const },
@@ -556,7 +556,7 @@ export const businessAreas = {
 
 export const socialProof = {
   eyebrow: "Referenzen",
-  title: "30+ White-Label-Partner unter Vertrag",
+  title: "38+ White-Label-Partner unter Vertrag",
   body: "Stadtwerke, regionale ISPs, Mobilfunkhändler, Energieversorger und etablierte Carrier vertrauen auf die Telnology®-Plattform — jeder vermarktet seinen eigenen Brand.",
   logos: [
     { name: "4YOU", file: "4YOU.png" },

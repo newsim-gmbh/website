@@ -178,8 +178,8 @@ export const mainNav: typeof de.mainNav = [
 ];
 
 export const proofPoints: typeof de.proofPoints = [
-  { value: "30+", label: "Partners under contract" },
-  { value: "200+", label: "Plans in the white-label portfolio" },
+  { value: "38+", label: "Partners under contract" },
+  { value: "350+", label: "Plans in the white-label portfolio" },
   { value: "5–500", suffix: "GB", label: "Data plans, unlimited calls & SMS" },
   { value: "4–6", suffix: "weeks", label: "to commercial launch" },
 ];
@@ -187,7 +187,7 @@ export const proofPoints: typeof de.proofPoints = [
 export const trustBar: typeof de.trustBar = [
   { icon: "shield", text: "Licensed under German telecom law (TKG)" },
   { icon: "wifi", text: "MVNO on the Telefónica network" },
-  { icon: "link", text: "30+ partners under contract" },
+  { icon: "link", text: "38+ partners under contract" },
 ];
 
 export const hero: typeof de.hero = {
@@ -437,7 +437,7 @@ export const capabilities: typeof de.capabilities = {
   title: "You provide the brand and sales — newSIM handles the rest.",
   items: [
     { title: "Network", body: "MVNO on the Telefónica network, LTE/5G, nationwide coverage.", icon: "wifi" },
-    { title: "Tariffs", body: "200+ plans in the white-label portfolio, 5–500 GB, unlimited calls & SMS.", icon: "tariff" },
+    { title: "Tariffs", body: "350+ plans in the white-label portfolio, 5–500 GB, unlimited calls & SMS.", icon: "tariff" },
     { title: "Billing", body: "Rating & billing including CDRs, number management.", icon: "invoice" },
     { title: "SIM / eSIM", body: "SIM card management and end-customer logistics & returns management.", icon: "simCard" },
     { title: "MNP", body: "Number portability and end-to-end activation processes.", icon: "portability" },
@@ -497,7 +497,7 @@ export const businessAreas: typeof de.businessAreas = {
 };
 export const socialProof: typeof de.socialProof = {
   eyebrow: "References",
-  title: "30+ white-label partners under contract",
+  title: "38+ white-label partners under contract",
   body: "Utilities, regional ISPs, mobile retailers, energy providers, and established carriers rely on the Telnology® platform — each marketing their own brand.",
   logos: de.socialProof.logos,
 };

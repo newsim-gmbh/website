@@ -25,7 +25,7 @@ const heroChecklist = ["Kostenlos und unverbindlich", "Ergebnis als Entwurf für
 const steps = [
   { n: 1, title: "Modell", text: "Branded Reseller oder White Label wählen." },
   { n: 2, title: "Marke", text: "Logo hochladen, Farben und Namen festlegen." },
-  { n: 3, title: "Tarife", text: "Aus über 250 Tarif-Kombinationen wählen." },
+  { n: 3, title: "Tarife", text: "Aus über 350 Tarif-Kombinationen wählen." },
   { n: 4, title: "Preise", text: "Endkundenpreise selbst festlegen." },
   { n: 5, title: "Ergebnis", text: "Ihre Marke im Entwurf – mit Ertragsrechnung." },
 ];
