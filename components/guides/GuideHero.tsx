@@ -32,26 +32,36 @@ export function GuideHero({
     .toUpperCase();
 
   return (
-    <section className="relative overflow-hidden bg-dark pt-32 pb-14 text-white sm:pt-36 sm:pb-16">
+    <section className="relative bg-dark pt-32 pb-14 text-white sm:pt-36 sm:pb-16">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0"
+        className="pointer-events-none absolute inset-0 overflow-hidden"
         style={{
           backgroundImage: "radial-gradient(600px circle at 15% 10%, rgba(148,184,233,0.25), transparent 60%)",
         }}
       />
       <Container className="relative">
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-white/50">
-          <Link href="/" className="hover:text-white/80">
-            Start
-          </Link>
-          <span aria-hidden>/</span>
-          <Link href="/guides" className="hover:text-white/80">
-            Guides
-          </Link>
-          <span aria-hidden>/</span>
-          <span className="text-white/70">{title}</span>
-        </nav>
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+          <nav aria-label="Breadcrumb" className="flex min-w-0 items-center gap-2 text-xs text-white/50">
+            <Link href="/" className="shrink-0 hover:text-white/80">
+              Start
+            </Link>
+            <span aria-hidden className="shrink-0">
+              /
+            </span>
+            <Link href="/guides" className="shrink-0 hover:text-white/80">
+              Guides
+            </Link>
+            <span aria-hidden className="shrink-0">
+              /
+            </span>
+            <span className="truncate text-white/70">{title}</span>
+          </nav>
+
+          <div className="self-end sm:self-auto">
+            <AiBar slug={slug} />
+          </div>
+        </div>
 
         <p className="mt-6 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-wide text-white/70 uppercase">
           Guide · {category}
@@ -81,10 +91,6 @@ export function GuideHero({
             ·
           </span>
           <span>{readingTime} Min. Lesezeit</span>
-        </div>
-
-        <div className="mt-7">
-          <AiBar slug={slug} />
         </div>
       </Container>
     </section>
