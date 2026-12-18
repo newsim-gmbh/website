@@ -357,7 +357,7 @@ export const models: BusinessModel[] = [
     idealFor: "ISPs & Carrier, die ihr FTTH-Portfolio um Mobilfunk in Eigenregie erweitern wollen",
     newSimResponsibilities: [
       "Netzanbindung & Plattform-Betrieb (Telefónica)",
-      "Billing & Inkasso",
+      "Billing & Forderungseinzugsmanagement",
       "2nd Level Support",
       "Regulierung BNetzA",
     ],

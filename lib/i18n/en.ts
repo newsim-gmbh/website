@@ -307,7 +307,7 @@ export const models: typeof de.models = [
     idealFor: "ISPs & carriers who want to independently extend their FTTH portfolio with mobile",
     newSimResponsibilities: [
       "Network connectivity & platform operations (Telefónica)",
-      "Billing & collections",
+      "Billing & receivables management",
       "2nd-level support",
       "BNetzA regulatory compliance",
     ],
