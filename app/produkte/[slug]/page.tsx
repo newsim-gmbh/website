@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { MobileCta } from "@/components/MobileCta";
 import { ProductDetail } from "@/components/templates/ProductDetail";
 import { models } from "@/lib/content";
+import { getGuidesForProductPath } from "@/lib/guides";
 import { pageMetadata } from "@/lib/seo";
 
 type Params = Promise<{ slug: string }>;
@@ -28,12 +29,13 @@ export default async function ProductPage({ params }: { params: Params }) {
   const { slug } = await params;
   const model = models.find((m) => m.slug === slug);
   if (!model) notFound();
+  const relatedGuides = getGuidesForProductPath(`/produkte/${slug}`);
 
   return (
     <>
       <Header />
       <main>
-        <ProductDetail model={model} />
+        <ProductDetail model={model} relatedGuides={relatedGuides} />
       </main>
       <Footer />
       <MobileCta />

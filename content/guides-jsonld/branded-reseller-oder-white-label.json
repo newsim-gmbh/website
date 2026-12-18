@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/branded-reseller-oder-white-label#article",
+      "headline": "Branded Reseller oder White Label: Welches Mobilfunk-Modell passt zu Ihnen?",
+      "description": "Branded Reseller oder White Label? Wer setzt Preise, wem gehört der Kunde, wie verdienen Sie? White Label Mobilfunk im Vergleich mit Entscheidungshilfe.",
+      "abstract": "Branded Reseller oder White Label: Der Unterschied liegt darin, wer die Preise setzt und wer Rechnung und Service übernimmt. Als Branded Reseller verkaufen Sie fertige Tarife unter Ihrer Marke gegen feste Provision; Technik, Abrechnung und Service trägt der Plattformpartner. Als White Label Reseller setzen Sie Preise und Marge selbst, stellen die Rechnung und übernehmen den 1st-Level-Support. Vertragspartner des Endkunden bleibt in beiden Modellen in der Regel der Plattformpartner.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/branded-reseller-oder-white-label",
+      "image": "https://newsim.de/og/guides/branded-reseller-oder-white-label.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "Branded Reseller oder White Label",
+        "Branded Reseller Mobilfunk",
+        "White Label Reseller",
+        "White Label Mobilfunk",
+        "Mobilfunk Reseller werden",
+        "White Label MVNO",
+        "Branded Reselling",
+        "Customer Ownership",
+        "Commercial Ownership"
+      ],
+      "citation": [
+        "https://www.telekom.de/mobilewholesale/de/start-de",
+        "https://www.telefonica.de/partners/partner-models-and-mvno.html",
+        "https://www.vodafone.de/business/carrier-services/",
+        "https://breko-eg.de/breko-white-label-mobilfunk/",
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://www.gesetze-im-internet.de/tkg_2021/__5.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/branded-reseller-oder-white-label#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen Branded Reseller und White Label Reseller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Als Branded Reseller verkaufen Sie fertige Tarife unter Ihrer Marke und erhalten eine feste Provision. Technik, Abrechnung und 1st-Level-Service liegen beim Plattformpartner. Als White Label Reseller legen Sie Endkundenpreise und Marge selbst fest, haben also die Commercial Ownership. Dafür übernehmen Sie 1st-Level-Support, Rechnung und Lastschrift."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie verdient man als Mobilfunk-Reseller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Branded Reseller erhalten in der Regel eine feste monatliche Airtime-Provision je aktivem Vertrag und eine einmalige Abschlussprovision. White Label Reseller verdienen eine variable Marge: Sie hängt vom selbst gesetzten Endkundenpreis ab. Als eigener MVNO stellen Sie Ihre Tarife selbst in Rechnung und tragen die Kosten für Plattform und Netz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie werde ich Mobilfunk-Reseller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie wählen einen Partner mit Netzanbindung, schließen einen Vertrag und legen Tarife, Provisionen und Bestellstrecke fest. Danach folgen Schulung und Launch. Bei newSIM dauert das vom unterzeichneten NDA bis zum kommerziellen Launch exemplarisch 4–6 Wochen. Eigene Technik brauchen Sie nicht, die Pflichten gegenüber der Bundesnetzagentur übernimmt in der Regel der Plattformpartner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wem gehören die Kunden als Branded Reseller oder White Label Reseller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vertragspartner des Endkunden ist in beiden Reseller-Modellen in der Regel der Plattformpartner, bei newSIM also newSIM. Er hat die Customer Ownership und trägt die Pflichten gegenüber der Bundesnetzagentur. Marke, Vertrieb und Kundenkontakt liegen bei Ihnen; als White Label Reseller haben Sie zusätzlich die Commercial Ownership mit Preisen, Lastschriftmandat und Rechnung. Volle Customer Ownership haben Sie erst als eigener MVNO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich vom Branded Reseller zum White Label wechseln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Regel ja. Ein typischer Weg: als Branded Reseller starten und später Preise und Service selbst übernehmen. Wie der Wechsel konkret abläuft, etwa für Bestandskunden, klären Sie am besten vor Vertragsschluss mit Ihrem Plattformpartner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich direkt bei der Telekom Branded Reseller werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Telekom Mobile Wholesale bietet Branded Reselling und ein MVNO-Modell an. Beim Branded Reselling übernehmen Sie Vertrieb und Marketing, der Vertrag kommt zwischen Telekom und Endkunde zustande. Auch Telefónica und Vodafone haben Partnermodelle. Konditionen nennen die Netzbetreiber auf ihren Seiten nicht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich als White Label Reseller eine eigene Hotline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, in der Regel übernehmen Sie den 1st-Level-Support, also die erste Anlaufstelle für Ihre Kunden. Komplexere technische Fälle gehen an den 2nd-Level-Support des Plattformpartners. Wer keinen eigenen Service aufbauen will, ist als Branded Reseller besser aufgehoben."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Branded Reseller oder White Label",
+          "item": "https://newsim.de/guides/branded-reseller-oder-white-label"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/branded-reseller-oder-white-label#howto",
+      "name": "Mobilfunk-Reseller werden: Ablauf bis zum Launch",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Vertragsbasis schaffen: NDA für Vertrag und API, Angebot zu Tarifen und Provisionen (Woche 0–1)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Tarife, Endkundenpreise, Provisionen und Bestellstrecke festlegen (Woche 2–3)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Onboarding: Webportal einrichten, Systemschulung zu Plattform und API (Woche 3–4)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Launch: Vertrieb zu Aktivierungs- und Kundenprozessen schulen und live gehen (Woche 4–6)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,12 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { MobileCta } from "@/components/MobileCta";
+import { Container } from "@/components/Container";
 import { PageHero } from "@/components/templates/PageHero";
 import { HubGrid } from "@/components/templates/HubGrid";
+import { RelatedGuides } from "@/components/guides/RelatedGuides";
 import { mainNav } from "@/lib/content";
+import { getGuidesForProductPath } from "@/lib/guides";
 import { pageMetadata } from "@/lib/seo";
 
 const item = mainNav.find((n) => n.href === "/produkte")!;
@@ -32,6 +35,11 @@ export default function ProduktePage() {
           intro="Vom vollständig gemanagten Full Service bis zur eigenen White-Label-MVNE-Plattform — jedes Modell im Detail."
           items={item.children ?? []}
         />
+        <section className="bg-background pb-16 sm:pb-20">
+          <Container>
+            <RelatedGuides guides={getGuidesForProductPath("/produkte")} />
+          </Container>
+        </section>
       </main>
       <Footer />
       <MobileCta />

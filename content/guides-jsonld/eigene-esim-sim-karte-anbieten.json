@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten#article",
+      "headline": "Eigene eSIM anbieten: eSIM und SIM-Karte unter eigener Marke",
+      "description": "Eigene eSIM anbieten in Deutschland: Technik, Identitätsprüfung nach TKG, eSIM oder physische SIM, Ablauf bis zur Rufnummernmitnahme. Stand Dezember 2026.",
+      "abstract": "Eine eigene eSIM anbieten heißt: Ihre Marke verkauft Mobilfunk mit deutscher Rufnummer, das eSIM-Profil kommt digital aufs Smartphone. Das Netz und die Plattform stellt ein Partner wie ein MVNO. Vor der Freischaltung verlangt das TKG eine Datenerhebung, bei Prepaid zusätzlich eine Identitätsprüfung. Physische SIM-Karten bleiben für Geräte ohne eSIM und den Verkauf im Laden wichtig.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten",
+      "image": "https://newsim.de/og/guides/eigene-esim-sim-karte-anbieten.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "eigene eSIM anbieten",
+        "White Label eSIM",
+        "eigene SIM-Karte",
+        "eSIM für Unternehmen anbieten",
+        "eSIM unter eigener Marke",
+        "eSIM Reseller Deutschland",
+        "physische SIM oder eSIM",
+        "Inlands-eSIM",
+        "Reise-eSIM"
+      ],
+      "citation": [
+        "https://www.gsma.com/solutions-and-impact/technologies/esim/wp-content/uploads/2023/12/SGP.22-v3.1.pdf",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__59.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/artikel.html",
+        "https://www.teltarif.de/umfrage-freenet-esim-kunden/news/97170.html",
+        "https://telecomlead.com/smart-phone/global-esim-adoption-grows-as-travel-business-and-iot-drive-momentum-122244",
+        "https://www.apple.com/de/iphone-air/specs/",
+        "https://www.netzwelt.de/news/228880-esim-hacking-so-verschaffen-cyberkriminelle-zugang-eurem-online-banking.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ein Unternehmen eine eigene eSIM anbieten, ohne Netzbetreiber zu sein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Unternehmen nutzen dafür das Netz eines Netzbetreibers über einen Partner, etwa einen MVNO (virtueller Mobilfunkanbieter ohne eigenes Funknetz). Der Partner stellt die eSIM-Profile, die Plattform und die Anbindung ans Netz bereit. Ihre Marke verkauft den Tarif und führt die Kundenbeziehung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen eSIM und physischer SIM-Karte?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die physische SIM ist eine Karte, die per Post zum Kunden kommt und ins Gerät gesteckt wird. Bei der eSIM ist der Chip fest verbaut, das Profil mit den Zugangsdaten wird per QR-Code oder App heruntergeladen. Für Ihre Marke entfallen damit Kartendruck, Versand und Retouren, dafür braucht der Kunde ein eSIM-fähiges Gerät."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich Kunden bei einer eSIM identifizieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, die Pflichten gelten unabhängig von der SIM-Form. Nach § 172 TKG müssen Name, Anschrift und Geburtsdatum vor der Freischaltung erhoben werden. Bei Prepaid müssen Name und Geburtsdatum zusätzlich geprüft werden, etwa anhand eines Ausweises, der Online-Ausweisfunktion oder eines von der Bundesnetzagentur festgelegten Verfahrens. Dieser Hinweis ersetzt keine Rechtsberatung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann der Kunde seine Rufnummer zu einer eSIM mitnehmen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Rufnummernmitnahme hängt nicht von der SIM-Form ab. Nach § 59 TKG wird die Nummer am vereinbarten Tag aktiviert, spätestens am folgenden Arbeitstag. Direkte Entgelte für die Mitnahme dürfen Endnutzern nicht berechnet werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie schnell ist eine eSIM nach der Bestellung aktiv?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine eSIM braucht keinen Postweg und kann direkt nach erfolgreicher Prüfung der Kundendaten bereitgestellt werden. Wie schnell das geht, hängt vor allem davon ab, ob die Identitätsprüfung in die Bestellstrecke integriert ist. In der newSIM-Bestellstrecke ist die Online-Identifizierung integriert, die eSIM ist nach der Bestellung in wenigen Minuten aktiv."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich als Marke noch physische SIM-Karten, wenn ich eSIM anbiete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In den meisten Fällen ja. Nicht jedes Gerät unterstützt eSIM, und viele Kunden wünschen Beratung. Im Laden ist eine Karte zum Mitnehmen oft einfacher. Sinnvoll ist eine Bestellstrecke, in der der Kunde zwischen eSIM und SIM-Karte wählt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie sicher ist eine eSIM gegen Betrug?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die eSIM selbst ist nicht unsicherer als eine Karte. Das Risiko liegt im Prozess: Wer ein Kundenkonto übernimmt, kann versuchen, ein neues eSIM-Profil zu bestellen und die Rufnummer umzuleiten (SIM-Swapping). Schützen Sie Profilwechsel daher mit starker Anmeldung und einer zusätzlichen Prüfung."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eigene eSIM anbieten",
+          "item": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten#howto",
+      "name": "Von der Bestellung zur aktiven eSIM mit eigener Rufnummer",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Kunde wählt Tarif und SIM-Form (eSIM oder SIM-Karte) in der Bestellstrecke Ihrer Marke."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Kunde wählt neue Rufnummer oder beantragt die Mitnahme seiner bisherigen Nummer."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Bestandsdaten nach § 172 TKG werden erhoben, bei Prepaid wird die Identität geprüft."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "eSIM-Profil wird bereitgestellt (QR-Code, Aktivierungscode oder App) oder die SIM-Karte versendet."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Kunde installiert das Profil oder legt die Karte ein, der Anschluss wird freigeschaltet."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Bei Rufnummernmitnahme wird die Nummer am vereinbarten Tag portiert."
+        }
+      ]
+    }
+  ]
+}

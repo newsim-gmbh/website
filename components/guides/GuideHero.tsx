@@ -1,0 +1,92 @@
+import { LocalizedLink as Link } from "@/components/LocalizedLink";
+import { Container } from "@/components/Container";
+import { AiBar } from "./AiBar";
+import { formatDateDE } from "@/lib/guides";
+
+export function GuideHero({
+  slug,
+  title,
+  summary,
+  category,
+  author,
+  authorRole,
+  reviewedBy,
+  reviewed,
+  readingTime,
+}: {
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  author: string;
+  authorRole: string;
+  reviewedBy: string;
+  reviewed: string;
+  readingTime: number;
+}) {
+  const initials = author
+    .split(" ")
+    .map((part) => part[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+
+  return (
+    <section className="relative overflow-hidden bg-dark pt-32 pb-14 text-white sm:pt-36 sm:pb-16">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage: "radial-gradient(600px circle at 15% 10%, rgba(148,184,233,0.25), transparent 60%)",
+        }}
+      />
+      <Container className="relative">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-white/50">
+          <Link href="/" className="hover:text-white/80">
+            Start
+          </Link>
+          <span aria-hidden>/</span>
+          <Link href="/guides" className="hover:text-white/80">
+            Guides
+          </Link>
+          <span aria-hidden>/</span>
+          <span className="text-white/70">{title}</span>
+        </nav>
+
+        <p className="mt-6 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-wide text-white/70 uppercase">
+          Guide · {category}
+        </p>
+
+        <h1 className="font-heading balance mt-5 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+          {title}
+        </h1>
+        <p className="balance mt-5 max-w-2xl text-lg leading-relaxed text-white/70">{summary}</p>
+
+        <div className="mt-7 flex flex-wrap items-center gap-3 text-sm text-white/60">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-xs font-bold text-white/80">
+            {initials}
+          </span>
+          <span>
+            {author} ({authorRole})
+          </span>
+          <span aria-hidden className="text-white/30">
+            ·
+          </span>
+          <span>fachlich geprüft von {reviewedBy}</span>
+          <span aria-hidden className="text-white/30">
+            ·
+          </span>
+          <span>Zuletzt geprüft {formatDateDE(reviewed)}</span>
+          <span aria-hidden className="text-white/30">
+            ·
+          </span>
+          <span>{readingTime} Min. Lesezeit</span>
+        </div>
+
+        <div className="mt-7">
+          <AiBar slug={slug} />
+        </div>
+      </Container>
+    </section>
+  );
+}

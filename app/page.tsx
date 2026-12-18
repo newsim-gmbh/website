@@ -1,6 +1,11 @@
 import { Header } from "@/components/Header";
 import { MobileCta } from "@/components/MobileCta";
 import { Footer } from "@/components/Footer";
+import { Container } from "@/components/Container";
+import { LocalizedLink as Link } from "@/components/LocalizedLink";
+import { RelatedGuides } from "@/components/guides/RelatedGuides";
+import { getHubData } from "@/lib/guides-hub";
+import { getGuide } from "@/lib/guides";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { BusinessValue } from "@/components/sections/BusinessValue";
@@ -16,6 +21,10 @@ import { FAQ } from "@/components/sections/FAQ";
 import { FinalCta } from "@/components/sections/FinalCta";
 
 export default function Home() {
+  const popularGuides = getHubData()
+    .popular.map(([, slug]) => getGuide(slug))
+    .filter((g): g is NonNullable<typeof g> => g !== null);
+
   return (
     <>
       <Header />
@@ -31,6 +40,16 @@ export default function Home() {
         <UseCaseTeaser />
         <Tariffs />
         <LaunchProcess />
+        {popularGuides.length > 0 && (
+          <section className="bg-background py-16 sm:py-20">
+            <Container>
+              <RelatedGuides guides={popularGuides} title="Guides für den Einstieg" />
+              <Link href="/guides" className="mt-6 inline-block text-sm font-medium text-primary-ink">
+                Alle Guides ansehen →
+              </Link>
+            </Container>
+          </section>
+        )}
         <FAQ />
         <FinalCta />
       </main>

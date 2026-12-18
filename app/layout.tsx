@@ -52,6 +52,16 @@ const organizationJsonLd = {
   name: site.legalName,
   url: siteUrl,
   logo: `${siteUrl}/logo-newsim-positive.svg`,
+  sameAs: ["https://www.instagram.com/newsimgmbh/"],
+  knowsAbout: [
+    "White-Label-Mobilfunk",
+    "MVNO",
+    "MVNE",
+    "Branded Reseller",
+    "eSIM",
+    "Mobilfunk für Stadtwerke",
+    "IoT/M2M",
+  ],
 };
 
 const websiteJsonLd = {

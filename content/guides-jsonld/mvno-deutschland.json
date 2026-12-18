@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mvno-deutschland#article",
+      "headline": "MVNO Deutschland: Markt, Modelle und Anbieter im Überblick",
+      "description": "MVNO Deutschland: Wie der Markt aufgebaut ist, wer in welchem Netz funkt und was Diensteanbieter, MVNO und Full MVNO unterscheidet. Mit BNetzA-Zahlen.",
+      "abstract": "MVNO in Deutschland sind Mobilfunkanbieter ohne eigenes Funknetz. Sie nutzen das Netz von Telekom, Vodafone, Telefónica (o2) oder 1&1. Laut Bundesnetzagentur entfielen Ende 2025 rund 10 Prozent der 106,4 Millionen aktiven SIM-Profile auf Diensteanbieter und MVNO. Der Anteil hat sich halbiert, weil 1&1 seine Kunden ins eigene Netz überführt hat.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/mvno-deutschland",
+      "image": "https://newsim.de/og/guides/mvno-deutschland.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "MVNO Deutschland",
+        "MVNO Anbieter Deutschland",
+        "virtuelle Netzbetreiber Deutschland",
+        "Mobilfunk Discounter Netz",
+        "Diensteanbieter Mobilfunk",
+        "welche MVNO gibt es"
+      ],
+      "citation": [
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260605_TK_JB.html",
+        "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250324_Frequenzen.html",
+        "https://www.vatm.de/vatm-und-dialog-consult-stellen-27-tk-marktanalyse-2026-fuer-deutschland-vor/",
+        "https://www.teltarif.de/serviceprovider",
+        "https://www.netzwelt.de/tarifrechner/ratgeber/netz.html",
+        "https://www.teltarif.de/mobilfunk/allnet-flat-discounter.html",
+        "https://www.teltarif.de/arch/2026/kw25/s104111.html",
+        "https://breko-eg.de/breko-white-label-mobilfunk/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mvno-deutschland#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist ein MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein MVNO ist ein Mobilfunkanbieter, der Tarife unter eigener Marke verkauft, aber kein eigenes Funknetz besitzt. Die Netzleistung kauft er bei einem Netzbetreiber ein, in Deutschland bei Telekom, Vodafone, Telefónica (o2) oder 1&1. Je nach Modell betreibt er eigene Technik wie ein Kernnetz oder nutzt die Plattform eines Dienstleisters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche MVNO gibt es in Deutschland?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Deutschland gibt es Dutzende Mobilfunkmarken ohne eigenes Netz. Bekannte Beispiele sind freenet und klarmobil (mehrere Netze), congstar und fraenk (Telekom-Netz), Lidl Connect und otelo (Vodafone-Netz) sowie Aldi Talk, Blau und Lebara (o2-Netz), Stand Dezember 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welches Netz nutzen Mobilfunk-Discounter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jeder Discounter nutzt das Netz eines der vier Netzbetreiber Telekom, Vodafone, Telefónica (o2) oder 1&1. Einige Anbieter wie freenet und klarmobil haben Tarife in mehreren Netzen. Die Zuordnung kann sich ändern, deshalb lohnt ein Blick in die aktuellen Tarifdetails."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Mobilfunknetze gibt es in Deutschland?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Deutschland gibt es vier Mobilfunknetze: Telekom, Vodafone, Telefónica (o2) und 1&1. 1&1 betreibt seit Dezember 2023 ein eigenes Netz und versorgt Kunden außerhalb davon per National Roaming über Vodafone. Alle anderen Mobilfunkmarken, etwa congstar, Lidl Connect oder Aldi Talk, nutzen eines dieser Netze."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Kunden haben MVNO in Deutschland?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laut Bundesnetzagentur entfielen Ende 2025 rund 10,9 Millionen aktive SIM-Profile auf Diensteanbieter und MVNO. Das sind 10 Prozent des Marktes. Ein Jahr zuvor waren es noch 22,6 Millionen, weil 1&1 damals noch als Diensteanbieter gezählt wurde."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist 1&1 ein MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht mehr. 1&1 hat die Migration seiner Kunden ins eigene Netz Ende 2025 abgeschlossen und ist seitdem ausschließlich Netzbetreiber. Wo eigene Antennen fehlen, nutzt 1&1 per National Roaming das Vodafone-Netz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Müssen Netzbetreiber MVNO in ihr Netz lassen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine allgemeine Pflicht zum Vertragsabschluss gibt es nicht. Die Bundesnetzagentur hat 2025 bei der Verlängerung von Frequenzen ein Verhandlungsgebot erlassen: Netzbetreiber müssen mit Diensteanbietern und MVNO diskriminierungsfrei und technologieneutral verhandeln und darüber berichten."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MVNO Deutschland",
+          "item": "https://newsim.de/guides/mvno-deutschland"
+        }
+      ]
+    }
+  ]
+}

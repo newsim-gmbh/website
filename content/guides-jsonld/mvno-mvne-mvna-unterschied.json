@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mvno-mvne-mvna-unterschied#article",
+      "headline": "MVNO, MVNE, MVNA: Unterschied und Rollen im deutschen Mobilfunk",
+      "description": "MVNO, MVNE, MVNA, Diensteanbieter: Wer besitzt Netz, Kernnetz, SIM und Kundenvertrag? Rollen, Full vs. Light MVNO und TKG-Pflichten in Deutschland.",
+      "abstract": "Ein MVNO verkauft Mobilfunk unter eigener Marke, ohne eigenes Funknetz. Ein MVNE liefert ihm die Technik im Hintergrund: Plattform, Abrechnung, SIM-Verwaltung und Netzanbindung. Ein MVNA kauft Netzleistung im Großhandel und gibt sie an kleinere Anbieter weiter. In Deutschland laufen alle diese Rollen über die Netze von Telekom, Vodafone, Telefónica und 1&1.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/mvno-mvne-mvna-unterschied",
+      "image": "https://newsim.de/og/guides/mvno-mvne-mvna-unterschied.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "MVNO MVNE",
+        "MVNE",
+        "MVNA",
+        "MVNO MVNE MVNA Unterschied",
+        "was ist ein MVNO",
+        "was ist ein MVNE",
+        "Full MVNO",
+        "Light MVNO",
+        "Diensteanbieter",
+        "Service Provider Mobilfunk",
+        "virtueller Netzbetreiber"
+      ],
+      "citation": [
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2024TK.pdf",
+        "https://www.gesetze-im-internet.de/tkg_2021/",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/start.html",
+        "https://www.telekom.de/mobilewholesale/de/start-de",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_zugbloecke.html",
+        "https://www.vodafone.de/business/carrier-services/",
+        "https://www.telefonica.de/partners/partner-models-and-mvno.html",
+        "https://www.teltarif.de/mobilfunk/service-provider.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mvno-mvne-mvna-unterschied#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen MVNO und MVNE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der MVNO ist die Marke, die Mobilfunk an Endkunden verkauft und die Tarife festlegt. Der MVNE ist der Technikpartner im Hintergrund. Er stellt Plattform, Abrechnung, SIM-Verwaltung und die Anbindung an das Netz bereit. Endkunden sehen in der Regel nur den MVNO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist ein MVNA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Mobile Virtual Network Aggregator kauft Netzleistung im Großhandel bei einem Netzbetreiber. Er gibt sie gebündelt an mehrere kleinere Anbieter weiter. So erhalten auch Marken mit geringem Volumen Zugang zu einem Netz. In der Praxis übernehmen MVNE oder Diensteanbieter diese Funktion oft mit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen Full MVNO und Light MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Full MVNO betreibt eigene Kernnetz-Technik, zum Beispiel die Teilnehmerdatenbank (HLR/HSS), und nutzt eigene SIM-Kennungen. Ein Light MVNO nutzt diese Technik vom Netzbetreiber oder von einem MVNE. Marke, Kundenbeziehung und Preise liegen in beiden Fällen beim MVNO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist ein Diensteanbieter dasselbe wie ein MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht ganz. Diensteanbieter oder Service Provider ist der deutsche Begriff für Anbieter ohne eigenes Netz, die Tarife im Netz eines Betreibers vermarkten. Die Bundesnetzagentur fasst Diensteanbieter und MVNO in ihren Marktzahlen zusammen. Manche Quellen setzen Service Provider mit Light MVNO gleich."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich eine Lizenz, um MVNO zu werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine Frequenzzuteilung brauchen Sie als MVNO nicht. Wer gewerblich öffentlich zugängliche Telekommunikationsdienste erbringt, muss das aber nach § 5 TKG bei der Bundesnetzagentur melden. Dazu kommen Pflichten etwa zu Vertragszusammenfassung, Anbieterwechsel und Kundendaten. Im Reseller-Modell übernimmt diese Pflichten in der Regel der Partner im Hintergrund."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was macht ein MVNE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein MVNE (Mobile Virtual Network Enabler) betreibt die Technik, die eine Mobilfunkmarke ohne eigenes Netz braucht. Dazu gehören Business Support System, Abrechnung, SIM- und eSIM-Verwaltung, Rufnummernmitnahme und die Anbindung an das Netz eines Netzbetreibers. Der MVNE verkauft nur an Unternehmen; Endkunden sehen ihn in der Regel nicht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist newSIM ein MVNO oder ein MVNE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beides, je nach Blickwinkel. newSIM ist Diensteanbieter nach TKG und MVNO im Netz der Telefónica, mit eigener Endkundenmarke easyTEL. Für Partner ist newSIM Enabler: Die Plattform Telnology® stellt Billing, Order Management, Kundenservice und die Telefónica-Anbindung bereit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MVNO, MVNE, MVNA",
+          "item": "https://newsim.de/guides/mvno-mvne-mvna-unterschied"
+        }
+      ]
+    }
+  ]
+}

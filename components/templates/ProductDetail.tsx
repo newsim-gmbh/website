@@ -10,13 +10,21 @@ import { StepList } from "../StepList";
 import { FaqAccordion } from "../FaqAccordion";
 import { WhiteLabelBlocksGrid } from "../WhiteLabelBlocksGrid";
 import { ComparisonTable } from "../sections/ComparisonTable";
+import { RelatedGuides } from "../guides/RelatedGuides";
 import type { BusinessModel } from "@/lib/content";
+import type { Guide } from "@/lib/guides";
 import { useLocale } from "@/lib/i18n/context";
 import { useStrings } from "@/lib/i18n/strings";
 
 const whiteLabelEligible: BusinessModel["id"][] = ["branded-reseller", "white-label-reseller"];
 
-export function ProductDetail({ model }: { model: BusinessModel }) {
+export function ProductDetail({
+  model,
+  relatedGuides = [],
+}: {
+  model: BusinessModel;
+  relatedGuides?: Pick<Guide, "slug" | "title" | "summary">[];
+}) {
   const { content } = useLocale();
   const { models, useCases, site, whiteLabelBuildingBlocksSection } = content;
   const t = useStrings().productDetail;
@@ -260,6 +268,14 @@ export function ProductDetail({ model }: { model: BusinessModel }) {
           </Reveal>
         </Container>
       </section>
+
+      {relatedGuides.length > 0 && (
+        <section className="bg-background pb-20 sm:pb-28">
+          <Container>
+            <RelatedGuides guides={relatedGuides} />
+          </Container>
+        </section>
+      )}
 
       <section className="bg-dark py-20 text-white sm:py-28">
         <Container className="text-center">

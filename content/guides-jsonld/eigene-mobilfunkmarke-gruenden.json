@@ -1,0 +1,186 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/eigene-mobilfunkmarke-gruenden#article",
+      "headline": "Eigene Mobilfunkmarke gründen: Leitfaden für Deutschland 2027",
+      "description": "Eigene Mobilfunkmarke gründen: Modelle, Fahrplan, Zeitplan und TKG-Pflichten im Überblick. Was Sie selbst leisten und was ein Enabler übernimmt.",
+      "abstract": "Eine eigene Mobilfunkmarke gründen Sie in Deutschland ohne eigenes Netz: Sie nutzen das Netz von Telekom, Vodafone, Telefónica oder 1&1 und entscheiden, wie viel Sie selbst übernehmen. Als Branded Reseller oder White Label Reseller starten Sie mit einem Enabler in wenigen Wochen. Ein eigener MVNO bringt mehr Kontrolle, aber auch Regulierung, Technik und Service in Ihre Verantwortung.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/eigene-mobilfunkmarke-gruenden",
+      "image": "https://newsim.de/og/guides/eigene-mobilfunkmarke-gruenden.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "eigene Mobilfunkmarke gründen",
+        "eigene Mobilfunkmarke",
+        "Mobilfunkanbieter werden",
+        "eigene Mobilfunkprodukte anbieten",
+        "MVNO gründen",
+        "Mobilfunk unter eigener Marke",
+        "eigenen Handytarif anbieten"
+      ],
+      "citation": [
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://www.gesetze-im-internet.de/tkg_2021/__5.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Meldepflicht/start.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__59.html",
+        "https://www.telekom.de/mobilewholesale",
+        "https://www.teltarif.de/mobilfunk/allnet-flat-discounter.html",
+        "https://www.teltarif.de/arch/2026/kw25/s104111.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/eigene-mobilfunkmarke-gruenden#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann jedes Unternehmen eine eigene Mobilfunkmarke gründen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Grundsätzlich ja. Ein eigenes Funknetz brauchen Sie nicht, denn Sie nutzen das Netz eines der vier Netzbetreiber. Entscheidend sind ein Vertriebskanal, eine Kundenbasis und ein Partner, der Technik, Abrechnung und Regulierung bereitstellt oder Sie dabei unterstützt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich ein eigenes Mobilfunknetz für eine eigene Mobilfunkmarke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Fast alle Mobilfunkmarken in Deutschland nutzen das Netz von Telekom, Vodafone, Telefónica oder 1&1. Sie kaufen Netzleistung als Vorleistung ein, direkt beim Netzbetreiber oder über einen Enabler, und verkaufen sie unter Ihrer Marke."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert es, eine eigene Mobilfunkmarke zu starten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mit einem Enabler und einem Reseller-Modell sind wenige Wochen realistisch. Bei newSIM vergehen exemplarisch 4 bis 6 Wochen vom unterzeichneten NDA bis zum kommerziellen Launch, als Branded Reseller rund 4 Wochen. Die interne Vorarbeit wie Business Case und Modellwahl kommt davor. Eine eigene MVNO-Plattform oder ein Full MVNO dauert deutlich länger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Unternehmen haben schon eigene Mobilfunkmarken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bekannte Beispiele sind Handelsmarken wie Penny Mobil, ja! mobil, Kaufland mobil und NORMA Connect, die laut teltarif im Telekom-Netz laufen. Daneben vermarkten Stadtwerke, regionale Internetanbieter, Energieversorger und Mobilfunkhändler Tarife unter eigener Marke, viele davon über einen Enabler. Gemeinsam ist ihnen ein bestehender Kundenzugang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich eine eigene Mobilfunkmarke ohne Telekommunikations-Know-how gründen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, mit einem Reseller-Modell. Netz, Technik, SIM-Logistik und Regulierung liegen dann beim Enabler. Sie brauchen vor allem Ansprechpartner für Geschäftsleitung, Produkt, IT und Vertrieb sowie einen Vertriebskanal. Für eine eigene MVNO-Plattform oder einen Full MVNO brauchen Sie dagegen eigenes Fachpersonal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich meine Mobilfunkmarke bei der Bundesnetzagentur anmelden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wer gewerblich öffentlich zugängliche Telekommunikationsdienste erbringt, muss das nach § 5 TKG bei der Bundesnetzagentur melden. Bei Reseller-Modellen übernimmt in der Regel der Enabler als Diensteanbieter diese Pflicht. Ob Sie zusätzlich selbst melden müssen, hängt von der Vertragsgestaltung ab. Lassen Sie das im Einzelfall rechtlich prüfen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich später vom Reseller zum eigenen MVNO wechseln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein schrittweiser Ausbau ist in der Regel möglich, etwa vom Branded Reseller zum White Label Reseller oder zur eigenen Plattform. Wie der Kundenbestand dabei übergeht, regelt der Vertrag. Klären Sie das vor dem Start schriftlich."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eigene Mobilfunkmarke gründen",
+          "item": "https://newsim.de/guides/eigene-mobilfunkmarke-gruenden"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/eigene-mobilfunkmarke-gruenden#howto",
+      "name": "Eigene Mobilfunkmarke gründen in 8 Schritten",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ziel und Zielgruppe klären: Wem verkaufen Sie Mobilfunk und warum?"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Business Case rechnen: Kundenzahl, Preise, Marge, Akquisekosten und Kündigungsquote über 3 bis 5 Jahre."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Modell wählen: Branded Reseller, White Label Reseller, eigene MVNO-Plattform oder Full MVNO."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Netz und Enabler auswählen: Netzqualität in Ihrer Region, Tarif-Baukasten, eSIM, Schnittstellen und Vertragsbedingungen prüfen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Verträge schließen: NDA, Angebot, Laufzeiten, Modellwechsel und Exit-Regeln festhalten."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Tarife und Preise festlegen: wenige, klar unterscheidbare Tarife mit passenden Optionen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Marke, Bestellstrecke und Prozesse aufsetzen: Landingpage, Checkout, SIM und eSIM, Rufnummernmitnahme, Service-Routing und Schulung."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Launch und Steuerung: mit einer Pilotgruppe starten, Kennzahlen messen und nachschärfen."
+        }
+      ]
+    }
+  ]
+}

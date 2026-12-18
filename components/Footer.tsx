@@ -35,6 +35,11 @@ export function Footer() {
                 </li>
               ))}
               <li>
+                <LocalizedLink href="/guides" className="text-sm text-white/70 hover:text-white">
+                  Guides
+                </LocalizedLink>
+              </li>
+              <li>
                 <LocalizedLink href="/kontakt" className="text-sm text-white/70 hover:text-white">
                   {t.kontakt}
                 </LocalizedLink>

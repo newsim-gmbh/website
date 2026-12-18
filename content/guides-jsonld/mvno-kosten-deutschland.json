@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mvno-kosten-deutschland#article",
+      "headline": "MVNO-Kosten in Deutschland: Was eine eigene Mobilfunkmarke wirklich kostet",
+      "description": "MVNO-Kosten in Deutschland: alle Kostenblöcke je Modell, Ertragslogik mit ARPU, Marge und Churn sowie ein Rechenbeispiel für Ihren Business Case.",
+      "abstract": "Die MVNO-Kosten in Deutschland hängen vor allem vom Modell ab. Ein Full MVNO mit eigenem Kernnetz braucht hohe Anfangsinvestitionen, eigenes Personal und erfüllt umfangreiche Pflichten nach TKG. Reseller-Modelle ohne Mindestabnahme starten mit überschaubaren einmaligen Kosten, die meisten Kosten fallen erst je Kunde an. Ob sich die Marke rechnet, entscheiden Marge je Kunde, Kündigungsquote und Kosten der Kundengewinnung.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://newsim.de/guides/mvno-kosten-deutschland",
+      "image": "https://newsim.de/og/guides/mvno-kosten-deutschland.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "MVNO Kosten",
+        "MVNO Kosten Deutschland",
+        "was kostet eine eigene Mobilfunkmarke",
+        "Kosten Mobilfunkanbieter gründen",
+        "MVNO Business Case",
+        "Mobilfunk Reseller Marge",
+        "Kosten Full MVNO",
+        "Mobilfunk Marge berechnen"
+      ],
+      "citation": [
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Meldepflicht/start.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_np.pdf?__blob=publicationFile&v=2",
+        "https://www.gesetze-im-internet.de/tkg_2021/__170.html",
+        "https://www.gesetze-im-internet.de/tk_v_2005/__3.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__164.html",
+        "https://www.gesetze-im-internet.de/ttdsg/__3.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mvno-kosten-deutschland#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was kostet es, einen eigenen Mobilfunkanbieter zu gründen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Was die Gründung eines eigenen Mobilfunkanbieters kostet, hängt vom Modell ab. Als Full MVNO mit eigenem Kernnetz investieren Sie vorab in Technik, Personal und Regulierung und tragen hohe Fixkosten. Als Branded oder White Label Reseller nutzen Sie Plattform, Netzanbindung und Regulierung eines Anbieters mit und zahlen vor allem eine Einrichtung, laufende Betriebskosten und Kosten je Kunde. Eine seriöse Pauschalzahl gibt es ohne Business Case nicht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie berechne ich die Marge pro Mobilfunkkunde?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Marge pro Kunde ist der Deckungsbeitrag: monatlicher Nettoumsatz je Kunde minus variable Kosten wie Netz-Vorleistung, Plattform je SIM, Service und Zahlungsausfall. Bei fiktiven 15 € Umsatz und 10 € variablen Kosten bleiben 5 € im Monat. Ob sich das lohnt, zeigt erst der Vergleich mit Kündigungsquote und Kosten der Kundengewinnung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche einmaligen Kosten fallen beim Start einer Mobilfunkmarke an?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Reseller-Modell fallen vor allem die Einrichtung von Plattform und Tarifen, Marke und Bestellstrecke sowie das Startmarketing an. Ein Full MVNO investiert zusätzlich in Kernnetz, IMSI-Block, Netzanbindung, regulatorische Prozesse und ein Team, das schon vor dem ersten Kunden bezahlt wird. Die Beträge hängen von Anbieter und Modell ab und werden individuell vereinbart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ab wie vielen Kunden lohnt sich eine eigene Mobilfunkmarke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Break-even-Kundenzahl ergibt sich aus den monatlichen Fixkosten geteilt durch den Deckungsbeitrag je Kunde. Im fiktiven Rechenbeispiel dieses Guides mit 5.000 € Fixkosten und 5 € Deckungsbeitrag sind das 1.000 Kunden, mit dem Ersatz gekündigter Kunden rund 1.320. Ein Full MVNO braucht wegen seiner hohen Fixkosten deutlich mehr Kunden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche laufenden Kosten hat ein MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laufend fallen Netz-Vorleistung je SIM oder Nutzung, Plattform- und Betriebskosten, Kundenservice, Abrechnung und Inkasso, Zahlungsausfälle, Marketing sowie Personal an. Beim Full MVNO kommen Betrieb und Weiterentwicklung des eigenen Kernnetzes hinzu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es bei MVNO-Modellen eine Mindestabnahme?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ob es eine Mindestabnahme gibt, ist je nach Anbieter und Modell unterschiedlich und wird individuell verhandelt. Prüfen Sie Volumenzusagen und Mindestlaufzeiten genau, weil sie das Risiko im Anlauf stark erhöhen. newSIM arbeitet ohne Mindestabnahme und ohne Volumen-Kommitment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kostet eine eigene Mobilfunkmarke mit newSIM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "newSIM berechnet ein einmaliges Set-up, einen monatlichen Betrieb, optional einen pauschalen Managed Service und beim Branded Reseller ein einmaliges Launch-Paket. Die Beträge nennt newSIM im persönlichen Gespräch. BREKO-eG-Mitglieder erhalten Vorzugskonditionen."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MVNO-Kosten in Deutschland",
+          "item": "https://newsim.de/guides/mvno-kosten-deutschland"
+        }
+      ]
+    }
+  ]
+}
