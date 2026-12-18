@@ -52,7 +52,7 @@ const organizationJsonLd = {
   name: site.legalName,
   url: siteUrl,
   logo: `${siteUrl}/logo-newsim-positive.svg`,
-  sameAs: ["https://www.instagram.com/newsimgmbh/"],
+  sameAs: ["https://www.instagram.com/newsimgmbh/", "https://www.linkedin.com/company/newsim-gmbh/"],
   knowsAbout: [
     "White-Label-Mobilfunk",
     "MVNO",

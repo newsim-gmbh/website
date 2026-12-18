@@ -38,8 +38,7 @@ const organizationNode = {
     "Mobilfunk für Stadtwerke",
     "IoT/M2M",
   ],
-  // LinkedIn-URL fehlt noch (nicht im Code verifizierbar) — bei Bedarf ergänzen.
-  sameAs: ["https://www.instagram.com/newsimgmbh/"],
+  sameAs: ["https://www.instagram.com/newsimgmbh/", "https://www.linkedin.com/company/newsim-gmbh/"],
 };
 
 const websiteNode = {
