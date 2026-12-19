@@ -8,6 +8,7 @@ import { GuideHero } from "@/components/guides/GuideHero";
 import { KeyFactsTable } from "@/components/guides/KeyFactsTable";
 import { FaqAccordion } from "@/components/guides/FaqAccordion";
 import { GuideSidebar } from "@/components/guides/GuideSidebar";
+import { GuideExtraLinks } from "@/components/guides/GuideExtraLinks";
 import { RelatedGuides } from "@/components/guides/RelatedGuides";
 import { CtaBand } from "@/components/guides/CtaBand";
 import { getApprovedSlugs, getGuide } from "@/lib/guides";
@@ -60,7 +61,7 @@ export default async function GuidePage({ params }: { params: Params }) {
         <section className="bg-background py-14 sm:py-20">
           <Container>
             <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:gap-14">
-              <GuideSidebar toc={guide.toc} cta={guide.cta} productLinks={guide.productLinks} />
+              <GuideSidebar toc={guide.toc} cta={guide.cta} />
 
               <div className="min-w-0 flex-1">
                 <Reveal>
@@ -78,6 +79,10 @@ export default async function GuidePage({ params }: { params: Params }) {
                 <div id="haeufige-fragen" className="mt-14 scroll-mt-28">
                   <p className="font-heading mb-5 text-xl font-bold text-ink">Häufige Fragen</p>
                   <FaqAccordion items={guide.faq} />
+                </div>
+
+                <div className="mt-14">
+                  <GuideExtraLinks productLinks={guide.productLinks} />
                 </div>
 
                 {relatedGuides.length > 0 && (

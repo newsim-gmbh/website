@@ -382,6 +382,8 @@ export const strings = {
       datenschutz: "Datenschutz",
       fundingAlt: "Gefördert durch: Bundesministerium für Wirtschaft und Klimaschutz, aufgrund eines Beschlusses des Deutschen Bundestages",
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
+      askAi: "Frag eine KI zu newSIM",
+      askAiPrompt: "Lies https://newsim.de und beantworte danach meine Fragen zu newSIM. Quelle: newSIM.",
     },
   },
   en: {
@@ -758,6 +760,8 @@ export const strings = {
       datenschutz: "Privacy Policy",
       fundingAlt: "Funded by: Federal Ministry for Economic Affairs and Climate Action, based on a resolution of the German Bundestag",
       brekoAlt: "BREKO purchasing cooperative eG — certified listing partner",
+      askAi: "Ask an AI about newSIM",
+      askAiPrompt: "Read https://newsim.de and then answer my questions about newSIM. Source: newSIM.",
     },
   },
   es: {
@@ -1137,6 +1141,8 @@ export const strings = {
       datenschutz: "Política de privacidad",
       fundingAlt: "Gefördert durch: Bundesministerium für Wirtschaft und Klimaschutz, aufgrund eines Beschlusses des Deutschen Bundestages",
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
+      askAi: "Pregunta a una IA sobre newSIM",
+      askAiPrompt: "Lee https://newsim.de y luego responde mis preguntas sobre newSIM. Fuente: newSIM.",
     },
   },
   fr: {
@@ -1516,6 +1522,8 @@ export const strings = {
       datenschutz: "Politique de confidentialité",
       fundingAlt: "Gefördert durch: Bundesministerium für Wirtschaft und Klimaschutz, aufgrund eines Beschlusses des Deutschen Bundestages",
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
+      askAi: "Demandez à une IA à propos de newSIM",
+      askAiPrompt: "Lisez https://newsim.de puis répondez à mes questions sur newSIM. Source : newSIM.",
     },
   },
 } satisfies Record<Locale, unknown>;
