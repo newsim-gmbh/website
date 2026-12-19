@@ -2,17 +2,22 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
+import type { Locale } from "./i18n/config";
 
 // Wissensbereich /guides — Datenquelle sind die Markdown-Dateien in
-// content/guides/*.md (YAML-Frontmatter + Markdown-Body), siehe
-// Guide-Vorlage_und_Schreibregeln.md für die Feldbedeutung. Live geht nur
-// status: freigegeben — alles andere bekommt keine Route (kein Eintrag in
-// generateStaticParams(), also auch keine Sitemap/Hub-Erwähnung).
+// content/guides/*.md (Deutsch, Quelle der Wahrheit) bzw.
+// content/guides/en/*.md (Englische Übersetzung), YAML-Frontmatter +
+// Markdown-Body, siehe Guide-Vorlage_und_Schreibregeln.md für die
+// Feldbedeutung. Live geht nur status: freigegeben — alles andere bekommt
+// keine Route (kein Eintrag in generateStaticParams(), also auch keine
+// Sitemap/Hub-Erwähnung).
 //
 // [prüfen entfernt vor Livegang? Build bricht sonst ab (siehe assertGuideIsClean).
 // draftNotes wird absichtlich nirgends ausgelesen — darf nie gerendert werden.
 
-const GUIDES_DIR = path.join(process.cwd(), "content", "guides");
+function guidesDir(locale: Locale): string {
+  return locale === "de" ? path.join(process.cwd(), "content", "guides") : path.join(process.cwd(), "content", "guides", locale);
+}
 
 export interface KeyFact {
   label: string;
@@ -99,10 +104,14 @@ export function slugifyHeading(text: string): string {
     .replace(/-+/g, "-");
 }
 
-/** TT.MM.JJJJ für die sichtbare Anzeige; ISO (YYYY-MM-DD) bleibt im JSON-LD. */
-export function formatDateDE(iso: string): string {
-  const [y, m, d] = iso.split("-");
-  return `${d}.${m}.${y}`;
+/** Lokalisiertes Anzeigedatum (DE: TT.MM.JJJJ, sonst ausgeschrieben); ISO (YYYY-MM-DD) bleibt im JSON-LD. */
+export function formatDate(iso: string, locale: Locale = "de"): string {
+  if (locale === "de") {
+    const [y, m, d] = iso.split("-");
+    return `${d}.${m}.${y}`;
+  }
+  const localeTag = { en: "en-US", es: "es-ES", fr: "fr-FR" }[locale as "en" | "es" | "fr"] ?? "en-US";
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString(localeTag, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 }
 
 function assertGuideIsClean(slug: string, raw: string) {
@@ -113,7 +122,16 @@ function assertGuideIsClean(slug: string, raw: string) {
   }
 }
 
-function renderBodyHtml(markdown: string): string {
+// Marke für den "Aus der Praxis"-Kasten je Sprache: Label im Markdown-Text (Regex)
+// und sichtbares Eyebrow-Label in der gerenderten Karte.
+const PRACTICE_MARKERS: Record<string, { pattern: string; label: string }> = {
+  de: { pattern: "Aus der Praxis:?", label: "AUS DER PRAXIS" },
+  en: { pattern: "From practice:?", label: "FROM PRACTICE" },
+  es: { pattern: "De la práctica:?", label: "DE LA PRÁCTICA" },
+  fr: { pattern: "Retour d'expérience ?:?", label: "RETOUR D'EXPÉRIENCE" },
+};
+
+function renderBodyHtml(markdown: string, locale: Locale = "de"): string {
   let html = marked.parse(markdown, { gfm: true, async: false }) as string;
 
   // H2-Überschriften bekommen Sprung-IDs (für Inhaltsverzeichnis + Scroll-Spy).
@@ -125,11 +143,16 @@ function renderBodyHtml(markdown: string): string {
   // Tabellen horizontal scrollbar wrappen (mobil).
   html = html.replace(/<table>/g, '<div class="guide-table-wrap"><table>').replace(/<\/table>/g, "</table></div>");
 
-  // Blockquote, der mit "Aus der Praxis:" beginnt, wird zur grauen Verlaufskarte.
+  // Blockquote, der mit der sprachspezifischen "Aus der Praxis"-Marke beginnt, wird zur grauen Verlaufskarte.
+  const marker = PRACTICE_MARKERS[locale] ?? PRACTICE_MARKERS.de;
+  const practiceRegex = new RegExp(
+    `<blockquote>\\s*<p>\\s*<strong>${marker.pattern}<\\/strong>\\s*([\\s\\S]*?)<\\/p>([\\s\\S]*?)<\\/blockquote>`,
+    "i"
+  );
   html = html.replace(
-    /<blockquote>\s*<p>\s*<strong>Aus der Praxis:?<\/strong>\s*([\s\S]*?)<\/p>([\s\S]*?)<\/blockquote>/i,
+    practiceRegex,
     (_m, firstParaRest: string, restParas: string) =>
-      `<div class="guide-practice-card"><p class="guide-practice-eyebrow">AUS DER PRAXIS</p><div class="guide-practice-body"><p>${firstParaRest}</p>${restParas}</div></div>`
+      `<div class="guide-practice-card"><p class="guide-practice-eyebrow">${marker.label}</p><div class="guide-practice-body"><p>${firstParaRest}</p>${restParas}</div></div>`
   );
 
   return html;
@@ -146,8 +169,8 @@ function extractToc(markdown: string): TocEntry[] {
   return toc;
 }
 
-function loadGuideFile(slug: string): { frontmatter: Record<string, unknown>; body: string } | null {
-  const filePath = path.join(GUIDES_DIR, `${slug}.md`);
+function loadGuideFile(slug: string, locale: Locale): { frontmatter: Record<string, unknown>; body: string } | null {
+  const filePath = path.join(guidesDir(locale), `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
   const raw = fs.readFileSync(filePath, "utf-8");
   assertGuideIsClean(slug, raw);
@@ -155,7 +178,7 @@ function loadGuideFile(slug: string): { frontmatter: Record<string, unknown>; bo
   return { frontmatter: data, body: content };
 }
 
-function toGuide(slug: string, frontmatter: Record<string, unknown>, body: string): Guide {
+function toGuide(slug: string, frontmatter: Record<string, unknown>, body: string, locale: Locale): Guide {
   const fm = frontmatter as Record<string, never>;
   return {
     slug,
@@ -181,35 +204,35 @@ function toGuide(slug: string, frontmatter: Record<string, unknown>, body: strin
     related: fm.related ?? [],
     productLinks: fm.productLinks ?? [],
     cta: fm.cta,
-    bodyHtml: renderBodyHtml(body),
+    bodyHtml: renderBodyHtml(body, locale),
     toc: extractToc(body),
     // draftNotes bewusst nicht übernommen — darf nie gerendert werden.
   };
 }
 
 /** Nur freigegebene Slugs, in der festen Hub-Reihenfolge. Grundlage für generateStaticParams, Sitemap, Hub. */
-export function getApprovedSlugs(): string[] {
+export function getApprovedSlugs(locale: Locale = "de"): string[] {
   return GUIDE_ORDER.filter((slug) => {
-    const file = loadGuideFile(slug);
+    const file = loadGuideFile(slug, locale);
     return file?.frontmatter.status === "freigegeben";
   });
 }
 
-export function getGuide(slug: string): Guide | null {
-  const file = loadGuideFile(slug);
+export function getGuide(slug: string, locale: Locale = "de"): Guide | null {
+  const file = loadGuideFile(slug, locale);
   if (!file || file.frontmatter.status !== "freigegeben") return null;
-  return toGuide(slug, file.frontmatter, file.body);
+  return toGuide(slug, file.frontmatter, file.body, locale);
 }
 
-export function getAllApprovedGuides(): Guide[] {
-  return getApprovedSlugs()
-    .map((slug) => getGuide(slug))
+export function getAllApprovedGuides(locale: Locale = "de"): Guide[] {
+  return getApprovedSlugs(locale)
+    .map((slug) => getGuide(slug, locale))
     .filter((g): g is Guide => g !== null);
 }
 
 /** "Passende Guides" auf bestehenden Seiten — Umkehrung von productLinks, in Hub-Reihenfolge. */
-export function getGuidesForProductPath(path: string, limit = 3): Guide[] {
-  return getAllApprovedGuides()
-    .filter((g) => g.productLinks.includes(path))
+export function getGuidesForProductPath(productPath: string, locale: Locale = "de", limit = 3): Guide[] {
+  return getAllApprovedGuides(locale)
+    .filter((g) => g.productLinks.includes(productPath))
     .slice(0, limit);
 }

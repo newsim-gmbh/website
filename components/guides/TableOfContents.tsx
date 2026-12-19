@@ -3,11 +3,13 @@
 import { useEffect, useState } from "react";
 import clsx from "clsx";
 import type { TocEntry } from "@/lib/guides";
+import { useStrings } from "@/lib/i18n/strings";
 
 const FAQ_ID = "haeufige-fragen";
 
-export function TableOfContents({ toc, faqLabel = "Häufige Fragen" }: { toc: TocEntry[]; faqLabel?: string }) {
-  const entries = [...toc, { id: FAQ_ID, text: faqLabel }];
+export function TableOfContents({ toc }: { toc: TocEntry[] }) {
+  const t = useStrings().guides;
+  const entries = [...toc, { id: FAQ_ID, text: t.faqHeading }];
   const [activeId, setActiveId] = useState<string>(entries[0]?.id ?? "");
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -65,7 +67,7 @@ export function TableOfContents({ toc, faqLabel = "Häufige Fragen" }: { toc: To
           onClick={() => setMobileOpen((v) => !v)}
           className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-semibold text-ink"
         >
-          Auf dieser Seite
+          {t.onThisPage}
           <svg viewBox="0 0 24 24" className={clsx("h-4 w-4 transition-transform", mobileOpen && "rotate-180")} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
             <path d="M6 9l6 6 6-6" />
           </svg>
@@ -75,7 +77,7 @@ export function TableOfContents({ toc, faqLabel = "Häufige Fragen" }: { toc: To
 
       {/* Desktop: linke Spalte (Stickiness übernimmt die umgebende Sidebar) */}
       <div className="hidden lg:block">
-        <p className="mb-3 text-sm font-semibold text-ink">Auf dieser Seite</p>
+        <p className="mb-3 text-sm font-semibold text-ink">{t.onThisPage}</p>
         {list}
       </div>
     </>

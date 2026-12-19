@@ -72,9 +72,9 @@ export function Footer() {
                 </li>
               ))}
               <li>
-                <Link href="/guides" className="text-sm text-white/70 hover:text-white">
+                <LocalizedLink href="/guides" className="text-sm text-white/70 hover:text-white">
                   Guides
-                </Link>
+                </LocalizedLink>
               </li>
               <li>
                 <LocalizedLink href="/kontakt" className="text-sm text-white/70 hover:text-white">

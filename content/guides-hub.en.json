@@ -1,0 +1,82 @@
+{
+  "url": "https://newsim.de/en/guides",
+  "seoTitle": "Guides: Start Your Own Mobile Brand, MVNO, eSIM & Tariffs | newSIM",
+  "metaDescription": "Practical guides for companies that want to offer their own mobile products: MVNO, costs, models, your own tariffs, and eSIM – in English, with sources.",
+  "eyebrow": "newSIM Guides",
+  "h1": "Knowledge for your own mobile brand.",
+  "lead": "Practical guides for companies that want to offer their own mobile products: MVNO, costs, models, your own tariffs, and eSIM – in English, with sources and expert review.",
+  "searchPlaceholder": "Search guides, e.g. \"MVNO costs\"",
+  "popular": [
+    ["Your own mobile brand", "eigene-mobilfunkmarke-gruenden"],
+    ["MVNO costs", "mvno-kosten-deutschland"],
+    ["MVNO vs. MVNE", "mvno-mvne-mvna-unterschied"],
+    ["Your own eSIM", "eigene-esim-sim-karte-anbieten"]
+  ],
+  "startHere": {
+    "eyebrow": "Start here",
+    "h2": "The guide to get started",
+    "text": "New to the topic? This covers everything from choosing a model to the roadmap and launch – the other guides go deeper on individual questions.",
+    "pillar": "eigene-mobilfunkmarke-gruenden",
+    "pillarButton": "Read the guide",
+    "pillarPoints": [
+      "The five paths to your own brand – from Branded Reseller to Full MVNO",
+      "The roadmap in eight steps, with a realistic timeline",
+      "What you bring yourself and what an enabler takes care of",
+      "Which obligations apply under Germany's Telecommunications Act (TKG) – and for whom"
+    ],
+    "secondary": ["mvno-deutschland", "mvno-mvne-mvna-unterschied"]
+  },
+  "sections": {
+    "allGuides": ["All guides", "All guides by topic"],
+    "faq": ["Quick answers", "The most common questions"],
+    "glossary": "Glossary"
+  },
+  "categories": ["All", "Building a brand", "Basics", "Models & Costs", "Tariffs & SIM"],
+  "faq": [
+    {
+      "q": "Do I need my own mobile network for my own mobile brand?",
+      "a": "No. Almost all mobile brands in Germany use the network of Telekom, Vodafone, Telefónica, or 1&1.",
+      "guide": "eigene-mobilfunkmarke-gruenden"
+    },
+    {
+      "q": "What does it cost to start your own mobile operator?",
+      "a": "What it costs to start your own mobile operator depends on the model. As a Full MVNO with your own core network, you invest upfront in technology, staff, and regulation, and carry high fixed costs.",
+      "guide": "mvno-kosten-deutschland"
+    },
+    {
+      "q": "What is the difference between MVNO and MVNE?",
+      "a": "The MVNO is the brand that sells mobile service to end customers and sets the tariffs. The MVNE is the technology partner in the background.",
+      "guide": "mvno-mvne-mvna-unterschied"
+    },
+    {
+      "q": "Can a company offer its own eSIM without being a network operator?",
+      "a": "Yes. Companies use a network operator's network via a partner for this, such as an MVNO (mobile virtual network operator without its own radio network).",
+      "guide": "eigene-esim-sim-karte-anbieten"
+    }
+  ],
+  "glossary": [
+    { "term": "MVNO", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "MVNE", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "MVNA", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "Full MVNO", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "Light MVNO", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "Service provider", "guide": "mvno-deutschland" },
+    { "term": "Branded Reseller", "guide": "branded-reseller-oder-white-label" },
+    { "term": "White Label Reseller", "guide": "branded-reseller-oder-white-label" },
+    { "term": "Customer Ownership", "guide": "branded-reseller-oder-white-label" },
+    { "term": "Commercial Ownership", "guide": "branded-reseller-oder-white-label" },
+    { "term": "eSIM", "guide": "eigene-esim-sim-karte-anbieten" },
+    { "term": "SM-DP+", "guide": "eigene-esim-sim-karte-anbieten" },
+    { "term": "Number portability", "guide": "eigene-esim-sim-karte-anbieten" },
+    { "term": "ARPU", "guide": "mvno-kosten-deutschland" },
+    { "term": "Churn", "guide": "mvno-kosten-deutschland" },
+    { "term": "Wholesale tariff", "guide": "eigene-handytarife-anbieten" }
+  ],
+  "cta": {
+    "eyebrow": "Next step",
+    "title": "Which model fits your brand?",
+    "text": "From Branded Reseller to your own MVNO platform on the Telefónica network – in a conversation, we'll show you the division of tasks, timeline, and tariff toolkit.",
+    "primary": ["Schedule a call", "/kontakt"],
+    "secondary": ["View the 4 models", "/produkte"]
+  }
+}

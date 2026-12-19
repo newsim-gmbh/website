@@ -10,6 +10,9 @@ import { getAllApprovedGuides, getGuide } from "@/lib/guides";
 import { getHubData } from "@/lib/guides-hub";
 import { getHubJsonLd } from "@/lib/guides-jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { strings } from "@/lib/i18n/strings";
+
+const t = strings.de.guides;
 
 export const metadata: Metadata = pageMetadata({
   path: "/guides",
@@ -51,10 +54,10 @@ export default function GuidesHubPage() {
           <Container className="relative">
             <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-white/50">
               <Link href="/" className="hover:text-white/80">
-                Start
+                {t.breadcrumbHome}
               </Link>
               <span aria-hidden>/</span>
-              <span className="text-white/70">Guides</span>
+              <span className="text-white/70">{t.breadcrumbGuides}</span>
             </nav>
 
             <p className="mt-6 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-wide text-white/70 uppercase">
@@ -120,7 +123,7 @@ export default function GuidesHubPage() {
                       <p className="font-heading font-bold text-ink">{g.title}</p>
                       <p className="mt-2 line-clamp-2 text-sm text-ink-soft">{g.summary}</p>
                       <Link href={`/guides/${g.slug}`} className="mt-3 inline-block text-sm font-medium text-primary-ink underline underline-offset-2">
-                        Guide lesen →
+                        {t.readGuide} →
                       </Link>
                     </Reveal>
                   ))}
@@ -141,7 +144,7 @@ export default function GuidesHubPage() {
                   <p className="font-heading font-bold">{item.q}</p>
                   <p className="mt-2 text-sm leading-relaxed text-white/70">{item.a}</p>
                   <Link href={`/guides/${item.guide}`} className="mt-3 inline-block text-sm font-medium text-primary underline underline-offset-2">
-                    Mehr dazu →
+                    {t.moreAboutGuide} →
                   </Link>
                 </div>
               ))}

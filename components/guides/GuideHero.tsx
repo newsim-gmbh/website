@@ -1,7 +1,9 @@
 import { LocalizedLink as Link } from "@/components/LocalizedLink";
 import { Container } from "@/components/Container";
 import { AiBar } from "./AiBar";
-import { formatDateDE } from "@/lib/guides";
+import { formatDate } from "@/lib/guides";
+import { strings } from "@/lib/i18n/strings";
+import type { Locale } from "@/lib/i18n/config";
 
 export function GuideHero({
   slug,
@@ -13,6 +15,7 @@ export function GuideHero({
   reviewedBy,
   reviewed,
   readingTime,
+  locale = "de",
 }: {
   slug: string;
   title: string;
@@ -23,7 +26,9 @@ export function GuideHero({
   reviewedBy: string;
   reviewed: string;
   readingTime: number;
+  locale?: Locale;
 }) {
+  const t = strings[locale].guides;
   const initials = author
     .split(" ")
     .map((part) => part[0])
@@ -44,13 +49,13 @@ export function GuideHero({
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
           <nav aria-label="Breadcrumb" className="flex min-w-0 items-center gap-2 text-xs text-white/50">
             <Link href="/" className="shrink-0 hover:text-white/80">
-              Start
+              {t.breadcrumbHome}
             </Link>
             <span aria-hidden className="shrink-0">
               /
             </span>
             <Link href="/guides" className="shrink-0 hover:text-white/80">
-              Guides
+              {t.breadcrumbGuides}
             </Link>
             <span aria-hidden className="shrink-0">
               /
@@ -64,7 +69,7 @@ export function GuideHero({
         </div>
 
         <p className="mt-6 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium tracking-wide text-white/70 uppercase">
-          Guide · {category}
+          {t.guideLabel} · {category}
         </p>
 
         <h1 className="font-heading balance mt-5 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
@@ -82,15 +87,21 @@ export function GuideHero({
           <span aria-hidden className="text-white/30">
             ·
           </span>
-          <span>fachlich geprüft von {reviewedBy}</span>
+          <span>
+            {t.reviewedBy} {reviewedBy}
+          </span>
           <span aria-hidden className="text-white/30">
             ·
           </span>
-          <span>Zuletzt geprüft {formatDateDE(reviewed)}</span>
+          <span>
+            {t.lastReviewed} {formatDate(reviewed, locale)}
+          </span>
           <span aria-hidden className="text-white/30">
             ·
           </span>
-          <span>{readingTime} Min. Lesezeit</span>
+          <span>
+            {readingTime} {t.minRead}
+          </span>
         </div>
       </Container>
     </section>

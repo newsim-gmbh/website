@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import clsx from "clsx";
 import { Container } from "@/components/Container";
 import { GuideCard } from "./GuideCard";
+import { useLocale } from "@/lib/i18n/context";
+import { useStrings } from "@/lib/i18n/strings";
 
 export interface ExplorerGuide {
   slug: string;
@@ -29,19 +31,22 @@ export function GuidesExplorer({
   heading: string;
   subheading: string;
 }) {
+  const { locale } = useLocale();
+  const t = useStrings().guides;
+  const allCategory = categories[0];
   const [query, setQuery] = useState("");
-  const [activeCategory, setActiveCategory] = useState("Alle");
+  const [activeCategory, setActiveCategory] = useState(allCategory);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return guides.filter((g) => {
-      const matchesCategory = activeCategory === "Alle" || g.category === activeCategory;
+      const matchesCategory = activeCategory === allCategory || g.category === activeCategory;
       if (!matchesCategory) return false;
       if (!q) return true;
       const haystack = `${g.title} ${g.summary} ${g.faqText}`.toLowerCase();
       return haystack.includes(q);
     });
-  }, [guides, query, activeCategory]);
+  }, [guides, query, activeCategory, allCategory]);
 
   return (
     <>
@@ -49,7 +54,7 @@ export function GuidesExplorer({
         <Container>
           <div className="max-w-xl">
             <label htmlFor="guides-search" className="sr-only">
-              Guides durchsuchen
+              {t.searchAriaLabel}
             </label>
             <div className="relative">
               <svg
@@ -82,7 +87,7 @@ export function GuidesExplorer({
                   type="button"
                   onClick={() => {
                     setQuery(label);
-                    setActiveCategory("Alle");
+                    setActiveCategory(allCategory);
                     document.getElementById("alle-guides")?.scrollIntoView({ behavior: "smooth", block: "start" });
                   }}
                   className="rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium text-white/70 transition-colors hover:border-white/30 hover:text-white"
@@ -121,11 +126,11 @@ export function GuidesExplorer({
           {filtered.length > 0 ? (
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.map((g) => (
-                <GuideCard key={g.slug} guide={g} />
+                <GuideCard key={g.slug} guide={g} locale={locale} />
               ))}
             </div>
           ) : (
-            <p className="mt-8 text-ink-soft">Keine Guides zu dieser Suche gefunden.</p>
+            <p className="mt-8 text-ink-soft">{t.noSearchResults}</p>
           )}
         </Container>
       </section>

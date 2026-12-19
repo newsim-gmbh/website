@@ -13,12 +13,6 @@ const germanOnlyRoutes = [
   { path: "/datenschutz", priority: 0.2, changeFrequency: "yearly" as const },
   { path: "/markenbaukasten", priority: 0.6, changeFrequency: "monthly" as const },
   { path: "/roadshow", priority: 0.6, changeFrequency: "weekly" as const },
-  { path: "/guides", priority: 0.8, changeFrequency: "weekly" as const },
-  ...getApprovedSlugs().map((slug) => ({
-    path: `/guides/${slug}`,
-    priority: 0.7,
-    changeFrequency: "monthly" as const,
-  })),
 ];
 
 // In allen Sprachen verfügbare Routen (kanonischer, deutscher Pfad).
@@ -32,12 +26,18 @@ const translatedRoutes = [
   { path: "/iot", priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/iot/anfrage", priority: 0.5, changeFrequency: "yearly" as const },
   { path: "/kontakt", priority: 0.6, changeFrequency: "yearly" as const },
+  { path: "/guides", priority: 0.8, changeFrequency: "weekly" as const },
   ...[
     ...models.map((m) => `/produkte/${m.slug}`),
     ...useCases.map((u) => `/use-cases/${u.slug}`),
     ...developerPages.map((d) => `/developer/${d.slug}`),
     ...consultingServices.map((c) => `/consulting/${c.slug}`),
   ].map((path) => ({ path, priority: 0.6, changeFrequency: "monthly" as const })),
+  ...getApprovedSlugs().map((slug) => ({
+    path: `/guides/${slug}`,
+    priority: 0.7,
+    changeFrequency: "monthly" as const,
+  })),
 ];
 
 function absoluteUrl(path: string): string {

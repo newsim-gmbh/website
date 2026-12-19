@@ -1,9 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { Locale } from "./i18n/config";
 
 // Inhalte der Hub-Seite /guides — 1:1 aus Website-Input/data/hub.json
 // übernommen (H1, Lead, Beliebt-Pills, Start-hier-Text, Kategorien, Hub-FAQ,
-// Glossar, CTA). Guide-Inhalte selbst kommen aus lib/guides.ts.
+// Glossar, CTA). Guide-Inhalte selbst kommen aus lib/guides.ts. Englische
+// Übersetzung liegt parallel in content/guides-hub.en.json.
 
 export interface HubFaqItem {
   q: string;
@@ -51,11 +53,14 @@ export interface HubData {
   };
 }
 
-let cached: HubData | null = null;
+const cache = new Map<Locale, HubData>();
 
-export function getHubData(): HubData {
+export function getHubData(locale: Locale = "de"): HubData {
+  const cached = cache.get(locale);
   if (cached) return cached;
-  const filePath = path.join(process.cwd(), "content", "guides-hub.json");
-  cached = JSON.parse(fs.readFileSync(filePath, "utf-8")) as HubData;
-  return cached;
+  const fileName = locale === "de" ? "guides-hub.json" : `guides-hub.${locale}.json`;
+  const filePath = path.join(process.cwd(), "content", fileName);
+  const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as HubData;
+  cache.set(locale, data);
+  return data;
 }

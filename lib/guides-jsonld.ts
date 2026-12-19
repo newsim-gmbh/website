@@ -1,14 +1,23 @@
 import fs from "node:fs";
 import path from "node:path";
 import { siteUrl } from "./seo";
+import { getGuide, getAllApprovedGuides } from "./guides";
+import { getHubData } from "./guides-hub";
+import type { Locale } from "./i18n/config";
+import { localizedPath } from "./i18n/paths";
 
-// Fertiges JSON-LD je Guide-Seite (Article, FAQPage, BreadcrumbList, HowTo wo
-// vorhanden) kommt aus content/guides-jsonld/<slug>.json, Hub aus _hub.json —
-// beide 1:1 aus dem Briefing-Paket übernommen. Diese Dateien referenzieren
-// Organization/WebSite per @id, deshalb hängen wir die passenden Knoten hier
-// in denselben @graph, statt uns auf die separaten Schema-Tags in
-// app/layout.tsx zu verlassen (die werden von Crawlern nicht automatisch
-// zusammengeführt).
+// Deutsches JSON-LD (Article/FAQPage/BreadcrumbList/HowTo je Guide,
+// CollectionPage/ItemList/BreadcrumbList für den Hub) kommt fertig, 1:1 aus
+// dem Briefing-Paket übernommen, aus content/guides-jsonld/<slug>.json bzw.
+// _hub.json. Diese Dateien referenzieren Organization/WebSite per @id,
+// deshalb hängen wir die passenden Knoten hier in denselben @graph, statt
+// uns auf die separaten Schema-Tags in app/layout.tsx zu verlassen (die
+// werden von Crawlern nicht automatisch zusammengeführt).
+//
+// Für Englisch gibt es keine vorab freigegebene JSON-LD-Datei — die wird
+// hier aus den übersetzten Guide-/Hub-Daten generiert (gleiche Struktur,
+// englische Felder, /en/-Pfade), damit Anzeige-Text und Structured Data nie
+// auseinanderlaufen.
 
 const JSONLD_DIR = path.join(process.cwd(), "content", "guides-jsonld");
 
@@ -64,12 +73,118 @@ function withFixedImage(node: JsonLdNode): JsonLdNode {
   return node;
 }
 
-export function getGuideJsonLd(slug: string) {
-  const graph = loadGraph(slug).map(withFixedImage);
-  return { "@context": "https://schema.org", "@graph": [...graph, organizationNode] };
+function absoluteGuidePath(slugOrPath: string, locale: Locale): string {
+  return `${siteUrl}${localizedPath(slugOrPath, locale)}`;
 }
 
-export function getHubJsonLd() {
-  const graph = loadGraph("_hub");
-  return { "@context": "https://schema.org", "@graph": [...graph, websiteNode] };
+/** Programmatisch generiertes JSON-LD für nicht-deutsche Guide-Seiten, aus den übersetzten Guide-Daten. */
+function buildGuideGraph(slug: string, locale: Locale): JsonLdNode[] {
+  const guide = getGuide(slug, locale);
+  if (!guide) return [];
+  const url = absoluteGuidePath(`/guides/${slug}`, locale);
+  const guidesUrl = absoluteGuidePath("/guides", locale);
+  const langTag = { en: "en", es: "es", fr: "fr" }[locale as "en" | "es" | "fr"] ?? "en";
+
+  const article: JsonLdNode = {
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline: guide.seoTitle,
+    description: guide.metaDescription,
+    abstract: guide.summary,
+    inLanguage: langTag,
+    datePublished: guide.published,
+    dateModified: guide.updated,
+    mainEntityOfPage: url,
+    image: FALLBACK_IMAGE,
+    author: { "@type": "Person", name: guide.author, worksFor: { "@id": ORG_ID } },
+    publisher: { "@id": ORG_ID },
+    keywords: guide.secondaryKeywords,
+    citation: guide.sources.map((s) => s.url),
+  };
+
+  const faqPage: JsonLdNode = {
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: guide.faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
+  const breadcrumb: JsonLdNode = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "newsim.de", item: siteUrl },
+      { "@type": "ListItem", position: 2, name: "Guides", item: guidesUrl },
+      { "@type": "ListItem", position: 3, name: guide.title, item: url },
+    ],
+  };
+
+  const graph = [article, faqPage, breadcrumb];
+
+  if (guide.howTo) {
+    graph.push({
+      "@type": "HowTo",
+      "@id": `${url}#howto`,
+      name: guide.howTo.name,
+      step: guide.howTo.steps.map((step, i) => ({ "@type": "HowToStep", position: i + 1, name: step })),
+    });
+  }
+
+  return graph;
+}
+
+function buildHubGraph(locale: Locale): JsonLdNode[] {
+  const hub = getHubData(locale);
+  const guides = getAllApprovedGuides(locale);
+  const url = absoluteGuidePath("/guides", locale);
+  const langTag = { en: "en", es: "es", fr: "fr" }[locale as "en" | "es" | "fr"] ?? "en";
+
+  const collectionPage: JsonLdNode = {
+    "@type": "CollectionPage",
+    "@id": `${url}#page`,
+    name: hub.seoTitle,
+    description: hub.metaDescription,
+    url,
+    inLanguage: langTag,
+    isPartOf: { "@id": WEBSITE_ID },
+    hasPart: guides.map((g) => ({ "@id": `${absoluteGuidePath(`/guides/${g.slug}`, locale)}#article` })),
+  };
+
+  const itemList: JsonLdNode = {
+    "@type": "ItemList",
+    itemListElement: guides.map((g, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      url: absoluteGuidePath(`/guides/${g.slug}`, locale),
+      name: g.title,
+    })),
+  };
+
+  const breadcrumb: JsonLdNode = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "newsim.de", item: siteUrl },
+      { "@type": "ListItem", position: 2, name: "Guides", item: url },
+    ],
+  };
+
+  return [collectionPage, itemList, breadcrumb];
+}
+
+export function getGuideJsonLd(slug: string, locale: Locale = "de") {
+  if (locale === "de") {
+    const graph = loadGraph(slug).map(withFixedImage);
+    return { "@context": "https://schema.org", "@graph": [...graph, organizationNode] };
+  }
+  return { "@context": "https://schema.org", "@graph": [...buildGuideGraph(slug, locale), organizationNode] };
+}
+
+export function getHubJsonLd(locale: Locale = "de") {
+  if (locale === "de") {
+    const graph = loadGraph("_hub");
+    return { "@context": "https://schema.org", "@graph": [...graph, websiteNode] };
+  }
+  return { "@context": "https://schema.org", "@graph": [...buildHubGraph(locale), websiteNode] };
 }

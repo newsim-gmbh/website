@@ -14,6 +14,9 @@ import { CtaBand } from "@/components/guides/CtaBand";
 import { getApprovedSlugs, getGuide } from "@/lib/guides";
 import { getGuideJsonLd } from "@/lib/guides-jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { strings } from "@/lib/i18n/strings";
+
+const t = strings.de.guides;
 
 type Params = Promise<{ slug: string }>;
 
@@ -66,7 +69,7 @@ export default async function GuidePage({ params }: { params: Params }) {
               <div className="min-w-0 flex-1">
                 <Reveal>
                   <p className="font-heading mb-3 text-sm font-bold tracking-wide text-ink-soft uppercase">
-                    Auf einen Blick
+                    {t.atAGlance}
                   </p>
                   <KeyFactsTable facts={guide.keyFacts} />
                 </Reveal>
@@ -77,7 +80,7 @@ export default async function GuidePage({ params }: { params: Params }) {
                 />
 
                 <div id="haeufige-fragen" className="mt-14 scroll-mt-28">
-                  <p className="font-heading mb-5 text-xl font-bold text-ink">Häufige Fragen</p>
+                  <p className="font-heading mb-5 text-xl font-bold text-ink">{t.faqHeading}</p>
                   <FaqAccordion items={guide.faq} />
                 </div>
 
@@ -87,7 +90,7 @@ export default async function GuidePage({ params }: { params: Params }) {
 
                 {relatedGuides.length > 0 && (
                   <div className="mt-14">
-                    <RelatedGuides guides={relatedGuides} />
+                    <RelatedGuides guides={relatedGuides} title={t.relatedGuides} />
                   </div>
                 )}
               </div>
@@ -99,7 +102,7 @@ export default async function GuidePage({ params }: { params: Params }) {
           title={guide.cta.title}
           text={guide.cta.text}
           primary={{ label: guide.cta.button, href: guide.cta.href }}
-          secondary={{ label: "Alle Guides ansehen", href: "/guides" }}
+          secondary={{ label: t.viewAllGuides, href: "/guides" }}
         />
       </main>
       <Footer />

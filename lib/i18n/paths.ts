@@ -6,7 +6,7 @@ import { type Locale, defaultLocale, locales } from "./config";
  * ausgenommen werden müssen — sowohl von der Browser-Spracherkennung
  * (LocaleRedirect) als auch vom Sprachumschalter (LanguageSwitcher).
  */
-export const GERMAN_ONLY_PATHS = ["/impressum", "/datenschutz", "/markenbaukasten", "/baukasten", "/roadshow", "/guides"];
+export const GERMAN_ONLY_PATHS = ["/impressum", "/datenschutz", "/markenbaukasten", "/baukasten", "/roadshow"];
 
 export function isGermanOnlyPath(pathname: string): boolean {
   return GERMAN_ONLY_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`));
@@ -26,6 +26,6 @@ export function stripLocale(pathname: string): string {
 /** Baut aus einem kanonischen (deutschen) Pfad den Pfad für die angegebene Locale. */
 export function localizedPath(canonicalPath: string, locale: Locale): string {
   const clean = canonicalPath === "/" ? "" : canonicalPath;
-  if (locale === defaultLocale) return clean === "" ? "/" : clean;
+  if (locale === defaultLocale || isGermanOnlyPath(canonicalPath)) return clean === "" ? "/" : clean;
   return `/${locale}${clean}`;
 }

@@ -4,9 +4,21 @@ import { useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { trackEvent } from "@/lib/ga";
 import { ChatGptIcon, ClaudeIcon, PerplexityIcon, GoogleIcon } from "@/components/AiIcons";
+import { useLocale } from "@/lib/i18n/context";
+import { useStrings } from "@/lib/i18n/strings";
+import { localizedPath } from "@/lib/i18n/paths";
+import { siteUrl } from "@/lib/seo";
 
-function buildPrompt(url: string): string {
-  return encodeURIComponent(`Lies ${url} und beantworte danach meine Fragen dazu. Quelle: newSIM.`);
+const promptTemplates: Record<string, string> = {
+  de: "Lies {url} und beantworte danach meine Fragen dazu. Quelle: newSIM.",
+  en: "Read {url} and then answer my questions about it. Source: newSIM.",
+  es: "Lee {url} y luego responde mis preguntas al respecto. Fuente: newSIM.",
+  fr: "Lisez {url} puis répondez à mes questions à ce sujet. Source : newSIM.",
+};
+
+function buildPrompt(url: string, locale: string): string {
+  const template = promptTemplates[locale] ?? promptTemplates.de;
+  return encodeURIComponent(template.replace("{url}", url));
 }
 
 function CopyIcon({ className = "h-[18px] w-[18px] text-ink-soft" }: { className?: string }) {
@@ -28,6 +40,8 @@ function DocumentIcon() {
 }
 
 export function AiBar({ slug }: { slug: string }) {
+  const { locale } = useLocale();
+  const t = useStrings().guides;
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -40,9 +54,10 @@ export function AiBar({ slug }: { slug: string }) {
     return () => document.removeEventListener("mousedown", onClick);
   }, []);
 
-  const pageUrl = `https://newsim.de/guides/${slug}`;
-  const markdownUrl = `/guides/${slug}.md`;
-  const prompt = buildPrompt(pageUrl);
+  const localizedGuidePath = localizedPath(`/guides/${slug}`, locale);
+  const pageUrl = `${siteUrl}${localizedGuidePath}`;
+  const markdownUrl = `${localizedGuidePath}.md`;
+  const prompt = buildPrompt(pageUrl, locale);
 
   const copyMarkdown = async () => {
     try {
@@ -71,32 +86,28 @@ export function AiBar({ slug }: { slug: string }) {
   const aiLinks = [
     {
       ai: "chatgpt" as const,
-      label: "In ChatGPT öffnen",
-      sub: "Fragen zu diesem Guide stellen",
+      label: t.openInChatGpt,
       href: `https://chatgpt.com/?hints=search&q=${prompt}`,
       badge: "#2B2B2B",
       Icon: ChatGptIcon,
     },
     {
       ai: "claude" as const,
-      label: "In Claude öffnen",
-      sub: "Fragen zu diesem Guide stellen",
+      label: t.openInClaude,
       href: `https://claude.ai/new?q=${prompt}`,
       badge: "#D97757",
       Icon: ClaudeIcon,
     },
     {
       ai: "perplexity" as const,
-      label: "In Perplexity öffnen",
-      sub: "Fragen zu diesem Guide stellen",
+      label: t.openInPerplexity,
       href: `https://www.perplexity.ai/search/new?q=${prompt}`,
       badge: "#1FB8CD",
       Icon: PerplexityIcon,
     },
     {
       ai: "google" as const,
-      label: "Mit Google AI Mode öffnen",
-      sub: "Fragen zu diesem Guide stellen",
+      label: t.openInGoogleAiMode,
       href: `https://www.google.com/search?udm=50&q=${prompt}`,
       badge: "#ffffff",
       Icon: GoogleIcon,
@@ -112,7 +123,7 @@ export function AiBar({ slug }: { slug: string }) {
         className="flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-bold text-ink transition-colors hover:bg-primary"
       >
         <CopyIcon className="h-[15px] w-[15px] text-ink" />
-        {copied ? "Kopiert" : "Seite kopieren"}
+        {copied ? t.copied : t.copyPage}
         <svg viewBox="0 0 24 24" className={clsx("h-3.5 w-3.5 transition-transform", open && "rotate-180")} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
           <path d="M6 9l6 6 6-6" />
         </svg>
@@ -127,8 +138,8 @@ export function AiBar({ slug }: { slug: string }) {
           >
             <CopyIcon />
             <span>
-              <span className="block text-sm font-semibold text-ink">{copied ? "Kopiert" : "Seite kopieren"}</span>
-              <span className="block text-xs text-ink-soft">Als Markdown für ChatGPT, Claude &amp; Co.</span>
+              <span className="block text-sm font-semibold text-ink">{copied ? t.copied : t.copyPage}</span>
+              <span className="block text-xs text-ink-soft">{t.copySub}</span>
             </span>
           </button>
           <a
@@ -140,8 +151,10 @@ export function AiBar({ slug }: { slug: string }) {
           >
             <DocumentIcon />
             <span>
-              <span className="block text-sm font-semibold text-ink">Als Markdown anzeigen</span>
-              <span className="block text-xs text-ink-soft">Reiner Text unter /guides/{slug}.md</span>
+              <span className="block text-sm font-semibold text-ink">{t.viewMarkdown}</span>
+              <span className="block text-xs text-ink-soft">
+                {t.viewMarkdownSub} {markdownUrl}
+              </span>
             </span>
           </a>
           <div className="my-1 border-t border-line" />
@@ -167,7 +180,7 @@ export function AiBar({ slug }: { slug: string }) {
               </span>
               <span>
                 <span className="block text-sm font-semibold text-ink">{l.label}</span>
-                <span className="block text-xs text-ink-soft">{l.sub}</span>
+                <span className="block text-xs text-ink-soft">{t.aiSub}</span>
               </span>
             </a>
           ))}
