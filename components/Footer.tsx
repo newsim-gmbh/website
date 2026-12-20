@@ -18,7 +18,7 @@ export function Footer() {
   const t = useStrings().footer;
   const sitePrompt = encodeURIComponent(t.askAiPrompt);
   const siteAiLinks = [
-    { ai: "chatgpt" as const, label: "ChatGPT", href: `https://chatgpt.com/?hints=search&q=${sitePrompt}`, badge: "#2B2B2B", Icon: ChatGptIcon },
+    { ai: "chatgpt" as const, label: "ChatGPT", href: `https://chatgpt.com/?q=${sitePrompt}`, badge: "#2B2B2B", Icon: ChatGptIcon },
     { ai: "claude" as const, label: "Claude", href: `https://claude.ai/new?q=${sitePrompt}`, badge: "#D97757", Icon: ClaudeIcon },
     { ai: "perplexity" as const, label: "Perplexity", href: `https://www.perplexity.ai/search/new?q=${sitePrompt}`, badge: "#1FB8CD", Icon: PerplexityIcon },
     { ai: "google" as const, label: "Google AI Mode", href: `https://www.google.com/search?udm=50&q=${sitePrompt}`, badge: "#ffffff", Icon: GoogleIcon },
@@ -145,17 +145,18 @@ export function Footer() {
                 href={l.href}
                 target="_blank"
                 rel="nofollow noopener"
+                aria-label={t.askAiAriaLabel(l.label)}
                 onClick={() => trackEvent("site_open_ai", { ai: l.ai })}
-                className="flex items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1.5 pr-4 pl-1.5 text-sm font-medium text-white/80 transition-colors hover:border-white/30 hover:text-white"
+                className="flex min-h-[44px] items-center gap-2 rounded-full border border-white/15 bg-white/5 py-1.5 pr-4 pl-1.5 text-sm font-medium text-white/80 transition-colors hover:border-white/30 hover:text-white"
               >
                 <span
                   className={clsx(
-                    "flex h-6 w-6 shrink-0 items-center justify-center rounded-full",
+                    "flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full",
                     l.badge === "#ffffff" && "border border-white/20"
                   )}
                   style={{ backgroundColor: l.badge }}
                 >
-                  <span className="block h-[11px] w-[11px]">
+                  <span className="block h-[13px] w-[13px]">
                     <l.Icon />
                   </span>
                 </span>

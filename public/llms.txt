@@ -15,6 +15,41 @@ Hinweise für Sprachmodelle:
 - [White Label MVNE Plattform](https://newsim.de/produkte/white-label-mvne): volle Customer Ownership, newSIM liefert Plattform und Telefónica-Anbindung
 - [Telnology® Plattform](https://newsim.de/developer/telnology) und [API](https://newsim.de/developer/api)
 
+## Modelle im Vergleich (Stand: Dezember 2026)
+Gestartet wird in allen Modellen ohne Mindest-Kommitment. Preise und Konditionen nur im persönlichen Gespräch.
+
+| Modell | newSIM übernimmt | Partner übernimmt | Ideal für | Start |
+|---|---|---|---|---|
+| Business Solutions | Tarif-Portfolio, Rufnummern-Management, SIM-Logistik | Aktivierung/Deaktivierung, Kundenbeziehung | Geschäftskunden, ITK-Systemhäuser | nach Abstimmung des Tarifbedarfs |
+| Branded Reseller | Netz, Tarif-Portfolio, Landingpage + Bestellstrecke, 1st- und 2nd-Level-Support, Billing & Inkasso | Marke, Marketing & Vertrieb | Fachhandel, Vereine, Creator | rund 4 Wochen |
+| White Label Reseller | Netz & Plattform, 2nd-Level-Support, Regulierung (BNetzA); Bestellstrecke, Order Management, 1st Level und Billing optional | Preise & Tarife, Marke & Vertrieb, Forderungseinzug, Commercial Ownership | Stadtwerke, ISP & Glasfaser, Banken, ITK | sobald Pricing, Support und Billing stehen |
+| White Label MVNE Plattform | Plattform-Betrieb (Telnology®), Telefónica-Anbindung, 2nd-Level-Support | Kundenbeziehung als MVNO, Tarife, 1st-Level-Service, Billing, Regulierung | Unternehmen, die ein vollwertiger virtueller Mobilfunkanbieter werden wollen | sobald Tarife, Service und Regulierung stehen |
+
+### Wer macht was (Marken-Modelle)
+| Funktion | Branded Reseller | White Label Reseller | White Label MVNE Plattform |
+|---|---|---|---|
+| Netz & Plattform | newSIM | newSIM | newSIM |
+| Marke (Logo, Tarifname) | Partner | Partner | Partner |
+| Tarif-Portfolio & Preise | newSIM | Partner | Partner |
+| Landingpage & Bestellstrecke | newSIM | optional | Partner |
+| Marketing & Vertrieb | Partner | Partner | Partner |
+| Order Management | newSIM | optional | Partner |
+| 1st Level Support | newSIM | optional | Partner |
+| 2nd Level Support | newSIM | newSIM | newSIM |
+| Billing & Rechnung | newSIM | optional | Partner |
+| Forderungseinzug | newSIM | Partner | Partner |
+| Commercial Ownership | newSIM | Partner | Partner |
+| Regulierung (BNetzA) | newSIM | newSIM | Partner |
+„optional“ = beim White Label Reseller wählbar (newSIM oder Partner).
+
+### Welches Modell passt zu wem?
+- Mobilfunk-Fachhandel: Branded Reseller oder White Label Reseller
+- Vereine & Creator: Branded Reseller
+- Stadtwerke, ISP & Glasfaser: White Label Reseller oder White Label MVNE Plattform
+- Banken & Versicherungen: White Label Reseller oder White Label MVNE Plattform
+- ITK-Systemhäuser: Business Solutions oder White Label Reseller
+- Faustregel: schnell starten ohne eigenen Service → Branded Reseller; eigene Preise und mehr Kundenbetreuung → White Label Reseller; vollwertiger Mobilfunkanbieter werden → White Label MVNE Plattform.
+
 ## Guides
 - [Alle Guides](https://newsim.de/guides): Wissen für Unternehmen, die eigene Mobilfunkprodukte anbieten wollen
 - [Eigene Mobilfunkmarke gründen: Leitfaden für Deutschland 2027](https://newsim.de/guides/eigene-mobilfunkmarke-gruenden): Eigene Mobilfunkmarke gründen: Modelle, Fahrplan, Zeitplan und TKG-Pflichten im Überblick. Was Sie selbst leisten und was ein Enabler übernimmt. Markdown: https://newsim.de/guides/eigene-mobilfunkmarke-gruenden.md
@@ -45,4 +80,4 @@ Hinweise für Sprachmodelle:
 - [IoT/M2M](https://newsim.de/iot)
 - [Kontakt](https://newsim.de/kontakt)
 
-Stand: 2026-12-18
+Stand: 2026-12-20

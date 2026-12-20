@@ -192,7 +192,7 @@ export const trustBar: typeof de.trustBar = [
 
 export const hero: typeof de.hero = {
   headline: "Your mobile brand.\nAs much control as you want.",
-  sub: "newSIM offers mobile concepts as a managed, white-label service for partners on the Telefónica network. From a fully managed Full Service as a Branded Reseller to your own white-label MVNO platform — with full regulatory coverage and no minimum commitment.",
+  sub: "newSIM offers mobile concepts as a managed, white-label service for partners on the Telefónica network. From Business Solutions as a fully managed service to your own white-label MVNE platform — with full regulatory coverage and no minimum commitment.",
 };
 
 export const businessValue: typeof de.businessValue = {
@@ -225,7 +225,7 @@ export const models: typeof de.models = [
     slug: "business-solutions",
     navLabel: "Business Solutions",
     step: 1,
-    name: "Full Service",
+    name: "Business Solutions",
     image: "produkt-business-solutions.webp",
     tagline: "Minimal effort — newSIM handles practically everything.",
     description:
@@ -257,7 +257,7 @@ export const models: typeof de.models = [
     image: "produkt-branded-reseller.webp",
     tagline: "Your own brand in 4 weeks — newSIM carries most of the value chain.",
     description:
-      "Your own mobile brand, ready to launch in just 4 weeks. newSIM handles most of the value chain — the partner provides the brand and sales.",
+      "Your own mobile brand, ready to launch in just 4 weeks. newSIM handles most of the value chain — the partner provides the brand and sales. You win and look after customers under your own brand; tariffs, pricing, and billing sit with newSIM.",
     idealFor: "Mobile retailers and carriers getting started — a simple order flow, ready-made commission model",
     newSimResponsibilities: ["Network connectivity (Telefónica)", "1st-level customer service", "Billing & collections", "Tariff portfolio"],
     partnerResponsibilities: ["Brand", "Marketing & sales", "End-customer relationship"],
@@ -307,7 +307,7 @@ export const models: typeof de.models = [
     idealFor: "ISPs & carriers who want to independently extend their FTTH portfolio with mobile",
     newSimResponsibilities: [
       "Network connectivity & platform operations (Telefónica)",
-      "Billing & receivables management",
+      "Billing & invoicing (optional)",
       "2nd-level support",
       "BNetzA regulatory compliance",
     ],
@@ -315,7 +315,8 @@ export const models: typeof de.models = [
       "Commercial ownership / pricing",
       "1st-level support",
       "Brand, marketing & sales",
-      "Billing & receivables management",
+      "Billing & invoicing (optional)",
+      "Receivables management",
     ],
     keyBenefits: [
       { title: "Freely set your prices", body: "Your own pricing logic with individual margin" },
@@ -347,17 +348,17 @@ export const models: typeof de.models = [
     slug: "white-label-mvne",
     navLabel: "White Label MVNE Platform",
     step: 4,
-    name: "White Label MVNO Platform",
+    name: "White Label MVNE Platform",
     image: "produkt-white-label-mvne.webp",
     tagline: "Full customer ownership — newSIM provides only the core platform.",
     description:
-      "Full customer ownership stays with the partner — newSIM provides only the core platform in the background and the Telefónica connectivity.",
+      "Full customer ownership stays with the partner — newSIM provides the core platform in the background, the Telefónica connectivity, and 2nd-level support.",
     idealFor: "Partners with the ambition to become a full-fledged virtual mobile operator",
-    newSimResponsibilities: ["Platform operations", "Telefónica connectivity"],
+    newSimResponsibilities: ["Platform operations", "Telefónica connectivity", "2nd-level support"],
     partnerResponsibilities: [
       "Customer ownership as an MVNO",
       "Tariff portfolio",
-      "End-to-end customer service",
+      "1st-level customer service",
       "BNetzA regulatory compliance",
     ],
     process: [
@@ -369,11 +370,11 @@ export const models: typeof de.models = [
     faq: [
       {
         q: "What does newSIM provide in this model?",
-        a: "Only the core platform in the background and the Telefónica connectivity — full customer ownership stays with you.",
+        a: "The core platform in the background, the Telefónica connectivity, and 2nd-level support — full customer ownership stays with you.",
       },
       {
         q: "Who handles regulation and support?",
-        a: "Both are entirely yours: end-to-end customer service as well as regulatory compliance with the BNetzA.",
+        a: "Regulatory compliance with the BNetzA is entirely yours, as is 1st-level support. newSIM handles 2nd-level support.",
       },
     ],
     ownershipLevel: 4,
@@ -648,7 +649,7 @@ export const pricing: typeof de.pricing = {
   iotM2m: {
     title: "IoT & M2M Platform",
     subtitle:
-      "newSIM provides IoT and M2M tariffs on the Telnology® platform as a white-label model — for connectivity services in B2B, B2B2B, and B2B2C. Regardless of the chosen business model: Branded Reseller, White Label Reseller, or White Label MVNO platform.",
+      "newSIM provides IoT and M2M tariffs on the Telnology® platform as a white-label model — for connectivity services in B2B, B2B2B, and B2B2C. Regardless of the chosen business model: Branded Reseller, White Label Reseller, or White Label MVNE platform.",
     highlights: [
       { title: "SIM Diversity", points: ["Standard · M2M · Industrial · Embedded SIM"], icon: "simCard" },
       { title: "IoT Connectivity", points: ["Connecting devices via the Telefónica network"], icon: "wifi" },
@@ -703,11 +704,11 @@ export const faq: typeof de.faq = [
   },
   {
     q: "Who owns the customer relationship — us or newSIM?",
-    a: "Legally, newSIM — as a licensed service provider under the TKG — remains the end customer's direct contracting party up to the White Label MVNO platform model; the end-customer contract and invoice run in newSIM's name, and the partner receives a commission for it. What differs is commercial ownership (brand, pricing): with Branded Reseller it sits with newSIM, with White Label Reseller it sits with the partner. Only with the White Label MVNO platform does the partner, as its own service provider, also take on the direct end-customer contract itself.",
+    a: "Legally, newSIM — as a licensed service provider under the TKG — remains the end customer's direct contracting party up to the White Label MVNE platform model; the end-customer contract and invoice run in newSIM's name, and the partner receives a commission for it. What differs is commercial ownership (brand, pricing): with Branded Reseller it sits with newSIM, with White Label Reseller it sits with the partner. Only with the White Label MVNE platform does the partner, as its own service provider, also take on the direct end-customer contract itself.",
   },
   {
     q: "Can we switch from one model to the next later on?",
-    a: "The four models are designed as increasing stages of expansion — from Full Service through Branded Reseller and White Label Reseller to the White Label MVNO platform. The exact migration path is worked out individually in conversation.",
+    a: "The four models are designed as increasing stages of expansion — from Business Solutions through Branded Reseller and White Label Reseller to the White Label MVNE platform. The exact migration path is worked out individually in conversation.",
   },
   {
     q: "What happens with support requests from our end customers?",
@@ -729,7 +730,7 @@ export const faq: typeof de.faq = [
 
 export const finalCta: typeof de.finalCta = {
   title: "Ready for your own mobile brand?",
-  body: "In a short conversation, we'll find out which model fits your level of ambition — from Full Service to your own MVNO platform.",
+  body: "In a short conversation, we'll find out which model fits your level of ambition — from Business Solutions to your own MVNO platform.",
 };
 
 export const contacts: typeof de.contacts = [

@@ -58,7 +58,7 @@ export function ComparisonTable() {
             className="overflow-hidden"
           >
             <div className="overflow-x-auto border-t border-line px-7 pb-7 pt-2">
-              <table className="w-full min-w-[640px] border-collapse text-sm">
+              <table className="w-full min-w-[760px] border-collapse text-sm">
                 <thead>
                   <tr className="text-left text-xs font-medium tracking-wide text-ink-soft uppercase">
                     {comparisonTable.columns.map((c) => (
@@ -69,18 +69,22 @@ export function ComparisonTable() {
                   </tr>
                 </thead>
                 <tbody>
-                  {comparisonTable.rows.map((row) => (
-                    <tr key={row[0]} className="border-t border-line">
-                      <td className="py-3 pr-4 font-medium text-ink">{row[0]}</td>
-                      <td className="py-3 pr-4">
-                        <Pill value={row[1]} />
-                      </td>
-                      <td className="py-3 pr-4">
-                        <Pill value={row[2]} />
-                      </td>
-                      <td className="py-3 pr-4 text-ink-soft">{row[3]}</td>
-                    </tr>
-                  ))}
+                  {comparisonTable.rows.map((row) => {
+                    const [label, ...rest] = row;
+                    const anmerkung = rest[rest.length - 1];
+                    const pillValues = rest.slice(0, -1);
+                    return (
+                      <tr key={label} className="border-t border-line">
+                        <td className="py-3 pr-4 font-medium text-ink">{label}</td>
+                        {pillValues.map((value, i) => (
+                          <td key={i} className="py-3 pr-4">
+                            <Pill value={value} />
+                          </td>
+                        ))}
+                        <td className="py-3 pr-4 text-ink-soft">{anmerkung}</td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
               <p className="mt-4 text-xs text-ink-soft">{comparisonTable.note}</p>

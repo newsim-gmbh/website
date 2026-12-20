@@ -220,7 +220,7 @@ export const trustBar: { icon: IconName; text: string }[] = [
 
 export const hero = {
   headline: "Ihre Mobilfunkmarke.\nSo viel Kontrolle – wie Sie wollen.",
-  sub: "newSIM bietet Mobilfunk Konzepte als Managed Service im White-Label Format für die Partner im Netz der Telefónica an. Vom vollständig gemanagten Full Service als Branded Reseller bis zur eigenen White-Label-MVNO-Plattform — mit voller regulatorischer Abdeckung und ohne Mindest-Kommitment.",
+  sub: "newSIM bietet Mobilfunk Konzepte als Managed Service im White-Label Format für die Partner im Netz der Telefónica an. Von Business Solutions als vollständig gemanagtem Service bis zur eigenen White-Label-MVNE-Plattform — mit voller regulatorischer Abdeckung und ohne Mindest-Kommitment.",
 };
 
 export const businessValue = {
@@ -275,7 +275,7 @@ export const models: BusinessModel[] = [
     slug: "business-solutions",
     navLabel: "Business Solutions",
     step: 1,
-    name: "Full Service",
+    name: "Business Solutions",
     image: "produkt-business-solutions.webp",
     tagline: "Minimaler Aufwand — newSIM übernimmt praktisch alles.",
     description:
@@ -307,7 +307,7 @@ export const models: BusinessModel[] = [
     image: "produkt-branded-reseller.webp",
     tagline: "Eigene Marke in 4 Wochen — newSIM trägt den Großteil der Wertschöpfung.",
     description:
-      "Eigene Mobilfunkmarke in nur 4 Wochen startklar. newSIM übernimmt den Großteil der Wertschöpfung — der Partner liefert Brand und Vertrieb.",
+      "Eigene Mobilfunkmarke in nur 4 Wochen startklar. newSIM übernimmt den Großteil der Wertschöpfung — der Partner liefert Brand und Vertrieb. Sie gewinnen und betreuen die Kunden unter Ihrer Marke; Tarife, Preise und Abrechnung liegen bei newSIM.",
     idealFor: "Mobilfunkfachhändler und Carrier zum Start — einfache Bestellstrecke, fertige Provision",
     newSimResponsibilities: ["Netzanbindung (Telefónica)", "Customer Service 1st Level", "Billing & Inkasso", "Tarif-Portfolio"],
     partnerResponsibilities: ["Brand / Marke", "Marketing & Sales", "Endkundenbeziehung"],
@@ -357,7 +357,7 @@ export const models: BusinessModel[] = [
     idealFor: "ISPs & Carrier, die ihr FTTH-Portfolio um Mobilfunk in Eigenregie erweitern wollen",
     newSimResponsibilities: [
       "Netzanbindung & Plattform-Betrieb (Telefónica)",
-      "Billing & Forderungseinzugsmanagement",
+      "Billing & Rechnung (optional)",
       "2nd Level Support",
       "Regulierung BNetzA",
     ],
@@ -365,7 +365,8 @@ export const models: BusinessModel[] = [
       "Commercial Ownership / Pricing",
       "1st Level Support",
       "Brand, Marketing & Sales",
-      "Billing & Forderungseinzugsmanagement",
+      "Billing & Rechnung (optional)",
+      "Forderungseinzug",
     ],
     keyBenefits: [
       { title: "Tarifpreise frei wählbar", body: "Eigene Pricing-Logik mit individueller Marge" },
@@ -397,17 +398,17 @@ export const models: BusinessModel[] = [
     slug: "white-label-mvne",
     navLabel: "White Label MVNE Plattform",
     step: 4,
-    name: "White Label MVNO Plattform",
+    name: "White Label MVNE Plattform",
     image: "produkt-white-label-mvne.webp",
     tagline: "Volle Customer Ownership — newSIM liefert nur die Kernplattform.",
     description:
-      "Volle Customer Ownership beim Partner — newSIM stellt nur die Kernplattform im Hintergrund und die Telefónica-Anbindung.",
+      "Volle Customer Ownership beim Partner — newSIM stellt die Kernplattform im Hintergrund, die Telefónica-Anbindung und den 2nd Level Support.",
     idealFor: "Partner mit eigenem Ambitionslevel als vollwertiger virtueller Mobilfunkanbieter",
-    newSimResponsibilities: ["Plattform-Betrieb", "Telefónica-Anbindung"],
+    newSimResponsibilities: ["Plattform-Betrieb", "Telefónica-Anbindung", "2nd Level Support"],
     partnerResponsibilities: [
       "Customer Ownership als MVNO",
       "Tarif-Portfolio",
-      "Customer Service End-to-End",
+      "Customer Service 1st Level",
       "Regulierung BNetzA",
     ],
     process: [
@@ -419,11 +420,11 @@ export const models: BusinessModel[] = [
     faq: [
       {
         q: "Was liefert newSIM bei diesem Modell?",
-        a: "Nur die Kernplattform im Hintergrund und die Telefónica-Anbindung — die volle Customer Ownership bleibt bei Ihnen.",
+        a: "Die Kernplattform im Hintergrund, die Telefónica-Anbindung und den 2nd Level Support — die volle Customer Ownership bleibt bei Ihnen.",
       },
       {
         q: "Wer übernimmt Regulierung und Support?",
-        a: "Beides liegt vollständig bei Ihnen: Customer Service End-to-End sowie die Regulierung gegenüber der BNetzA.",
+        a: "Die Regulierung gegenüber der BNetzA liegt vollständig bei Ihnen, ebenso der 1st Level Support. Den 2nd Level Support übernimmt newSIM.",
       },
     ],
     ownershipLevel: 4,
@@ -432,20 +433,21 @@ export const models: BusinessModel[] = [
 ];
 
 export const comparisonTable = {
-  title: "Branded Reseller vs. White Label Partner im direkten Vergleich",
-  note: '"optional" = beim White Label Modell wählbar',
-  columns: ["Funktion", "Branded Reseller", "White Label Partner", "Anmerkung"],
+  title: "Die drei Marken-Modelle im Vergleich",
+  note: '"optional" = beim White Label Reseller wählbar (newSIM oder Partner)',
+  columns: ["Funktion", "Branded Reseller", "White Label Reseller", "White Label MVNE Plattform", "Anmerkung"],
   rows: [
-    ["Brand (Logo)", "Partner", "Partner", "Logo / Tarifname"],
-    ["Tarif-Portfolio", "newSIM", "Partner", "GB-Volumen / Bandbreite"],
-    ["Landing Page", "newSIM", "optional", "Bestellstrecke"],
-    ["Marketing & Sales", "Partner", "Partner", "Abschlussprovision an Partner"],
-    ["Order Management", "newSIM", "optional", "Web-Interface oder API"],
-    ["1st Level Support", "newSIM", "optional", "Eigene Kundenhotline beim Partner"],
-    ["2nd Level Support", "newSIM", "newSIM", "Technische Eskalation"],
-    ["Billing & Rechnung", "newSIM", "optional", "Rechnungsservice & Versand"],
-    ["Forderungseinzug", "newSIM", "Partner", "Inkasso & Mahnwesen"],
-    ["Commercial Ownership", "newSIM", "Partner", "Wer besitzt die Kundenbeziehung"],
+    ["Brand (Logo)", "Partner", "Partner", "Partner", "Logo / Tarifname"],
+    ["Tarif-Portfolio", "newSIM", "Partner", "Partner", "GB-Volumen / Bandbreite"],
+    ["Landing Page", "newSIM", "optional", "Partner", "Bestellstrecke"],
+    ["Marketing & Sales", "Partner", "Partner", "Partner", "Abschlussprovision an Partner"],
+    ["Order Management", "newSIM", "optional", "Partner", "Web-Interface oder API"],
+    ["1st Level Support", "newSIM", "optional", "Partner", "Eigene Kundenhotline beim Partner"],
+    ["2nd Level Support", "newSIM", "newSIM", "newSIM", "Technische Eskalation"],
+    ["Billing & Rechnung", "newSIM", "optional", "Partner", "Rechnungsservice & Versand"],
+    ["Forderungseinzug", "newSIM", "Partner", "Partner", "Inkasso & Mahnwesen"],
+    ["Commercial Ownership", "newSIM", "Partner", "Partner", "Wer besitzt die Kundenbeziehung"],
+    ["Regulierung (BNetzA)", "newSIM", "newSIM", "Partner", "Diensteanbieter nach TKG"],
   ],
 };
 
@@ -746,7 +748,7 @@ export const pricing = {
   iotM2m: {
     title: "IoT- & M2M-Plattform",
     subtitle:
-      "newSIM stellt IoT- und M2M-Tarife auf der Telnology®-Plattform als White-Label-Modell zur Verfügung — für Konnektivitäts-Dienstleistungen im B2B, B2B2B und B2B2C. Unabhängig vom gewählten Geschäftsmodell: Branded Reseller, White Label Reseller oder White Label MVNO-Plattform.",
+      "newSIM stellt IoT- und M2M-Tarife auf der Telnology®-Plattform als White-Label-Modell zur Verfügung — für Konnektivitäts-Dienstleistungen im B2B, B2B2B und B2B2C. Unabhängig vom gewählten Geschäftsmodell: Branded Reseller, White Label Reseller oder White Label MVNE-Plattform.",
     highlights: [
       { title: "SIM Diversity", points: ["Standard · M2M · Industrial · Embedded SIM"], icon: "simCard" as const },
       { title: "IoT Connectivity", points: ["Anbindung von Devices über das Telefónica-Netz"], icon: "wifi" as const },
@@ -802,11 +804,11 @@ export const faq: { q: string; a: string }[] = [
   },
   {
     q: "Wer hat die Kundenbeziehung — wir oder newSIM?",
-    a: "Rechtlich ist newSIM als Diensteanbieter gemäß TKG bis zur White-Label-MVNO-Plattform der direkte Vertragspartner des Endkunden — Endkundenvertrag und Rechnung laufen im Namen newSIM, der Partner erhält dafür Provision. Was sich unterscheidet, ist die Commercial Ownership (Marke, Pricing): Beim Branded Reseller liegt sie bei newSIM, beim White Label Reseller beim Partner. Erst bei der White-Label-MVNO-Plattform übernimmt der Partner als eigener Diensteanbieter auch den direkten Endkundenvertrag selbst.",
+    a: "Rechtlich ist newSIM als Diensteanbieter gemäß TKG bis zur White-Label-MVNE-Plattform der direkte Vertragspartner des Endkunden — Endkundenvertrag und Rechnung laufen im Namen newSIM, der Partner erhält dafür Provision. Was sich unterscheidet, ist die Commercial Ownership (Marke, Pricing): Beim Branded Reseller liegt sie bei newSIM, beim White Label Reseller beim Partner. Erst bei der White-Label-MVNE-Plattform übernimmt der Partner als eigener Diensteanbieter auch den direkten Endkundenvertrag selbst.",
   },
   {
     q: "Können wir später von einem Modell ins nächste wechseln?",
-    a: "Die vier Modelle sind als steigende Ausbaustufen konzipiert — von Full Service über Branded Reseller und White Label Reseller bis zur White Label MVNO Plattform. Der genaue Wechselpfad wird individuell im Gespräch geklärt.",
+    a: "Die vier Modelle sind als steigende Ausbaustufen konzipiert — von Business Solutions über Branded Reseller und White Label Reseller bis zur White Label MVNE Plattform. Der genaue Wechselpfad wird individuell im Gespräch geklärt.",
   },
   {
     q: "Was passiert mit Support-Anfragen unserer Endkunden?",
@@ -828,7 +830,7 @@ export const faq: { q: string; a: string }[] = [
 
 export const finalCta = {
   title: "Bereit für Ihre eigene Mobilfunkmarke?",
-  body: "In einem kurzen Gespräch klären wir, welches Modell zu Ihrem Ambitionslevel passt — vom Full Service bis zur eigenen MVNO-Plattform.",
+  body: "In einem kurzen Gespräch klären wir, welches Modell zu Ihrem Ambitionslevel passt — von Business Solutions bis zur eigenen MVNO-Plattform.",
 };
 
 export const contacts: { name: string; role: string; email: string; phone?: string }[] = [

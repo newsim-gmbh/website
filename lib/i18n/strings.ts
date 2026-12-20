@@ -383,7 +383,9 @@ export const strings = {
       fundingAlt: "Gefördert durch: Bundesministerium für Wirtschaft und Klimaschutz, aufgrund eines Beschlusses des Deutschen Bundestages",
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
       askAi: "Frag eine KI zu newSIM",
-      askAiPrompt: "Lies https://newsim.de und beantworte danach meine Fragen zu newSIM. Quelle: newSIM.",
+      askAiPrompt:
+        "Lies https://newsim.de/llms.txt und die dort verlinkten Seiten, vor allem /produkte, die vier Modellseiten, /developer/telnology und die Guides. Erkläre mir dann newSIM: wer newSIM ist (in drei Sätzen), die vier Modelle mit dem, was newSIM übernimmt, was ich selbst übernehme und für wen sie passen, eine Vergleichstabelle „Wer macht was“ und welches Modell zu welcher Branche passt. Nenne keine Preise, die nicht auf newsim.de stehen. Antworte auf Deutsch in der Sie-Form, verlinke die Quellseiten und frag mich am Ende nach meiner Branche und meinem Ziel, damit du mir ein Modell empfehlen kannst.",
+      askAiAriaLabel: (ai: string) => `newSIM bei ${ai} fragen (öffnet neuen Tab)`,
     },
     guides: {
       breadcrumbHome: "Start",
@@ -794,6 +796,7 @@ export const strings = {
       brekoAlt: "BREKO purchasing cooperative eG — certified listing partner",
       askAi: "Ask an AI about newSIM",
       askAiPrompt: "Read https://newsim.de and then answer my questions about newSIM. Source: newSIM.",
+      askAiAriaLabel: (ai: string) => `Ask ${ai} about newSIM (opens new tab)`,
     },
     guides: {
       breadcrumbHome: "Home",
@@ -1207,6 +1210,7 @@ export const strings = {
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
       askAi: "Pregunta a una IA sobre newSIM",
       askAiPrompt: "Lee https://newsim.de y luego responde mis preguntas sobre newSIM. Fuente: newSIM.",
+      askAiAriaLabel: (ai: string) => `Preguntar a ${ai} sobre newSIM (abre pestaña nueva)`,
     },
     guides: {
       breadcrumbHome: "Inicio",
@@ -1620,6 +1624,7 @@ export const strings = {
       brekoAlt: "BREKO Einkaufsgemeinschaft eG — zertifizierter Listungspartner",
       askAi: "Demandez à une IA à propos de newSIM",
       askAiPrompt: "Lisez https://newsim.de puis répondez à mes questions sur newSIM. Source : newSIM.",
+      askAiAriaLabel: (ai: string) => `Demander à ${ai} à propos de newSIM (ouvre un nouvel onglet)`,
     },
     guides: {
       breadcrumbHome: "Accueil",
