@@ -1,10 +1,10 @@
 {
   "url": "https://newsim.de/en/guides",
   "seoTitle": "Guides: Start Your Own Mobile Brand, MVNO, eSIM & Tariffs | newSIM",
-  "metaDescription": "Practical guides for companies that want to offer their own mobile products: MVNO, costs, models, your own tariffs, and eSIM – in English, with sources.",
+  "metaDescription": "Practical guides for your own mobile products: MVNO, MVNE, costs, models, tariffs, eSIM, and industries such as utilities, retail, and apps – with sources.",
   "eyebrow": "newSIM Guides",
   "h1": "Knowledge for your own mobile brand.",
-  "lead": "Practical guides for companies that want to offer their own mobile products: MVNO, costs, models, your own tariffs, and eSIM – in English, with sources and expert review.",
+  "lead": "Practical guides for companies that want to offer their own mobile products: MVNO, costs, models, your own tariffs, eSIM, and solutions for your industry – in English, with sources and expert review.",
   "searchPlaceholder": "Search guides, e.g. \"MVNO costs\"",
   "popular": [
     ["Your own mobile brand", "eigene-mobilfunkmarke-gruenden"],
@@ -31,7 +31,7 @@
     "faq": ["Quick answers", "The most common questions"],
     "glossary": "Glossary"
   },
-  "categories": ["All", "Building a brand", "Basics", "Models & Costs", "Tariffs & SIM"],
+  "categories": ["All", "Building a brand", "Basics", "Models & Costs", "Tariffs & SIM", "Industries"],
   "faq": [
     {
       "q": "Do I need my own mobile network for my own mobile brand?",
@@ -56,13 +56,15 @@
   ],
   "glossary": [
     { "term": "MVNO", "guide": "mvno-mvne-mvna-unterschied" },
-    { "term": "MVNE", "guide": "mvno-mvne-mvna-unterschied" },
+    { "term": "MVNE", "guide": "was-ist-ein-mvne" },
     { "term": "MVNA", "guide": "mvno-mvne-mvna-unterschied" },
     { "term": "Full MVNO", "guide": "mvno-mvne-mvna-unterschied" },
     { "term": "Light MVNO", "guide": "mvno-mvne-mvna-unterschied" },
     { "term": "Service provider", "guide": "mvno-deutschland" },
     { "term": "Branded Reseller", "guide": "branded-reseller-oder-white-label" },
     { "term": "White Label Reseller", "guide": "branded-reseller-oder-white-label" },
+    { "term": "White Label Mobile Service", "guide": "white-label-mobilfunk" },
+    { "term": "Quad Play", "guide": "mobilfunk-stadtwerke-glasfaser" },
     { "term": "Customer Ownership", "guide": "branded-reseller-oder-white-label" },
     { "term": "Commercial Ownership", "guide": "branded-reseller-oder-white-label" },
     { "term": "eSIM", "guide": "eigene-esim-sim-karte-anbieten" },
