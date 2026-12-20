@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mobilfunk-vereine-creator#article",
+      "headline": "Mobilfunk für Vereine und Creator: eigener Tarif für Mitglieder und Fans",
+      "description": "Vereinstarif Handy: So bieten Vereine und Creator einen eigenen Mobilfunktarif für Mitglieder und Fans an. Mit Beispielen, Verdienst, Ablauf und Risiken.",
+      "abstract": "Ein Vereinstarif fürs Handy ist ein Mobilfunktarif unter dem Namen eines Vereins, den Mitglieder und Fans abschließen. Creator bieten auf dieselbe Weise einen Tarif für ihre Community an. Technik, Abrechnung und Service übernimmt ein Plattformpartner; Verein oder Creator bringen Marke und Reichweite ein und erhalten im Branded-Reseller-Modell eine Provision je aktivem Vertrag.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/mobilfunk-vereine-creator",
+      "image": "https://newsim.de/og/guides/mobilfunk-vereine-creator.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "Vereinstarif Handy",
+        "Mobilfunk Verein",
+        "Fan-Tarif",
+        "Influencer eigene Mobilfunkmarke",
+        "Creator Tarif",
+        "Handytarif für Vereinsmitglieder",
+        "eigener Handytarif Verein"
+      ],
+      "citation": [
+        "https://www.horizont.net/marketing/nachrichten/-E-Plus-bietet-BVB-Tarif-an-85896",
+        "https://www.teltarif.de/a/fcb-mobil/",
+        "https://www.handyhase.de/fcb-mobil/",
+        "https://www.fanatik.com.tr/besiktas/kartalcellde-hedef-200-bin-abone-149036",
+        "https://www.androidcentral.com/phones/carriers/t-mobile-completes-mint-mobile-acquisition",
+        "https://techcrunch.com/2025/09/02/mrbeast-reportedly-plans-to-launch-a-phone-company",
+        "https://www.dfb.de/news/30-millionen-mitgliedschaften-dosb-verzeichnet-dritten-rekordwert-in-folge",
+        "https://www.gesetze-im-internet.de/uwg_2004/__5a.html",
+        "https://www.ihk-nuernberg.de/ihr-unternehmen/rechtsinformationen-fuer-unternehmen/internetrecht-recht-des-e-commerce/influencer-marketing",
+        "https://www.gesetze-im-internet.de/ao_1977/__64.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mobilfunk-vereine-creator#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist ein Vereinstarif fürs Handy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Vereinstarif ist ein Mobilfunktarif, der unter dem Namen und im Design eines Vereins verkauft wird. Mitglieder und Fans schließen ihn wie einen normalen Handyvertrag ab. Netz, Abrechnung und Kundenservice stellt ein Plattformpartner im Hintergrund. Der Verein erhält dafür meist eine Provision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viel verdient ein Verein an einem eigenen Handytarif?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt von der Zahl der aktiven Verträge und der vereinbarten Provision ab. Im Branded-Reseller-Modell gibt es eine feste monatliche Provision je aktivem Vertrag und eine einmalige Abschlussprovision. Die Höhe wird individuell vereinbart und nicht veröffentlicht. Entscheidend ist, wie viele Mitglieder und Fans den Tarif dauerhaft nutzen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf ein gemeinnütziger Verein einen eigenen Mobilfunktarif anbieten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein eigener Tarif ist für gemeinnützige Vereine nicht grundsätzlich ausgeschlossen. Provisionseinnahmen können aber zu einem steuerpflichtigen wirtschaftlichen Geschäftsbetrieb gehören. Nach § 64 Abs. 3 AO fallen keine Körperschaft- und Gewerbesteuer an, wenn solche Einnahmen insgesamt 50.000 Euro im Jahr nicht übersteigen. Klären Sie die Einordnung vorab mit Ihrem Steuerberater; dieser Guide ist keine Rechtsberatung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ein Influencer Werbung für seinen eigenen Handytarif kennzeichnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wer für den Tarif eine Provision erhält, sollte Beiträge dazu als Werbung kennzeichnen. Nach § 5a Abs. 4 UWG muss der kommerzielle Zweck erkennbar sein; bei einer Gegenleistung wird er vermutet. Empfohlen sind die Begriffe „Werbung“ oder „Anzeige“ am Anfang des Beitrags. Im Zweifel hilft eine rechtliche Prüfung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Promis und Creator haben eine eigene Mobilfunkmarke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein bekanntes Beispiel ist Mint Mobile in den USA, an der Schauspieler Ryan Reynolds beteiligt war. T-Mobile hat Mint 2024 für 1,35 Milliarden US-Dollar übernommen. 2025 wurde über Pläne von YouTuber MrBeast für eine eigene Mobilfunkmarke berichtet. In Deutschland gab es Fan-Tarife von Fußballvereinen, etwa FCB mobil des FC Bayern im Telekom-Netz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer ist bei einem Vereinstarif Vertragspartner der Fans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Branded-Reseller-Modell ist der Plattformpartner Vertragspartner der Fans, bei newSIM also newSIM. Er trägt die Pflichten gegenüber der Bundesnetzagentur, stellt die Rechnung und betreut die Kunden. Der Verein liefert Marke und Vertrieb. Selbst Vertragspartner wird ein Verein erst als eigener Mobilfunkanbieter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es auch Handyverträge für den Verein selbst, etwa für Trainer und Geschäftsstelle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, Vereine können Mobilfunk auch für eigene Anschlüsse beziehen, zum Beispiel für Geschäftsstelle, Trainer oder Ordnerdienst. Das ist ein anderes Produkt als ein Fan-Tarif. Bei newSIM heißt es Business Solutions: newSIM stellt Tarife, Rufnummern und SIM-Logistik, der Verein aktiviert und verwaltet die Anschlüsse."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mobilfunk für Vereine und Creator",
+          "item": "https://newsim.de/guides/mobilfunk-vereine-creator"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/mobilfunk-vereine-creator#howto",
+      "name": "Einen Vereinstarif oder Creator-Tarif starten",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Vorab: Ziel, Zielgruppe und Potenzial klären und mit einer einfachen Rechnung prüfen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Vorab: Vorstand oder Management einbinden, Steuerfragen, Datenschutz und Werbekennzeichnung klären."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Woche 1: Kickoff und Vertragsabschluss mit dem Plattformpartner."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Woche 2: Branding von Landingpage und Bestellstrecke im eigenen Design."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Woche 3: Tarifauswahl und Provisionsmodell einrichten, Fan-Vorteile festlegen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Woche 4: Launch über Stadion, Newsletter und Social Media, danach laufend kommunizieren."
+        }
+      ]
+    }
+  ]
+}

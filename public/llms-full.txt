@@ -1,6 +1,6 @@
 # newSIM Guides – Volltext
 
-> Alle freigegebenen Guides von newsim.de/guides als Markdown. Stand 18.12.2026.
+> Alle freigegebenen Guides von newsim.de/guides als Markdown. Stand 19.12.2026.
 
 # Eigene Mobilfunkmarke gründen: Leitfaden für Deutschland 2027
 
@@ -1390,3 +1390,1195 @@ Die eSIM selbst ist nicht unsicherer als eine Karte. Das Risiko liegt im Prozess
 6. Global eSIM adoption grows as travel, business, and IoT drive momentum (21.08.2025) – TelecomLead (mit Daten von GSMA Intelligence): https://telecomlead.com/smart-phone/global-esim-adoption-grows-as-travel-business-and-iot-drive-momentum-122244
 7. iPhone Air – Technische Daten – Apple: https://www.apple.com/de/iphone-air/specs/
 8. eSIM-Hacking: So verschaffen sich Cyberkriminelle Zugang zu eurem Online-Banking (19.03.2024) – netzwelt.de: https://www.netzwelt.de/news/228880-esim-hacking-so-verschaffen-cyberkriminelle-zugang-eurem-online-banking.html
+
+
+---
+
+# Was ist ein MVNE? Aufgaben, Auswahl und 10 Fragen an Ihren Anbieter
+
+Quelle: https://newsim.de/guides/was-ist-ein-mvne · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+Ein MVNE (Mobile Virtual Network Enabler) ist ein Technikdienstleister, der Mobilfunkmarken ohne eigenes Netz die Plattform im Hintergrund liefert: Abrechnung, SIM und eSIM, Rufnummernmitnahme und Netzanbindung. Er verkauft nur an Unternehmen. Bei der Auswahl zählt vor allem, wer Vertragspartner des Endkunden ist, welches Netz dahintersteht und wie Sie später wieder herauskommen.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| MVNE | Technikdienstleister im Hintergrund, nur für Unternehmen, für Endkunden unsichtbar |
+| Enge Definition (Bundesnetzagentur) | Vorleistungsanbieter mit eigenem Kernnetz, aber ohne Funknetz (IMSI-Nummernplan) |
+| Kernleistungen | BSS, Billing und Rating, Netzanbindung, SIM und eSIM, Rufnummernmitnahme, regulatorische Prozesse |
+| Wichtigste Auswahlfrage | Wer ist Vertragspartner des Endkunden (Customer Ownership)? |
+| Rufnummernmitnahme | Unterbrechung beim Anbieterwechsel höchstens ein Arbeitstag (§ 59 TKG) |
+| newSIM | White Label MVNE Plattform im Telefónica-Netz, ohne Mindestabnahme, Konditionen im persönlichen Gespräch |
+
+Ein MVNE (Mobile Virtual Network Enabler) ist ein Technikdienstleister, der Mobilfunkmarken ohne eigenes Netz die Plattform im Hintergrund liefert. Dazu gehören Abrechnung, SIM- und eSIM-Verwaltung, Rufnummernmitnahme und die Anbindung an das Netz eines Netzbetreibers. Endkunden sehen den MVNE nicht, er verkauft nur an Unternehmen. Dieser Guide zeigt, was ein MVNE konkret liefert, welche Arten es gibt und welche Pflichten bei Ihnen bleiben. Zum Schluss erhalten Sie 10 Fragen für das erste Gespräch mit einem Anbieter. Stand Dezember 2026.
+
+## Was ist ein MVNE – und wie grenzt er sich vom MVNO ab?
+
+Ein MVNE ist der Ermöglicher einer Mobilfunkmarke: Er betreibt die Technik, mit der ein MVNO Tarife verkauft, freischaltet und abrechnet. Der MVNO (Mobile Virtual Network Operator, virtueller Netzbetreiber ohne eigenes Funknetz) hat die Marke und die Kunden. Der MVNA (Mobile Virtual Network Aggregator) kauft Netzleistung im Großhandel und gibt sie weiter. Die drei Rollen im Detail erklärt der Guide [MVNO, MVNE und MVNA im Vergleich](https://newsim.de/guides/mvno-mvne-mvna-unterschied).
+
+Für den Begriff MVNE gibt es eine enge und eine weite Lesart.
+
+**Die enge Definition der Bundesnetzagentur:** Im IMSI-Nummernplan ist ein MVNE ein Erbringer von Vorleistungen für Mobilfunkanbieter. Er verfügt über ein Kernnetz, aber über kein Funknetz. Zum Kernnetz gehören dort mindestens ein Heimatregister (HLR, die Teilnehmerdatenbank), eine Vermittlungseinrichtung und eine Zusammenschaltung mit einem weiteren Netzbetreiber. Nur wer diese Technik hat, kann eigene SIM-Kennungen (IMSI-Blöcke) beantragen.
+
+**Die weite Lesart im Markt:** Auch Anbieter, die vor allem Plattform, Abrechnung und Netzanbindung liefern, nennen sich MVNE. Die Kernnetz-Funktionen kommen dann vom Netzbetreiber. Auch die englische Wikipedia beschreibt Kernnetz-Elemente als Teil der MVNE-Leistung nur „je nach Betriebsmodell“.
+
+Für Ihre Entscheidung heißt das: Das Kürzel allein sagt wenig. Fragen Sie jeden Anbieter, welche Systeme er selbst betreibt und welche vom Netzbetreiber kommen.
+
+## Was liefert ein MVNE?
+
+Ein MVNE liefert alle Systeme und Prozesse zwischen Funknetz und Marke: Plattform, Abrechnung, SIM, Rufnummernmitnahme und Netzanbindung. Welche Bausteine im Paket stecken, unterscheidet sich je Anbieter. Die Tabelle zeigt die üblichen Bausteine und die Punkte, die Sie prüfen sollten.
+
+| Baustein | Was dahintersteckt | Worauf Sie achten sollten |
+|---|---|---|
+| BSS (Business Support System) | Software für Tarifkatalog, Bestellungen, Kundenverwaltung und Reporting | Zugriff per Portal und API, eigene Auswertungen |
+| Billing und Rating | Rating bewertet jede Verbindung nach Tarif, Grundlage sind Verbindungsdatensätze (CDR). Billing erstellt daraus Rechnung, Lastschrift und Mahnung | Wer stellt die Rechnung aus, wer trägt den Zahlungsausfall? |
+| Netzanbindung | Anschluss an einen Netzbetreiber, Vorleistungsvertrag, je nach Modell Kernnetz-Funktionen | Welches Netz, welche Technik (LTE, 5G), wer hält den Vertrag mit dem Netzbetreiber? |
+| SIM und eSIM | Kartenverwaltung, Versand, Retouren; eSIM-Profile werden digital aufs Gerät geladen | Zeit bis zur Aktivierung, Online-Identifizierung in der Bestellung |
+| Rufnummernmitnahme (MNP) | Portierung der bisherigen Nummer beim Anbieterwechsel | Automatisierter Ablauf; nach § 59 TKG darf der Dienst höchstens einen Arbeitstag ausfallen |
+| Regulatorische Prozesse | Bestandsdaten vor der Freischaltung (§ 172 TKG), automatisiertes Auskunftsverfahren nach TR-AAV, Meldungen | Was übernimmt der MVNE, was bleibt bei Ihnen? |
+| Kundenservice (optional) | 1st Level (erste Anlaufstelle), 2nd Level (technische Klärung), Hotline | Welche Stufe übernimmt wer, zu welchen Zeiten? |
+
+Bei der Rufnummernmitnahme lohnt ein genauer Blick. § 59 TKG sieht Entschädigungen für Endkunden vor, wenn ein Wechsel länger dauert. Ein sauber automatisierter Prozess beim MVNE schützt Sie vor Ärger und Kosten. Was bei eSIM und SIM-Karte unter eigener Marke zählt, zeigt der Guide [eigene eSIM und SIM-Karte anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+
+## Welche Arten von MVNE gibt es?
+
+Im Markt finden Sie drei typische Ausprägungen: MVNE mit eigenem Kernnetz, Plattform-MVNE und Enabler mit Anbieterrolle. Der wichtigste Unterschied ist die Customer Ownership. Gemeint ist, wer gegenüber Endkunde und Bundesnetzagentur Vertragspartner ist.
+
+| Ausprägung | Was der MVNE selbst betreibt | Vertragspartner des Endkunden | Ihre Rolle |
+|---|---|---|---|
+| MVNE mit eigenem Kernnetz | Kernnetz mit HLR, eigene SIM-Kennungen, Plattform | Sie als MVNO | Anbieter mit allen TKG-Pflichten |
+| Plattform-MVNE | BSS, Billing, Prozesse, Netzanbindung; Kernnetz beim Netzbetreiber | Sie als MVNO | Anbieter, technisch ähnlich einem Light MVNO |
+| Enabler mit Anbieterrolle | Plattform und Anbieterpflichten | in der Regel der Enabler | Branded oder White Label Reseller |
+
+Diese Einteilung ist eine Orientierung, keine amtliche Systematik. Die Netzbetreiber verwenden eigene Begriffe. Telefónica nennt als Partnermodelle Branded Reseller, Service Provider und MVNO. Vodafone unterscheidet Light MVNO und Full MVNO. Der Begriff MVNE taucht in beiden Partnerseiten nicht auf. Er beschreibt die Rolle zwischen Netz und Marke, die oft ein dritter Anbieter übernimmt.
+
+Welche Unternehmen diese Rollen in Deutschland anbieten, vergleicht der Guide MVNE-Anbieter in Deutschland.
+
+## Wann brauchen Sie einen MVNE?
+
+Sie brauchen einen MVNE, wenn Sie Mobilfunk unter eigener Marke verkaufen wollen, Plattform und Netzanbindung aber nicht selbst aufbauen. Typisch sind vier Situationen:
+
+- **Eigene Tarife und eigene Kundenverträge:** Sie wollen als MVNO auftreten, haben aber kein eigenes Technikteam für Kernnetz und Abrechnung.
+- **Schneller Start ohne eigene Regulierung:** Sie wollen zuerst Erfahrung sammeln. Dann passt ein Enabler, der als Anbieter auftritt, und Sie starten als Reseller. Den Vergleich der Reseller-Modelle finden Sie unter [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label).
+- **Mobilfunk im eigenen Produkt:** Sie wollen Bestellung und Verwaltung in Ihre App, Ihr Kundenportal oder Ihre Abrechnung einbauen. Dann ist die API (Programmierschnittstelle) des MVNE entscheidend.
+- **Bündel mit bestehenden Produkten:** Stadtwerke und Glasfaseranbieter kombinieren Mobilfunk mit Strom oder Internet.
+
+Keinen MVNE brauchen Sie in zwei Fällen. Vermitteln Sie nur Verträge eines Netzbetreibers gegen Provision, genügt ein Händlervertrag. Wollen Sie als Full MVNO eigene Kerntechnik betreiben, verhandeln Sie direkt mit einem Netzbetreiber und bauen eigene Systeme auf. Welche Kosten hinter den Modellen stehen, zeigt der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland).
+
+## Wie wählen Sie einen MVNE aus?
+
+Sie wählen einen MVNE am besten in fünf Schritten aus: erst Rolle und Netz festlegen, dann Anbieter mit denselben Fragen vergleichen.
+
+1. **Rolle festlegen:** Wollen Sie selbst Vertragspartner des Endkunden sein oder als Reseller starten?
+2. **Netz festlegen:** Prüfen Sie die Netzqualität in Ihrer Region und die benötigte Technik wie 5G und eSIM.
+3. **Longlist bilden:** Wählen Sie drei bis fünf MVNE oder Enabler, die zu Rolle und Netz passen.
+4. **Vergleichen:** Stellen Sie allen Anbietern die 10 Fragen aus der Checkliste. Lassen Sie sich die Antworten schriftlich geben.
+5. **Prüfen:** Lassen Sie sich Portal und API vorführen, führen Sie ein Referenzgespräch und prüfen Sie den Vertragsentwurf auf Service-Level und Exit.
+
+## Checkliste: Welche 10 Fragen sollten Sie einem MVNE stellen?
+
+Diese 10 Fragen decken die Punkte ab, die später am meisten Geld oder Zeit kosten: Netz, Ownership, Technik, Vertrag und Regulierung. Stellen Sie sie jedem Anbieter in derselben Form.
+
+1. **Netz: In welchem Netz laufen die Tarife, mit welcher Technik?** Fragen Sie nach LTE, 5G und Abdeckung in Ihrer Region. Ein späterer Netzwechsel bedeutet für Ihre Kunden meist neue SIM-Karten.
+2. **Customer Ownership: Wer ist Vertragspartner des Endkunden gegenüber der Bundesnetzagentur?** Fragen Sie zusätzlich nach der Commercial Ownership: Wer setzt die Preise, holt das Lastschriftmandat ein und stellt die Rechnung?
+3. **API: Welche Funktionen gibt es per Schnittstelle, und kommen Rückmeldungen in Echtzeit?** Lassen Sie sich die Dokumentation vor dem Vertrag zeigen. Prüfen Sie, ob die API denselben Umfang hat wie das Portal.
+4. **eSIM: Wie kommt das eSIM-Profil zum Kunden, und wie lange dauert es bis zur Aktivierung?** Wichtig ist auch, ob die Online-Identifizierung integriert ist.
+5. **Zeit bis Launch: Wie viele Wochen vergehen vom Vertrag bis zum ersten Kunden?** Fragen Sie auch, was Sie selbst liefern müssen: Ansprechpartner, Technik, Inhalte.
+6. **Mindestabnahme: Gibt es Mindestmengen, Mindestumsätze oder Volumenzusagen?** Solche Zusagen erhöhen Ihr Risiko im Anlauf deutlich.
+7. **Exit und Modellwechsel: Was passiert mit Kunden, Rufnummern und Daten bei einem Wechsel?** Klären Sie, ob Sie später in ein anderes Modell wechseln können. Klären Sie auch, in welchem Format Sie Ihre Daten bei Vertragsende erhalten.
+8. **Service-Level: Welche Verfügbarkeit und Reaktionszeiten sagt der Anbieter schriftlich zu?** Ein Service Level Agreement (SLA) regelt das, inklusive Eskalationswegen und Wartungsfenstern.
+9. **Regulierung: Welche Pflichten übernimmt der MVNE, welche bleiben bei Ihnen?** Gehen Sie Meldepflicht, Bestandsdaten, Auskunftsverfahren und Rufnummernmitnahme einzeln durch.
+10. **Referenzen: Wie viele Marken laufen auf der Plattform?** Fragen Sie, ob der Anbieter selbst eine Marke betreibt und ob Sie mit einem Partner sprechen können.
+
+**Tipp:** Bewerten Sie jede Antwort mit „klar“, „unklar“ oder „fehlt“. Mehr als zwei „fehlt“ sind ein Warnsignal.
+
+## Welche Pflichten übernimmt ein MVNE – und welche bleiben bei Ihnen?
+
+Das hängt von Ihrer Rolle ab: Treten Sie selbst als Anbieter (MVNO) auf, tragen Sie die Pflichten nach dem Telekommunikationsgesetz (TKG). Im Reseller-Modell trägt sie in der Regel der Enabler. Ein MVNE kann die Technik für alle Pflichten liefern. Die rechtliche Verantwortung geht dadurch aber nicht automatisch auf ihn über.
+
+Als Anbieter tragen Sie unter anderem diese Pflichten (Auswahl, keine Rechtsberatung):
+
+- **Meldepflicht (§ 5 TKG):** Wer öffentlich zugängliche Telekommunikationsdienste erbringt, meldet Aufnahme, Änderung und Ende der Tätigkeit unverzüglich bei der Bundesnetzagentur.
+- **Bestandsdaten (§ 172 TKG):** Name, Anschrift, Geburtsdatum und Rufnummer werden vor der Freischaltung erhoben. Bei Prepaid prüfen Sie die Identität anhand eines Dokuments.
+- **Auskunftsverfahren (§ 173 TKG):** Behörden fragen Bestandsdaten automatisiert über die Bundesnetzagentur ab. Die technischen Details regelt die TR-AAV.
+- **Anbieterwechsel (§ 59 TKG):** Der aufnehmende Anbieter leitet Wechsel und Rufnummernmitnahme. Endkunden dürfen dafür kein direktes Entgelt zahlen.
+
+Halten Sie im Vertrag mit dem MVNE fest, wer welchen Prozess betreibt und wer haftet. Klären Sie Ihren Einzelfall rechtlich.
+
+## Wie arbeitet newSIM als MVNE?
+
+newSIM bietet mit der [White Label MVNE Plattform](https://newsim.de/produkte/white-label-mvne) ein MVNE-Modell im Telefónica-Netz an. newSIM betreibt Plattform und Telefónica-Anbindung, Sie sind der Anbieter. Sie übernehmen die volle Customer Ownership als MVNO und Ihr Tarif-Portfolio. Dazu kommen der Kundenservice von Anfang bis Ende und die Regulierung gegenüber der Bundesnetzagentur.
+
+Die Plattform dahinter heißt [Telnology®](https://newsim.de/developer/telnology). Sie ist das Business Support System hinter allen newSIM-Modellen. Ihre vier Kernfunktionen sind Order Management, Product Management, Customer Service sowie Billing und Rating. Partner greifen per API, Web-Interface oder SFTP zu. Die [API](https://newsim.de/developer/api) bietet denselben Funktionsumfang wie die Plattform und liefert Rückmeldungen in Echtzeit.
+
+Der Ablauf im MVNE-Modell hat laut newsim.de vier Schritte:
+
+1. Kickoff und technische Anbindung.
+2. Einrichtung der Telefónica-Netzanbindung.
+3. Aufbau Ihres Tarif-Portfolios und Ihrer Kundenservice-Prozesse.
+4. Live-Start, sobald Tarife, Kundenservice und BNetzA-Regulierung stehen.
+
+Wann Sie live gehen, hängt also vor allem von Ihren eigenen Vorbereitungen ab. Wollen Sie die Anbieterrolle nicht selbst tragen, gibt es die Reseller-Modelle. Dort ist newSIM Vertragspartner des Endkunden. Beim White Label Reseller haben Sie trotzdem die volle Commercial Ownership. Sie setzen die Preise, holen das Lastschriftmandat selbst ein und stellen die Rechnung. Darauf steht der Vermerk „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Wie das im Alltag abläuft, zeigt der Guide [White Label Mobilfunk](https://newsim.de/guides/white-label-mobilfunk). Ein Wechsel zwischen den Modellen ist in der Regel möglich und wird im Gespräch geklärt. Laut BREKO eG ist etwa der Schritt vom Branded ins White-Label-Modell vorgesehen.
+
+> **Aus der Praxis:** So beantwortet newSIM fünf der zehn Fragen aus der Checkliste. Netz: Telefónica mit LTE und 5G, bundesweit. Mindestabnahme: keine, ohne Mindest-Kommitment. API: gleicher Funktionsumfang wie die Plattform, Dokumentation auf Anfrage. eSIM: Die Online-Identifizierung ist in der newSIM-Bestellstrecke integriert, die eSIM ist nach der Bestellung in wenigen Minuten aktiv. Referenzen: 38+ Kooperationspartner unter Vertrag, dazu die eigene Endkundenmarke easyTEL. Für die Reseller-Modelle nennt newSIM exemplarisch 4 bis 6 Wochen vom unterzeichneten NDA bis zum Launch.
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie Mobilfunk unter eigener Marke im Telefónica-Netz anbieten wollen, ohne Plattform und Netzanbindung selbst zu betreiben. Für ein eigenes Kernnetz oder ein anderes Netz ist newSIM nicht der richtige Partner.
+
+- **Passt**, wenn Sie als MVNO volle Customer Ownership wollen und eine fertige Plattform mit Telefónica-Anbindung suchen.
+- **Passt**, wenn Sie ohne Mindestabnahme starten und später mehr Verantwortung übernehmen wollen.
+- **Passt**, wenn Sie Bestellung und Verwaltung per API in eigene Systeme einbinden wollen.
+- **Passt nicht**, wenn Sie ein anderes Netz als Telefónica brauchen.
+- **Passt nicht**, wenn Sie eigene Kerntechnik mit eigenem IMSI-Block betreiben wollen. Dann verhandeln Sie direkt mit einem Netzbetreiber.
+- **Passt nicht**, wenn Sie eine öffentliche Preisliste zum Selbstbuchen suchen. Die Konditionen nennt newSIM im persönlichen Gespräch.
+
+## Häufige Fragen
+
+### Braucht ein MVNE ein eigenes Kernnetz?
+
+Im Sinne des IMSI-Nummernplans der Bundesnetzagentur ja: Dort ist ein MVNE ein Vorleistungsanbieter mit eigenem Kernnetz, aber ohne Funknetz. Nur dann kann er eigene SIM-Kennungen (IMSI-Blöcke) erhalten. Im Marktsprachgebrauch heißen auch Plattformanbieter MVNE, die Kernnetz-Funktionen beim Netzbetreiber nutzen.
+
+### Was ist der Unterschied zwischen MVNE und MVNA?
+
+Der MVNE liefert Technik und Prozesse, also Plattform, Abrechnung, SIM-Verwaltung und Netzanbindung. Der MVNA (Mobile Virtual Network Aggregator) kauft Netzleistung im Großhandel und verkauft sie an kleinere Anbieter weiter. Der eine ist Technikdienstleister, der andere Großhändler. In der Praxis übernimmt ein Anbieter oft beide Rollen.
+
+### Ist „MVNO in a Box“ dasselbe wie ein MVNE?
+
+„MVNO in a Box“ ist ein Marketingbegriff für ein fertig gebündeltes MVNE-Angebot, meist mit Plattform, Tarifen, Bestellstrecke und Service. Ein fester Leistungsumfang ist damit nicht verbunden. Lassen Sie sich deshalb schriftlich geben, welche Bausteine enthalten sind und wer welche Pflichten trägt.
+
+### Wer ist bei einem MVNE Vertragspartner des Endkunden?
+
+Das hängt vom Modell ab. Nutzen Sie eine MVNE-Plattform als eigener MVNO, sind Sie Vertragspartner des Endkunden und tragen die Pflichten nach TKG. Im Reseller-Modell ist es in der Regel der Enabler oder Diensteanbieter im Hintergrund. Klären Sie das vor Vertragsschluss schriftlich.
+
+### Kann man den MVNE später wechseln?
+
+Ja, aber ein Wechsel ist aufwendig und sollte vorab im Vertrag geregelt sein. Wichtig sind Datenexport, Übergabe der Kundenverträge und der Umgang mit Rufnummern. Wechselt dabei auch das Netz oder der Block der SIM-Kennungen, brauchen Ihre Kunden in der Regel neue SIM-Karten oder eSIM-Profile.
+
+### Was sollte im Vertrag mit einem MVNE stehen?
+
+Mindestens: Leistungsumfang je Baustein, Customer und Commercial Ownership, Service-Level mit Verfügbarkeit und Reaktionszeiten, Mindestabnahme oder deren Verzicht, Laufzeit und Kündigung sowie Exit-Regeln mit Datenexport. Dazu gehört eine klare Aufteilung der regulatorischen Pflichten. Lassen Sie den Entwurf rechtlich prüfen.
+
+### Welche Pflichten gegenüber der Bundesnetzagentur bleiben beim MVNO?
+
+Wer selbst öffentlich zugängliche Telekommunikationsdienste erbringt, muss das nach § 5 TKG melden. Dazu kommen unter anderem Bestandsdaten vor der Freischaltung, Anbieterwechsel und Rufnummernmitnahme sowie das automatisierte Auskunftsverfahren. Ein MVNE kann die Technik dafür liefern, die rechtliche Verantwortung bleibt aber beim Anbieter. Diese Antwort ist keine Rechtsberatung.
+
+## Quellen
+
+1. Nummernplan Internationale Kennungen für mobile Teilnehmer (IMSI), konsolidierte Fassung ab 09.05.2024 – Definition MVNO und MVNE – Bundesnetzagentur: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_np.pdf?__blob=publicationFile&v=2
+2. Mobile virtual network enabler – Wikipedia (englisch): https://en.wikipedia.org/wiki/Mobile_virtual_network_enabler
+3. § 59 TKG – Anbieterwechsel und Rufnummernmitnahme – Bundesministerium der Justiz (gesetze-im-internet.de): https://www.gesetze-im-internet.de/tkg_2021/__59.html
+4. § 172 TKG – Daten für Auskunftsersuchen der Sicherheitsbehörden – Bundesministerium der Justiz (gesetze-im-internet.de): https://www.gesetze-im-internet.de/tkg_2021/__172.html
+5. Meldepflicht für Telekommunikationsunternehmen (§ 5 TKG) – Bundesnetzagentur: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Meldepflicht/start.html
+6. Automatisiertes Auskunftsverfahren (§ 173 TKG, TR-AAV) – Bundesnetzagentur: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/start.html
+7. Partner models and MVNO – Telefónica Deutschland: https://www.telefonica.de/partners/partner-models-and-mvno.html
+8. Carrier Services: Light MVNO und Full MVNO – Vodafone: https://www.vodafone.de/business/carrier-services/
+9. BREKO White Label Mobilfunk – BREKO eG: https://breko-eg.de/breko-white-label-mobilfunk/
+
+
+---
+
+# White Label Mobilfunk: So funktioniert es vom Checkout bis zur Rechnung
+
+Quelle: https://newsim.de/guides/white-label-mobilfunk · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+White Label Mobilfunk heißt: Sie verkaufen Handytarife unter Ihrer Marke, ein Plattformpartner liefert Netz, Abrechnungssystem und Regulierung. Als White Label Reseller setzen Sie die Preise, holen das Lastschriftmandat ein und stellen die Rechnung. Vertragspartner des Endkunden bleibt der Plattformpartner. Ein Auftrag läuft in acht Schritten von der Bestellung über Ident, eSIM und Rufnummernmitnahme bis zu Rechnung und Service.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| Was Sie verantworten | Marke, Endkundenpreise, Lastschriftmandat, Rechnung, 1st-Level-Support, Forderungsmanagement |
+| Was der Plattformpartner verantwortet | Netz, Plattform, Rating, SIM und eSIM, Rufnummernmitnahme, 2nd-Level-Support, Regulierung |
+| Vertragspartner des Endkunden | Bei newSIM: newSIM (Customer Ownership), sichtbar im Rechnungsvermerk |
+| Ablauf je Kunde | 8 Schritte: Bestellung, Vertragsinfo, Ident, SIM/eSIM, Mitnahme, Rating, Rechnung, Service |
+| Wichtige Regeln | § 54 TKG (Vertragszusammenfassung), § 59 (Mitnahme), § 61 (Sperre), § 62 (Rechnungsinhalt) |
+| Lastschrift | Gläubiger-ID der Bundesbank nötig; Kunden können 8 Wochen lang zurückbuchen |
+
+White Label Mobilfunk heißt: Sie verkaufen Handytarife unter Ihrer eigenen Marke, und ein Plattformpartner liefert Netz, Abrechnungssystem und Regulierung im Hintergrund. Im Modell White Label Reseller setzen Sie zusätzlich die Preise selbst, holen das Lastschriftmandat ein und stellen die Rechnung. Dieser Guide zeigt den Ablauf Schritt für Schritt: vom Checkout über Identprüfung, eSIM und Rufnummernmitnahme bis zu Rechnung und Kundenservice. Er richtet sich an Stadtwerke, Glasfaseranbieter, Fachhändler und Unternehmen, die den Betrieb verstehen wollen, bevor sie starten. Stand Dezember 2026.
+
+## Was ist White Label Mobilfunk?
+
+White Label Mobilfunk ist Mobilfunk, den ein Unternehmen unter eigener Marke verkauft, während ein Plattformpartner Netzanbindung, Abrechnungssystem und Regulierung betreibt. „White Label“ heißt wörtlich „weißes Etikett“: Das Produkt kommt neutral und bekommt Ihre Marke.
+
+Der Kunde sieht nur Ihre Marke: Website, Bestellstrecke, App, Rechnung und Hotline. Im Hintergrund läuft der Anschluss im Netz eines Netzbetreibers. Den Zugang dazu stellt ein Plattformpartner, meist ein virtueller Mobilfunkanbieter ohne eigenes Funknetz (MVNO) oder ein Plattformdienstleister (MVNE). Wie sich diese Rollen unterscheiden, erklärt der Guide [MVNO, MVNE und MVNA im Vergleich](https://newsim.de/guides/mvno-mvne-mvna-unterschied).
+
+Der Begriff ist am Markt nicht einheitlich. Manche meinen damit jedes Angebot unter fremder Marke. Dieser Guide beschreibt das Modell **White Label Reseller**: Sie bestimmen Preise und Marge selbst und übernehmen dafür Rechnung, Lastschrift und den ersten Kundenkontakt. Beim Branded Reseller verkaufen Sie dagegen fertige Tarife gegen Provision. Den direkten Vergleich zeigt der Guide [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label).
+
+Das Modell ist auch bei Verbänden angekommen. Die BREKO eG bietet ihren Mitgliedern unter dem Namen „BREKO White-Label Mobilfunk“ Mobilfunk mit newSIM an. Laut BREKO eG ist ein späterer Wechsel vom Branded- ins White-Label-Modell möglich.
+
+## Wie läuft White Label Mobilfunk vom Checkout bis zur Rechnung ab?
+
+Ein Kundenauftrag durchläuft beim White Label Mobilfunk acht Schritte: Bestellung, Vertragsinformation, Identprüfung, Bereitstellung, Rufnummernmitnahme, Rating, Rechnung mit Lastschrift und Service. Für den Kunden trägt jeder Schritt Ihre Marke.
+
+1. **Bestellung im Checkout:** Der Kunde wählt Tarif, Rufnummer, SIM-Form und Zahlungsweise. Er gibt eine neue Rufnummer an oder beantragt die Mitnahme seiner bisherigen. Als White Label Reseller holen Sie hier das SEPA-Lastschriftmandat selbst ein.
+2. **Vertragsinformation und Bestellbutton:** Verbraucher erhalten vor der Bestellung kostenlos eine Vertragszusammenfassung nach EU-Muster (§ 54 TKG). Ist das technisch vorher nicht möglich, wird der Vertrag erst wirksam, wenn der Kunde ihn nach Erhalt in Textform bestätigt. Der Bestellbutton muss eindeutig beschriftet sein, etwa mit „zahlungspflichtig bestellen“ (§ 312j BGB).
+3. **Daten und Identität:** Vor der Freischaltung werden Name, Anschrift und Geburtsdatum erhoben (§ 172 TKG). Bei Prepaid werden Name und Geburtsdatum zusätzlich geprüft. Bei Laufzeitverträgen folgt in der Regel eine Bonitätsprüfung. Details zu Identverfahren und eSIM-Technik stehen im Guide [Eigene eSIM anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+4. **Bereitstellung von SIM oder eSIM:** Die Plattform verknüpft SIM, Rufnummer und Tarif. Der Kunde erhält einen Aktivierungscode für das eSIM-Profil oder eine SIM-Karte per Post. Danach wird der Anschluss freigeschaltet.
+5. **Rufnummernmitnahme:** Die bisherige Nummer wird am vereinbarten Tag übertragen, spätestens am folgenden Arbeitstag (§ 59 TKG). Dafür müssen Name, Anschrift, Geburtsdatum und Rufnummer bei altem und neuem Anbieter übereinstimmen. Für die Mitnahme dürfen Endkunden keine Entgelte berechnet werden.
+6. **Nutzung und Rating:** Das Netz erzeugt für Gespräche, SMS und Daten Verbindungsdatensätze, kurz CDR (Call Detail Record). Beim Rating bewertet das Abrechnungssystem jeden Datensatz nach dem gebuchten Tarif. Es prüft, ob die Nutzung in der Flatrate enthalten ist oder extra kostet, etwa bei Sonderrufnummern oder Roaming außerhalb der EU.
+7. **Rechnung und Lastschrift:** Aus den bewerteten Daten, der Grundgebühr und gebuchten Optionen entsteht die Monatsrechnung. Sie stellen die Rechnung unter Ihrer Marke und ziehen den Betrag per Lastschrift ein.
+8. **Service bis zur Kündigung:** Kundenanfragen landen zuerst bei Ihrem Team im 1st-Level-Support. Technische Fälle gehen an den 2nd-Level-Support des Plattformpartners. Dazu gehören Tarifwechsel, Zusatzoptionen, Ersatz-SIM und am Ende die Kündigung.
+
+Für den Kunden zählt vor allem die Zeit zwischen Schritt 1 und Schritt 4. Ist die Identprüfung in die Bestellstrecke integriert, entfällt jeder Medienbruch. Bei der eSIM entfällt zusätzlich der Postweg.
+
+## Wer macht was beim White Label Mobilfunk – Sie oder der Plattformpartner?
+
+Beim White Label Reseller liegen Marke, Preise, Rechnung und erster Kundenkontakt bei Ihnen. Netz, Plattform, Rating, SIM-Logistik, Rufnummernmitnahme und Regulierung liegen beim Plattformpartner. Die Tabelle zeigt die Aufteilung beim White Label Reseller von newSIM.
+
+| Aufgabe | Sie als White Label Reseller | newSIM als Plattformpartner |
+|---|---|---|
+| Marke, Marketing, Vertrieb | Sie | – |
+| Tarifauswahl und Endkundenpreise | Sie: Preise und Marge (Commercial Ownership) | Tarif-Portfolio mit über 350 Kombinationen als Grundlage |
+| Website und Bestellstrecke | Sie, eigene Lösung oder als Baustein | optional: Bestellstrecke mit integrierter Online-Identifizierung |
+| Lastschriftmandat | Sie holen es beim Endkunden ein | – |
+| Vertragspartner des Endkunden | – | newSIM, gegenüber der Bundesnetzagentur (Customer Ownership) |
+| SIM-Karten, eSIM, Versand, Retouren | – | SIM-Verwaltung, Endkundenlogistik, Lettershop, Retourenmanagement |
+| Aktivierung und Rufnummernmitnahme | Auftrag kommt aus Ihrer Bestellstrecke | Aktivierung und Portierung End-to-End |
+| Rating und Abrechnungssystem | – | Billing und Rating inklusive CDR, Reporting |
+| Rechnung an den Endkunden | Sie, unter Ihrer Marke | Abrechnungsdaten; Rechnungsservice optional als Managed Service |
+| Lastschrifteinzug und Forderungsmanagement | Sie; die Details regelt der Vertrag | Inkasso-Funktionen der Plattform |
+| 1st-Level-Support und Hotline | Sie; die Hotline läuft bei Ihnen auf | optional als Managed Service |
+| 2nd-Level-Support und technische Eskalation | – | newSIM |
+| Pflichten gegenüber der Bundesnetzagentur | – | newSIM als Diensteanbieter nach TKG |
+
+Andere Anbieter schneiden die Aufgaben teils anders zu. Fragen Sie deshalb vor Vertragsschluss für jede Zeile nach, wer zuständig ist. Ein Managed Service ist ein optionales Paket, mit dem der Plattformpartner Aufgaben wie Hotline oder Rechnungsversand für Sie übernimmt.
+
+## Wie kommen Nutzung, Rechnung und Lastschrift zusammen?
+
+Die Plattform erfasst und bewertet die Nutzung, Sie stellen daraus die Rechnung und ziehen den Betrag per SEPA-Lastschrift ein. An dieser Stelle hängt Ihr Umsatz, deshalb lohnt sich ein genauer Blick.
+
+**Was auf die Rechnung gehört:** Nach § 62 TKG muss eine Rechnung an Endnutzer die Leistungen konkret beschreiben. Sie nennt den rechnungsstellenden Anbieter mit ladungsfähiger Anschrift, also einer Adresse, an die Gerichtspost zugestellt werden kann. Dazu kommen eine Kundendienstnummer zum Ortstarif oder kostenfrei, eine E-Mail-Adresse und eine Website. Außerdem muss die Rechnung darauf hinweisen, dass der Kunde Einwendungen gegen einzelne Posten erheben kann.
+
+**Was Sie für die Lastschrift brauchen:** Wer per SEPA-Lastschrift einzieht, braucht eine Gläubiger-Identifikationsnummer. In Deutschland vergibt sie die Deutsche Bundesbank. Ihre Bank muss dem Lastschrifteinzug zusätzlich zustimmen. Jedes Mandat erhält eine Mandatsreferenz, damit der Kunde den Einzug zuordnen kann.
+
+**Womit Sie rechnen müssen:** Eine autorisierte Lastschrift kann der Kunde innerhalb von acht Wochen ohne Begründung zurückholen (§ 675x BGB). Planen Sie deshalb einen Prozess für Rücklastschriften: Zahlungserinnerung, Mahnung, gegebenenfalls Inkasso.
+
+**Wann eine Sperre zulässig ist:** Eine Sperre wegen Zahlungsverzugs erlaubt § 61 TKG erst ab einem Rückstand von mindestens 100 Euro. Sie muss mindestens zwei Wochen vorher schriftlich angedroht werden. Beträge, die der Kunde fristgerecht und begründet beanstandet hat, zählen nicht mit.
+
+Das Forderungsmanagement liegt beim White Label Reseller bei Ihnen. Wie Rücklastschrift, Mahnung und Sperre mit dem Plattformpartner zusammenspielen, regelt der Vertrag. Klären Sie diese Übergaben vor dem Start schriftlich. Dieser Abschnitt ersetzt keine Rechtsberatung.
+
+## Customer Ownership und Commercial Ownership: Was zeigt der Rechnungsvermerk?
+
+Der Rechnungsvermerk zeigt, wer Vertragspartner ist. Beim White Label Reseller von newSIM steht unten auf Ihrer Rechnung „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Zwei Begriffe trennen die Rollen:
+
+- **Customer Ownership:** Wer ist Vertragspartner des Endkunden und trägt die Pflichten gegenüber der Bundesnetzagentur? Beim White Label Reseller ist das newSIM.
+- **Commercial Ownership:** Wer setzt Preise, holt das Lastschriftmandat ein und stellt die Rechnung? Beim White Label Reseller sind das vollständig Sie.
+
+Am Beispiel einer fiktiven Marke „Stadtfunk“ eines Stadtwerks sieht die Rechnung so aus:
+
+| Teil der Rechnung | Was dort steht (fiktives Beispiel) | Was es zeigt |
+|---|---|---|
+| Kopf | Logo und Anschrift von Stadtfunk | Ihre Marke |
+| Tarif und Preise | Tarif „Stadtfunk M“ mit dem Monatspreis, den Stadtfunk festgelegt hat | Commercial Ownership: Ihre Preise und Ihre Marge |
+| Einzelposten | Grundgebühr, Optionen, Nutzung außerhalb der Flatrate | Ergebnis des Ratings auf der Plattform |
+| Zahlung | Lastschrift mit Gläubiger-ID und Mandatsreferenz von Stadtfunk | Mandat und Einzug liegen bei Ihnen |
+| Kontakt | Hotline, E-Mail-Adresse und Website von Stadtfunk | 1st-Level-Support bei Ihnen |
+| Fußzeile | „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“ | Customer Ownership: Vertragspartner ist newSIM |
+
+Für Ihre Kunden ist der Vermerk unauffällig. Für Sie ist er wichtig, weil AGB, Vertragszusammenfassung und Rechnung dasselbe Bild zeigen müssen. Was „im Namen und für Rechnung“ im Einzelnen für Steuer und Forderungen bedeutet, regelt der Vertrag mit dem Plattformpartner. Lassen Sie das von Ihrer Steuerberatung prüfen; dieser Guide ersetzt keine Rechts- oder Steuerberatung.
+
+> **Aus der Praxis:** So läuft der Weg vom Checkout zur Rechnung bei newSIM. In der Bestellstrecke ist die Online-Identifizierung integriert, die eSIM ist nach der Bestellung in wenigen Minuten aktiv. Der Checkout führt in fünf Schritten durch Warenkorb, Rufnummer, Bezahlung, Daten und Übersicht. Rufnummernmitnahme, SIM-Logistik und Billing und Rating laufen auf der Plattform Telnology®. Der White Label Reseller holt das Lastschriftmandat selbst ein und stellt die Rechnung mit dem Vermerk „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Vom unterzeichneten NDA bis zum kommerziellen Launch vergehen exemplarisch 4–6 Wochen.
+
+## Welche Bausteine gibt es für White Label Mobilfunk?
+
+Für White Label Mobilfunk brauchen Sie mindestens Marke, Checkout, Rechnung und Hotline. Bestellstrecke, Website, App und Kundenportal können Sie bei newSIM als fertige Bausteine im eigenen Design dazunehmen, einzeln oder kombiniert.
+
+- **Bestellstrecke:** Checkout in fünf Schritten mit Express-Checkout über PayPal und Apple Pay, eSIM-Option und Freunde-Code.
+- **Website:** Marken-Website mit Tarifübersicht, Vorteilen, FAQ und Support-Bereich.
+- **White-Label-App:** App für iOS und Android, in der Kunden Datenvolumen und Rechnungen sehen, Family-SIM verwalten und Freunde werben.
+- **Kundenportal:** Web-Login ohne App-Installation, um Vertrag, Verbrauch und Optionen im Browser zu verwalten.
+- **API und Partnerportal:** Wenn Sie eigene Systeme anbinden wollen, bietet die [newSIM API](https://newsim.de/developer/api) denselben Funktionsumfang wie die Plattform, mit Rückmeldungen in Echtzeit. Ohne eigene IT arbeiten Sie im Web-Interface.
+- **Markenbaukasten:** Ein Online-Werkzeug, das in fünf Schritten Modell, Marke, Tarife und Preise abfragt. Am Ende sehen Sie Ihre Marke im Entwurf auf Landingpage, Rechnung, Kundenportal und Werbematerial, mit Ertragsrechnung. Der [Markenbaukasten](https://newsim.de/markenbaukasten) startet in Kürze, eine Warteliste ist offen.
+
+Wie Sie Tarife und Preise für Ihre Marke aufbauen, zeigt der Guide [Eigene Handytarife anbieten](https://newsim.de/guides/eigene-handytarife-anbieten). Für Stadtwerke und Glasfaseranbieter, die Mobilfunk bündeln wollen, gibt es den Guide [Mobilfunk für Stadtwerke und Glasfaseranbieter](https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser).
+
+**Checkliste: Was Sie vor dem Start selbst klären**
+
+- Gläubiger-Identifikationsnummer beantragt und Lastschriftvereinbarung mit Ihrer Bank geschlossen?
+- Rechnungsvorlage mit allen Pflichtangaben nach § 62 TKG und dem Vermerk des Plattformpartners?
+- Prozess für Rücklastschriften, Mahnungen und Sperren mit dem Plattformpartner abgestimmt?
+- Hotline-Zeiten, Gesprächsleitfäden und Eskalationsweg zum 2nd-Level-Support festgelegt?
+- Vertragszusammenfassung, Preisliste und AGB passend zu Ihren Tarifen?
+- Bestellstrecke prüft Kundendaten so, dass die Rufnummernmitnahme nicht an Schreibweisen scheitert?
+- Verantwortliche benannt: Geschäftsleitung, Produktmanagement, IT und Vertrieb?
+
+## Welche Fehler sollten Sie bei White Label Mobilfunk vermeiden?
+
+Die meisten Fehler beim White Label Mobilfunk entstehen an den Übergaben zwischen Ihren Prozessen und der Plattform, nicht im Netz. Diese sechs kommen in der Praxis häufig vor:
+
+- **Preise ohne Betriebskosten kalkulieren:** Hotline, Rechnungsversand, Rücklastschriften und Mahnwesen kosten Geld. Rechnen Sie sie in die Marge ein. Die Kostenblöcke erklärt der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland).
+- **Lastschrift ohne Rücklastschrift-Prozess:** Wer erst bei der ersten Rückbuchung überlegt, wer mahnt, verliert Zeit und Geld.
+- **Hotline ohne Eskalationsweg:** Ihr Team muss wissen, welche Fälle es selbst löst und wann es an den 2nd Level übergibt.
+- **Ungeprüfte Kundendaten bei der Portierung:** Ein Tippfehler im Namen oder ein falsches Geburtsdatum lässt die Rufnummernmitnahme scheitern. Der Kunde ärgert sich über Ihre Marke, nicht über den Plattformpartner.
+- **Widersprüchliche Dokumente:** Wenn AGB, Vertragszusammenfassung und Rechnung unterschiedliche Vertragspartner nennen, entstehen Rückfragen und Beschwerden.
+- **Zu viele Tarife zum Start:** Jeder Tarif braucht Preisliste, Vertragszusammenfassung und Erklärung im Support. Starten Sie schlank und erweitern Sie später.
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie White Label Mobilfunk im Telefónica-Netz mit eigenen Preisen anbieten wollen, ohne Netz, Plattform und Regulierung selbst zu betreiben.
+
+- **Passt**, wenn Sie Preise und Marge selbst steuern und Mobilfunk mit eigenen Produkten bündeln wollen, etwa mit Glasfaser. Dafür gibt es den [White Label Reseller](https://newsim.de/produkte/white-label-reseller).
+- **Passt**, wenn Sie Rechnung, Lastschrift und 1st-Level-Support selbst übernehmen können oder Teile davon als Managed Service dazunehmen wollen.
+- **Passt**, wenn Sie Bestellstrecke, App und Kundenportal nicht selbst entwickeln wollen, sondern als Bausteine im eigenen Design.
+- **Passt nicht**, wenn Sie kein Team für Rechnung, Forderungen und Hotline aufbauen wollen. Dann ist der Branded Reseller der einfachere Einstieg.
+- **Passt nicht**, wenn Sie selbst Vertragspartner Ihrer Kunden sein wollen. Das geht bei newSIM nur als eigener MVNO über die White Label MVNE Plattform.
+- **Passt nicht**, wenn Sie ein anderes Netz als Telefónica brauchen. newSIM hat kein eigenes Netz.
+- **Gut zu wissen:** Eine Mindestabnahme gibt es nicht. Konditionen nennt newSIM im persönlichen Gespräch.
+
+## Häufige Fragen
+
+### Was bedeutet White Label Mobilfunk?
+
+White Label Mobilfunk bedeutet, dass ein Unternehmen Handytarife unter seiner eigenen Marke verkauft, ohne ein eigenes Netz zu betreiben. Netzanbindung, Abrechnungssystem und Regulierung kommen von einem Plattformpartner im Hintergrund. Der Kunde sieht nur die Marke des Unternehmens: in Bestellstrecke, App, Rechnung und Hotline.
+
+### Was ist eine White Label SIM?
+
+Eine White Label SIM ist eine SIM-Karte oder eSIM, die unter der Marke eines Anbieters ohne eigenes Netz verkauft wird. Technisch funktioniert sie im Netz eines Netzbetreibers, bei newSIM im Telefónica-Netz. Ob Karte oder Verpackung mit Ihrem Logo bedruckt werden, klären Sie mit Ihrem Plattformpartner.
+
+### Wer stellt beim White Label Mobilfunk die Rechnung?
+
+Im Modell White Label Reseller stellen Sie die Rechnung unter Ihrer Marke und ziehen den Betrag per Lastschrift ein. Die Abrechnungsdaten liefert das System des Plattformpartners. Beim Branded Reseller übernimmt dagegen der Plattformpartner Rechnung und Inkasso.
+
+### Was bedeutet „im Namen und für Rechnung“ auf einer Handyrechnung?
+
+Der Vermerk zeigt, dass der Rechnungssteller nicht selbst Vertragspartner für die Mobilfunkleistung ist, sondern für ein anderes Unternehmen abrechnet. Beim White Label Reseller von newSIM lautet er „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Die Marke und die Preise gehören dem Reseller, Vertragspartner gegenüber der Bundesnetzagentur ist newSIM.
+
+### Brauche ich für White Label Mobilfunk eine Gläubiger-ID?
+
+Ja, wenn Sie als White Label Reseller selbst per SEPA-Lastschrift einziehen. Die Gläubiger-Identifikationsnummer vergibt in Deutschland die Deutsche Bundesbank. Zusätzlich muss Ihre Bank dem Lastschrifteinzug zustimmen.
+
+### Was passiert, wenn ein Kunde die Lastschrift zurückbucht?
+
+Eine autorisierte SEPA-Basislastschrift kann der Kunde innerhalb von acht Wochen ohne Begründung zurückholen. Sie brauchen deshalb einen Prozess für Rücklastschriften mit Zahlungserinnerung und Mahnung. Eine Sperre wegen Zahlungsverzugs ist nach § 61 TKG erst ab 100 Euro Rückstand und nach schriftlicher Ankündigung mit zwei Wochen Vorlauf zulässig.
+
+### Wer kümmert sich bei einer White-Label-Marke um die Rufnummernmitnahme?
+
+Den technischen Ablauf der Rufnummernmitnahme übernimmt in der Regel der Plattformpartner, bei newSIM End-to-End. Ihre Bestellstrecke muss dafür Name, Anschrift, Geburtsdatum und Rufnummer genau so erfassen, wie sie beim bisherigen Anbieter hinterlegt sind. Weichen die Daten ab, scheitert die Mitnahme.
+
+## Quellen
+
+1. § 54 TKG – Vertragsschluss und Vertragszusammenfassung – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__54.html
+2. § 59 TKG – Anbieterwechsel und Rufnummernmitnahme – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+3. § 61 TKG – Selektive Sperre zum Schutz vor Kosten, Sperre bei Zahlungsverzug – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__61.html
+4. § 62 TKG – Rechnungsinhalte, Teilzahlungen – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__62.html
+5. § 172 TKG – Daten für Auskunftsersuchen der Sicherheitsbehörden – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__172.html
+6. Anbieterwechsel und Umzug – Bundesnetzagentur: https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html
+7. Gläubiger-Identifikationsnummer – Deutsche Bundesbank: https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/sepa/glaeubiger-identifikationsnummer
+8. § 675x BGB – Erstattungsanspruch bei autorisierter Zahlung (Lastschrift) – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/bgb/__675x.html
+9. § 312j BGB – Besondere Pflichten im elektronischen Geschäftsverkehr gegenüber Verbrauchern – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/bgb/__312j.html
+10. BREKO White-Label Mobilfunk – BREKO eG: https://breko-eg.de/breko-white-label-mobilfunk/
+
+
+---
+
+# Mobilfunk für Stadtwerke und Glasfaseranbieter: Quad Play mit eigener Marke
+
+Quelle: https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+Mobilfunk für Stadtwerke und Glasfaseranbieter heißt: Sie verkaufen Handytarife unter Ihrer eigenen Marke und bündeln sie mit Glasfaser, Telefonie und TV zum Quad Play. Ein eigenes Mobilfunknetz brauchen Sie dafür nicht. Netz, Plattform und Regulierung liefert ein Partner im Hintergrund. Als Reseller sind Sie in wenigen Wochen am Markt und sprechen zuerst Ihre Bestandskunden an.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| Glasfasermarkt | 28,7 Mio. Homes Passed, Take-up-Rate 27 % (BREKO Marktanalyse 2026, Stand 30.06.2026) |
+| Bündel in Deutschland | Rund 35,3 Mio. Bündelverträge, davon nur rund 1,6 Mio. mit vier Diensten (Bundesnetzagentur, Ende 2025) |
+| Typisches Modell | White Label Reseller für eigene Preise und Bündel; Branded Reseller für den schnellsten Start |
+| Zeit bis zum Launch | Bei newSIM 4–6 Wochen vom unterzeichneten NDA bis zum kommerziellen Launch |
+| Netz und Reichweite | Telefónica-Netz mit LTE/5G, bundesweit verkaufbar, auch außerhalb Ihres Glasfasergebiets |
+| BREKO-Mitglieder | Vorzugskonditionen über das Angebot „BREKO White Label Mobilfunk“ der BREKO eG |
+
+Mobilfunk für Stadtwerke und Glasfaseranbieter heißt: Sie verkaufen Handytarife unter Ihrer eigenen Marke und bündeln sie mit Ihrem Glasfaseranschluss. Ein eigenes Funknetz brauchen Sie dafür nicht – Netz, Plattform und Regulierung kommen von einem Partner. Dieser Guide richtet sich an Stadtwerke, regionale Internetanbieter (ISPs) und Glasfasernetzbetreiber. Sie erfahren, welche Bündel funktionieren, welches Modell passt, wie lange der Start dauert und wie Sie den Nutzen grob durchrechnen. Stand Dezember 2026.
+
+## Warum lohnt sich Mobilfunk für Stadtwerke und Glasfaseranbieter?
+
+Mobilfunk lohnt sich für Stadtwerke und Glasfaseranbieter, weil er das Angebot zum Komplettpaket macht, Kunden bindet und zusätzlichen Umsatz im Bestand bringt. Drei Entwicklungen machen das Thema dringlich.
+
+**1. Nationale Anbieter verkaufen alles aus einer Hand.** Telekom, Vodafone, Telefónica, 1&1 und freenet bündeln Internet, Festnetz, TV und Mobilfunk. Die Telekom wirbt bei MagentaEINS etwa mit mehr Datenvolumen für Kombi-Kunden. Vodafone nennt für die Vodafone Kombi monatliche Rabatte und zusätzliches Datenvolumen. Regionale Netzbetreiber bieten dagegen meist nur drei der vier Dienste an.
+
+**2. Offene Netze verschieben den Wettbewerb.** Open Access heißt: Andere Anbieter verkaufen eigene Produkte über Ihr Glasfasernetz. In öffentlich geförderten Netzen ist ein offener Netzzugang nach § 155 TKG Pflicht. In eigenwirtschaftlichen Netzen geschieht er meist über Kooperationen. Laut BREKO Marktanalyse 2026 kooperieren fast 90 Prozent der befragten Unternehmen beim Ausbau und Betrieb. Sobald mehrere Anbieter auf derselben Leitung verkaufen, entscheidet das Gesamtpaket über den Kunden.
+
+**3. Der Glasfasermarkt ist ausgebaut, aber wenig gebucht.** Mitte 2026 waren laut BREKO 28,7 Mio. Haushalte und Unternehmen mit Glasfaser erreichbar (Homes Passed). Aktiv gebucht waren 7,9 Mio. Anschlüsse (Homes Activated). Die Take-up-Rate, also der Anteil gebuchter an erreichbaren Anschlüssen, lag bei 27 Prozent. Die Bundesnetzagentur zählt nach eigener Methode 6,4 Mio. aktive Glasfaseranschlüsse Ende 2025. Jeder zusätzliche Grund, bei Ihnen zu buchen, hilft also bei der Vermarktung.
+
+Dazu kommt die Kundenbindung. Die Bundesnetzagentur schreibt zu Bündelangeboten, die Anbieter wollten Kunden damit „möglichst lange an die eigenen Produkte“ binden. Wer Glasfaser und Handy beim selben Anbieter hat, wechselt seltener nur einen Teil.
+
+## Was bedeutet Quad Play – und wie verbreitet sind Bündel?
+
+Quad Play ist ein Paket aus vier Diensten: Internet, Festnetztelefonie, Fernsehen und Mobilfunk. Triple Play umfasst nur die ersten drei. Bündel sind in Deutschland Standard, Quad Play ist aber noch selten.
+
+| Bündelart (Ende 2025) | Kundinnen und Kunden | Einordnung |
+|---|---|---|
+| Alle Bündel und Vorteilsprogramme | rund 35,3 Mio. | Bündel sind das am meisten verbreitete Angebot |
+| Zwei Dienste | rund 24,6 Mio. | meist Internet plus Telefonie |
+| Drei Dienste | rund 9,1 Mio. | rund 38 % davon mit Mobilfunk statt TV, also rund 3,5 Mio. (eigene Berechnung) |
+| Vier Dienste (Quad Play) | rund 1,6 Mio. | Komplettpaket aus Festnetz- und Mobilfunkdiensten |
+
+Quelle: Bundesnetzagentur, Jahresbericht Telekommunikation 2025, S. 22.
+
+Für Stadtwerke heißt das: Kunden kennen Bündel und erwarten Kombi-Vorteile. Das Komplettpaket mit Mobilfunk ist aber noch kein Massenprodukt. Hier liegt Raum für regionale Anbieter mit eigener Marke.
+
+## Welche Bündelmodelle aus Glasfaser und Mobilfunk gibt es?
+
+Ein Glasfaser-Mobilfunk-Bundle können Sie auf fünf Arten bauen: als Kombi-Vorteil, als Inklusiv-SIM, als Haushaltspaket, als Überbrückung bis zum Glasfaseranschluss oder als Paket für Gewerbekunden. Die Modelle schließen sich nicht aus.
+
+| Bündelmodell | So funktioniert es | Nutzen für Sie | Was Sie brauchen | Passendes newSIM-Modell |
+|---|---|---|---|---|
+| Kombi-Vorteil | Glasfaserkunden erhalten beim Mobilfunk Extra-Datenvolumen oder einen Rabatt | einfacher Einstieg, klare Botschaft | Datenpromo oder eigene Preise | White Label Reseller; als Branded Reseller Vorteil auf Ihrer Glasfaserseite |
+| Inklusiv-SIM | Eine Mobilfunkkarte ist im Premium-Glasfasertarif enthalten | Aufwertung des Glasfasertarifs | eigene Preishoheit | White Label Reseller |
+| Haushaltspaket | Mehrere SIM-Karten je Haushalt, z. B. für die Familie | mehr Umsatz je Haushalt | Mehrkarten-Logik im Tarif | White Label Reseller |
+| Überbrückung bis FTTH | 5G-Router mit großer SIM-Only-Option, bis der Glasfaseranschluss aktiv ist | Kundenbeziehung beginnt vor der Aktivierung | Mobile-Broadband-Tarif | Mobile Broadband „Flying Start Glasfaser“ |
+| Gewerbepaket | Glasfaser plus Mobilfunk für Betriebe, auch für eigene Mitarbeitende | Bindung von Gewerbekunden, eigenes Personal versorgt | individuelle Tarife | Business Solutions oder White Label Reseller |
+
+FTTH (Fiber to the Home) heißt: Die Glasfaser reicht bis in die Wohnung. Zwischen Vertragsabschluss und Aktivierung kann einige Zeit vergehen. Laut BREKO waren Mitte 2026 nur 13,8 Mio. der 28,7 Mio. erreichbaren Anschlüsse auch tatsächlich angeschlossen (Homes Connected). Eine Überbrückung per Mobilfunk schließt diese Lücke.
+
+Für das Tarifportfolio reichen meist drei bis vier Stufen. Bausteine wie Datenvolumen, Bandbreite und Datenpromo erklärt der Guide [Eigene Handytarife anbieten](https://newsim.de/guides/eigene-handytarife-anbieten). Er enthält auch ein Beispielportfolio für ein fiktives Stadtwerk.
+
+## Branded oder White Label: Welches Modell passt zu Stadtwerken?
+
+Für Stadtwerke und Glasfaseranbieter passt meist der White Label Reseller, weil Sie dann Preise und Bündel selbst gestalten. Der Branded Reseller passt, wenn Sie schnell und mit wenig Personal starten wollen.
+
+- **Branded Reseller:** Sie verkaufen fertige Tarife unter Ihrer Marke und erhalten eine Provision. Der Plattformpartner übernimmt Abrechnung, Inkasso und den 1st-Level-Kundenservice, also die erste Anlaufstelle für Kunden. Mobilfunkpreise setzen Sie nicht selbst. Einen Kombi-Vorteil können Sie aber auf Ihren Glasfasertarif geben.
+- **White Label Reseller:** Sie setzen die Endkundenpreise selbst und haben damit die volle Commercial Ownership. Sie holen das Lastschriftmandat beim Kunden ein, stellen die Rechnung und übernehmen den 1st-Level-Support. So lassen sich Inklusiv-SIM und Haushaltspakete frei gestalten.
+- **White Label MVNE Plattform:** Sie werden selbst Mobilfunkanbieter ohne eigenes Funknetz (MVNO) und Vertragspartner Ihrer Kunden. Das lohnt sich für größere Netzbetreiber mit eigenem Kundenservice und Regulierungs-Know-how.
+
+Wichtig für die Planung ist die Customer Ownership, also die Frage, wer Vertragspartner des Endkunden ist. Bei Branded und White Label Reseller ist das bei newSIM gegenüber der Bundesnetzagentur newSIM. Marke, Vertrieb und Kundenkontakt liegen trotzdem bei Ihnen. Den ausführlichen Vergleich mit Entscheidungshilfe finden Sie im Guide [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label). Wie der Ablauf vom Checkout bis zur Rechnung aussieht, zeigt der Guide [White Label Mobilfunk](https://newsim.de/guides/white-label-mobilfunk).
+
+> **Aus der Praxis:** Die BREKO eG bietet ihren Mitgliedern „BREKO White Label Mobilfunk“ an. Umgesetzt wird das Angebot mit newSIM im Telefónica-Netz. Zur Wahl stehen Branded Reseller und White Label Reseller, ein späterer Wechsel ins White-Label-Modell ist vorgesehen. BREKO-Mitglieder erhalten Vorzugskonditionen. Beim White Label Reseller steht auf der Mobilfunkrechnung unter Ihrer Marke unten klein: „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Für die Zeit bis zur Glasfaseraktivierung gibt es Mobile Broadband „Flying Start Glasfaser“ mit 5G-Router und SIM-Only-Tarifen über 300 oder 500 GB.
+
+## Was müssen Stadtwerke bei Bündeln rechtlich beachten?
+
+Bei Bündeln aus Glasfaser und Mobilfunk sollten Sie vor allem die Regeln zu Angebotspaketen, Vertragslaufzeiten und Kündigung kennen. Die folgenden Punkte sind eine Orientierung und keine Rechtsberatung.
+
+- **Paketvertrag nach § 66 TKG:** Enthält ein Paket für Verbraucher einen Internetzugang oder Telefondienst, gelten zentrale Kundenschutzregeln für alle Bestandteile. Kann der Kunde einen Bestandteil vorzeitig kündigen, etwa weil die Leistung nicht bereitgestellt wird, darf er das ganze Paket kündigen.
+- **Keine versteckte Verlängerung:** Bucht ein Kunde beim selben Anbieter weitere Dienste dazu? Dann verlängert sich die ursprüngliche Laufzeit nur mit seiner ausdrücklichen Zustimmung (§ 66 Abs. 3 TKG).
+- **Laufzeit:** Die anfängliche Laufzeit darf höchstens 24 Monate betragen. Sie müssen zusätzlich einen Vertrag mit höchstens 12 Monaten anbieten. Nach stillschweigender Verlängerung ist der Vertrag monatlich kündbar (§ 56 TKG).
+- **Zwei Vertragspartner:** Im Reseller-Modell schließt der Kunde Glasfaser mit Ihnen und Mobilfunk mit dem Plattformpartner. Ob das rechtlich ein Paket ist, hängt von der Gestaltung ab. Ein Kombi-Vorteil über getrennte Verträge ist oft einfacher zu handhaben.
+
+Lassen Sie Ihr Bündel vor dem Launch juristisch prüfen. Pflichtangaben für Tarife, etwa die Vertragszusammenfassung, beschreibt der Guide [Eigene Handytarife anbieten](https://newsim.de/guides/eigene-handytarife-anbieten).
+
+## Wie läuft der Start ab – und wie lange dauert er?
+
+Als Reseller sind Stadtwerke in rund 4–6 Wochen am Markt, gerechnet vom unterzeichneten NDA bis zum kommerziellen Launch. Davor lohnt eine kurze Vorbereitung im eigenen Haus.
+
+| Phase | Zeit | Was passiert | Wer bei Ihnen |
+|---|---|---|---|
+| Vorbereitung | vor dem Start | Bestand analysieren, Bündel und Modell festlegen | Geschäftsleitung, Vertrieb |
+| Vertragsbasis | Woche 0–1 | NDA für Vertrag und API, Angebot zu Tarifen und Provisionen | Geschäftsleitung |
+| Tarife und Bestellstrecke | Woche 2–3 | Tarife, Endkundenpreise, Provisionen, Bestellstrecke | Produktmanagement |
+| Onboarding | Woche 3–4 | Webportal, Systemschulung zu Plattform und API | IT |
+| Launch | Woche 4–6 | Schulung zu Aktivierung und Kundenprozessen, Start der Bestandskunden-Kampagne | Vertrieb, Kundencenter |
+
+Sie brauchen drei Ansprechpartner aus Geschäftsleitung, Produktmanagement und IT. Eigene Technik, eigene Regulierung und SIM-Logistik entfallen. Die Bestellstrecke ist auf Wunsch im Design Ihrer Marke fertig nutzbar. Die Online-Identifizierung ist integriert, eine eSIM ist nach der Bestellung in wenigen Minuten aktiv. Mehr zur eSIM lesen Sie im Guide [Eigene eSIM oder SIM-Karte anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+
+**Tipp für Stadtwerke:** Ihr Kundencenter vor Ort ist ein Vorteil. Schulen Sie es früh, damit es Mobilfunk beim Glasfaser-Beratungsgespräch gleich mit anbietet.
+
+## Rechnet sich Mobilfunk für Stadtwerke? Ein fiktives Rechenbeispiel
+
+Mobilfunk rechnet sich für Stadtwerke, wenn genug Bestandskunden einen Tarif dazubuchen, um die Fixkosten zu decken. Das folgende Beispiel zeigt die Logik. **Alle Werte sind fiktiv** und keine Konditionen von newSIM oder Telefónica.
+
+| Annahme (fiktiv) | Wert |
+|---|---|
+| Aktive Glasfaserkunden (Haushalte) | 20.000 |
+| Anschlussquote Mobilfunk nach 12 Monaten | 5 % |
+| Anschlussquote Mobilfunk nach 36 Monaten | 12 % |
+| SIM-Karten je Mobilfunk-Haushalt | 1,4 |
+| Deckungsbeitrag je SIM und Monat (nach Vorleistung, Plattform, Service) | 4 € |
+| Kosten der Kundengewinnung (CAC) je SIM | 30 € |
+| Fixkosten Mobilfunk pro Monat (Personal anteilig, Marketing) | 2.500 € |
+
+Die Anschlussquote ist der Anteil Ihrer Glasfaserkunden, die auch Mobilfunk bei Ihnen buchen. So rechnen Sie:
+
+1. **Nach 12 Monaten:** 20.000 × 5 % = 1.000 Haushalte mit 1.400 SIM-Karten. Deckungsbeitrag 5.600 € im Monat, nach Fixkosten 3.100 €.
+2. **Nach 36 Monaten:** 20.000 × 12 % = 2.400 Haushalte mit 3.360 SIM-Karten. Deckungsbeitrag 13.440 € im Monat, nach Fixkosten 10.940 €.
+3. **Break-even:** 2.500 € ÷ 4 € = 625 SIM-Karten. Das entspricht rund 450 Haushalten, also gut 2 % Anschlussquote.
+4. **Amortisation je SIM:** 30 € CAC ÷ 4 € = 7,5 Monate, bis eine Neukundin ihre Gewinnungskosten eingespielt hat.
+5. **Bindungseffekt (Annahme):** Angenommen, Bündelkunden kündigen Glasfaser nur mit 0,7 % statt 1,0 % pro Monat. Dann verlieren Sie bei 2.400 Bündelhaushalten rund 86 Glasfaserkunden weniger im Jahr.
+
+Punkt 5 ist eine reine Annahme. Ob und wie stark Bündel die Kündigungsrate senken, sollten Sie mit eigenen Daten messen. Der Hebel liegt bei Stadtwerken vor allem in den niedrigen Gewinnungskosten: Ihre Kunden kennen Sie schon. Eine ausführliche Kostenrechnung mit Kundenlebensdauer zeigt der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland). Mit Ihren echten Zahlen rechnet die [Potentialanalyse Mobilfunk und Glasfaser](https://newsim.de/consulting/potentialanalyse-mobilfunk-glasfaser).
+
+**Checkliste vor dem Start:**
+
+- Wie viele aktive Glasfaserkunden haben Sie, und wie viele Haushalte sind im Ausbau?
+- Welchen Kombi-Vorteil wollen Sie geben, und wer trägt ihn?
+- Wollen Sie Mobilfunkpreise selbst setzen oder fertige Tarife verkaufen?
+- Wer beantwortet Mobilfunkfragen im Kundencenter?
+- Wie sprechen Sie Bestandskunden an: Rechnungsbeilage, Kundenportal, Beratung vor Ort?
+- Wollen Sie auch außerhalb Ihres Glasfasergebiets Mobilfunk verkaufen?
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie als Stadtwerk oder Glasfaseranbieter Mobilfunk unter eigener Marke im Telefónica-Netz anbieten wollen, ohne eigene Technik und ohne Mindestabnahme.
+
+- **Passt,** wenn Sie Glasfaser und Mobilfunk mit eigenen Preisen bündeln wollen. Dafür gibt es den [White Label Reseller](https://newsim.de/produkte/white-label-reseller).
+- **Passt,** wenn Sie schnell starten wollen: rund 4–6 Wochen vom NDA bis zum Launch, Tarifportfolio mit über 350 Tarifen, Laufzeiten frei wählbar zwischen 1 und 24 Monaten.
+- **Passt,** wenn Sie BREKO-Mitglied sind und die Vorzugskonditionen der BREKO eG nutzen wollen.
+- **Passt nicht,** wenn Sie als Reseller selbst Vertragspartner Ihrer Mobilfunkkunden sein wollen. Das geht bei newSIM nur als eigener MVNO über die White Label MVNE Plattform.
+- **Passt nicht,** wenn Ihr Bündel ein anderes Netz als Telefónica braucht, etwa weil Ihre Region dort schlecht versorgt ist. Prüfen Sie die Netzabdeckung vor Ort.
+- **Gut zu wissen:** Konkrete Preise und Provisionen nennt newSIM im persönlichen Gespräch. Mehr zum Einsatz bei Stadtwerken lesen Sie auf der Seite [Stadtwerke, ISP und Glasfaser](https://newsim.de/use-cases/stadtwerke-isp-glasfaser).
+
+## Häufige Fragen
+
+### Warum bieten Stadtwerke Mobilfunk an?
+
+Stadtwerke und regionale Glasfaseranbieter ergänzen mit Mobilfunk ihr Angebot aus Internet, Telefonie und TV. So können sie Kunden alles aus einer Hand anbieten, wie es nationale Anbieter tun. Mobilfunk soll Kunden binden und zusätzlichen Umsatz im Bestand bringen. Ein eigenes Funknetz ist dafür nicht nötig.
+
+### Was ist Quad Play?
+
+Quad Play ist ein Paket aus vier Diensten: Internet, Festnetztelefonie, Fernsehen und Mobilfunk. Triple Play umfasst nur die ersten drei. Laut Bundesnetzagentur nutzten Ende 2025 rund 1,6 Mio. Kundinnen und Kunden Angebote mit vier Diensten.
+
+### Können Stadtwerke Mobilfunk auch außerhalb ihres Glasfasergebiets verkaufen?
+
+Ja. Mobilfunk ist nicht an Ihr Leitungsnetz gebunden. Mit einem Partner im Telefónica-Netz sind Ihre Tarife bundesweit nutzbar. Sie können damit auch Kunden gewinnen, die noch keinen Glasfaseranschluss von Ihnen haben.
+
+### Was ist BREKO White Label Mobilfunk?
+
+BREKO White Label Mobilfunk ist ein Angebot der BREKO eG für ihre Mitglieder. Netzbetreiber im Verband können damit Mobilfunk unter eigener Marke anbieten, umgesetzt mit newSIM im Telefónica-Netz. Zur Wahl stehen Branded Reseller und White Label Reseller. Mitglieder erhalten Vorzugskonditionen.
+
+### Was bedeutet Open Access für Glasfaseranbieter?
+
+Open Access heißt, dass andere Anbieter über Ihr Glasfasernetz eigene Produkte verkaufen. In öffentlich geförderten Netzen ist ein offener Netzzugang nach § 155 TKG vorgeschrieben, sonst geschieht das meist über Kooperationen. Für Sie bedeutet das: Nicht mehr die Leitung allein entscheidet, sondern das Gesamtangebot.
+
+### Kann der Kunde bei Glasfaser und Mobilfunk im Bündel alles zusammen kündigen?
+
+Das hängt von der Vertragsgestaltung ab. Liegt ein Paketvertrag nach § 66 TKG vor, gelten zentrale Kundenschutzregeln für alle Bestandteile, und ein Sonderkündigungsrecht kann das ganze Paket erfassen. Laufen Glasfaser und Mobilfunk als getrennte Verträge mit Kombi-Vorteil, ist die Lage anders. Lassen Sie Ihre Bündel rechtlich prüfen.
+
+### Wie können Stadtwerke Kunden bis zum Glasfaseranschluss versorgen?
+
+Mit Mobile Broadband: Der Kunde erhält einen 5G-Router mit SIM-Karte und surft über das Mobilfunknetz, bis sein Glasfaseranschluss aktiv ist. newSIM bietet dafür die Lösung „Flying Start Glasfaser“ mit SIM-Only-Tarifen über 300 oder 500 GB an. So beginnt die Kundenbeziehung schon vor der Aktivierung.
+
+## Quellen
+
+1. BREKO Marktanalyse 2026 (S. 4–5, 11–14, 24–25) – BREKO Bundesverband Breitbandkommunikation / IW Consult: https://brekoverband.de/wp-content/uploads/2026/09/BREKO_Marktanalyse_2026.pdf
+2. Jahresbericht Telekommunikation 2025 (S. 5, 10–11, 22: Glasfaser und Bündelprodukte) – Bundesnetzagentur: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf
+3. BREKO White-Label Mobilfunk – BREKO eG: https://breko-eg.de/breko-white-label-mobilfunk/
+4. § 66 TKG – Angebotspakete – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__66.html
+5. § 56 TKG – Vertragslaufzeit, Kündigung – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__56.html
+6. § 155 TKG – Offener Netzzugang zu öffentlich geförderten Telekommunikationsnetzen – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__155.html
+7. MagentaEINS: Festnetz und Mobilfunk kombinieren – Telekom Deutschland: https://www.telekom.de/magenta-eins
+8. Vodafone Kombi (GigaKombi): Internet, Mobilfunk und TV kombinieren – Vodafone: https://www.vodafone.de/privat/gigakombi.html
+
+
+---
+
+# Eigenmarke für den Mobilfunk-Fachhandel: mehr als nur Provision
+
+Quelle: https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+Ein Mobilfunkshop mit eigener Marke verkauft neben den Tarifen der Netzbetreiber eigene SIM-only-Tarife unter seinem Namen. Netz, Plattform, Abrechnung und Regulierung liefert ein Plattformpartner im Hintergrund. Der Händler berät, aktiviert und verlängert im Laden und verdient laufend an jedem aktiven Vertrag, nicht nur einmalig beim Abschluss. Vertragspartner des Endkunden bleibt in den Reseller-Modellen in der Regel der Plattformpartner.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| Idee | Eigene Tarife unter Ihrer Ladenmarke ergänzen die Tarife der Netzbetreiber |
+| Ertrag | Laufend je aktivem Vertrag plus einmalig beim Abschluss statt nur Einmalprovision |
+| Passende Modelle | Branded Reseller (fertige Tarife, Start in rund 4 Wochen) oder White Label Reseller (eigene Preise) |
+| Vertragspartner des Endkunden | Bei newSIM in beiden Reseller-Modellen newSIM, Marke und Kundenkontakt liegen beim Händler |
+| Hardware | newSIM-Tarife sind SIM-only, Geräte verkaufen Sie weiter aus Ihrem Sortiment |
+| Pflichten im Laden | Vertragszusammenfassung vor Abschluss (§ 54 TKG), Datenerhebung vor Freischaltung (§ 172 TKG) |
+
+Ein Mobilfunkshop mit eigener Marke verkauft neben den Tarifen der Netzbetreiber eigene Tarife unter dem Namen des Ladens. Netz, Abrechnung und Regulierung liefert ein Plattformpartner, der Händler berät, aktiviert und verdient laufend an jedem aktiven Vertrag. Dieser Guide richtet sich an Inhaber von Mobilfunkshops, Filialisten und Elektronikfachhändler. Er zeigt den Unterschied zur reinen Provision, den Ablauf im Laden, ein fiktives Rechenbeispiel und den Weg zum Start. Stand Dezember 2026.
+
+## Was bringt eine eigene Marke im Mobilfunkshop?
+
+Eine eigene Marke bringt Ihrem Mobilfunkshop laufende Erträge und Kunden, die mit Ihrem Laden verbunden sind statt mit einem Netzbetreiber. Sie verkaufen weiter die bekannten Tarife, ergänzen sie aber um Tarife mit Ihrem Namen.
+
+Im klassischen Geschäft vermitteln Fachhändler Verträge von Netzbetreibern oder Service-Providern. Dafür erhalten sie Provisionen, je nach Vertriebsvertrag auch Boni oder Umsatzbeteiligungen. Die Rechnung kommt danach vom Netzbetreiber oder Provider, nicht vom Laden. Verlängern kann der Kunde auch direkt beim Anbieter, etwa online oder per Telefon.
+
+Bei der Eigenmarke kehrt sich das um. Der Tarif trägt Ihren Namen, die Rechnung Ihr Logo. Der Kunde kommt für Fragen, Tarifwechsel und Verlängerung zu Ihnen. Technik und Netz bleiben unsichtbar im Hintergrund.
+
+Drei Gründe sprechen aus Händlersicht für eine Eigenmarke:
+
+- **Laufender Ertrag:** Sie verdienen monatlich an jedem aktiven Vertrag, nicht nur beim Abschluss.
+- **Kundenbindung an den Laden:** Ihr Name steht auf Tarif und Rechnung. Das stärkt den Bezug zu Ihrem Geschäft.
+- **Eigenes Profil:** Sie heben sich von Wettbewerbern ab, die dieselben Netzbetreiber-Tarife anbieten.
+
+Wie eine eigene Marke grundsätzlich entsteht, erklärt der Guide [Eigene Mobilfunkmarke gründen](https://newsim.de/guides/eigene-mobilfunkmarke-gruenden).
+
+## Provision oder Eigenmarke: Was ist der Unterschied für Händler?
+
+Der Unterschied liegt darin, wessen Marke der Kunde kauft und wie lange Sie daran verdienen. Mit der Provision verkaufen Sie fremde Marken, mit der Eigenmarke bauen Sie einen eigenen Kundenbestand auf. Die Tabelle vergleicht beide Wege qualitativ; konkrete Provisionen hängen immer vom jeweiligen Vertrag ab.
+
+| | Tarife der Netzbetreiber gegen Provision | Eigenmarke als Branded Reseller | Eigenmarke als White Label Reseller |
+|---|---|---|---|
+| Marke auf Tarif und Rechnung | Netzbetreiber oder Provider | Ihre Marke | Ihre Marke |
+| Ertrag | Provision je Abschluss oder Verlängerung, je nach Vertrag Boni | laufende Provision je aktivem Vertrag plus Abschlussprovision | variable Marge über Ihren Preis plus Aktivierungsprovision |
+| Endkundenpreise | Anbieter | fertige Tarife des Plattformpartners | Sie |
+| Verlängerung | beim Händler oder direkt beim Anbieter | bei Ihnen im Laden | bei Ihnen im Laden |
+| Rechnung und Lastschrift | Anbieter | Plattformpartner | Sie |
+| 1st-Level-Kundenservice | Anbieter | Plattformpartner | Sie |
+| Vertragspartner des Endkunden | Netzbetreiber oder Provider | Plattformpartner | Plattformpartner |
+| Aufwand für den Laden | gering | gering | mittel |
+| Risiko für den Laden | gering | gering | mittel: Preis- und Forderungsrisiko |
+
+Wichtig für die Erwartung: Auch mit Eigenmarke sind Sie in den Reseller-Modellen nicht Vertragspartner des Kunden. Diese sogenannte Customer Ownership, also die Rolle als Vertragspartner gegenüber der Bundesnetzagentur, liegt beim Plattformpartner. Ihnen gehören Marke, Beratung und Kundenkontakt. Selbst Vertragspartner werden Sie erst als eigener MVNO, also als Mobilfunkanbieter ohne eigenes Funknetz. Die Modelle im Detail vergleicht der Guide [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label).
+
+## Was macht der Händler selbst – und was der Plattformpartner?
+
+Der Händler macht, was er heute schon kann: beraten, verkaufen, aktivieren und betreuen. Netz, Plattform, Abrechnung und Regulierung übernimmt der Plattformpartner. Bei newSIM sind die Aufgaben so verteilt:
+
+| Aufgabe | Branded Reseller | White Label Reseller |
+|---|---|---|
+| Marke, Werbung im Laden, Verkauf | Sie | Sie |
+| Beratung und Aktivierung im Laden, auch eSIM | Sie | Sie |
+| Rufnummernmitnahme (technisch) | newSIM | newSIM |
+| Tarife und Endkundenpreise | newSIM-Portfolio | Sie |
+| Rechnung und Lastschrift | newSIM, Ihr Logo auf der Rechnung | Sie, mit eigenem Lastschriftmandat |
+| 1st-Level-Kundenservice | newSIM | Sie |
+| 2nd-Level-Support, Plattform, Netzanbindung | newSIM | newSIM |
+| Pflichten gegenüber der Bundesnetzagentur | newSIM | newSIM |
+
+Beim White Label Reseller stellen Sie die Rechnung selbst. Darauf steht unten der Vermerk „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“.
+
+Ihr Laden braucht dafür keine eigene Technik, keine SIM-Logistik und keine eigene Regulierung. Kunden verwalten Sie über die Plattform Telnology®: Tarifwechsel nach oben oder unten, Verlängerung und Dokumente. Beim Branded Reseller brauchen Sie keine eigene Hotline.
+
+## Wie läuft ein Verkauf unter eigener Marke im Laden ab?
+
+Ein Verkauf unter eigener Marke läuft wie ein gewohnter Tarifabschluss, nur mit Ihrem Tarif. Fünf Schritte sind typisch:
+
+1. **Beraten:** Sie klären Nutzung, Datenbedarf und Gerät. Ein SIM-only-Tarif ist ein Tarif ohne Gerät. Das Smartphone verkaufen Sie separat aus Ihrem Sortiment.
+2. **Vertragszusammenfassung aushändigen:** Vor der Unterschrift muss der Kunde eine Vertragszusammenfassung erhalten (§ 54 Abs. 3 TKG). Sie fasst Preis, Laufzeit, Leistung und Kündigung auf einer Seite zusammen.
+3. **Daten erfassen:** Vor der Freischaltung werden Name, Anschrift und Geburtsdatum erhoben (§ 172 TKG). Bei Prepaid ist zusätzlich eine Identitätsprüfung Pflicht.
+4. **SIM oder eSIM aktivieren:** Bei newSIM ist die Online-Identifizierung in die Bestellstrecke eingebaut. Eine eSIM ist danach in wenigen Minuten aktiv. Die eSIM ist ein fest eingebauter Chip, auf den das Tarifprofil digital geladen wird.
+5. **Rufnummer mitnehmen:** Kunden können ihre Rufnummer im Mobilfunk jederzeit mitnehmen (§ 59 TKG). Der Anschluss darf beim Wechsel höchstens einen Arbeitstag unterbrochen sein.
+
+Ein Punkt verdient besondere Sorgfalt. Die Verbraucherzentrale Hamburg meldete für das erste Halbjahr 2025: Fast die Hälfte der erfassten Mobilfunk-Beschwerden betraf untergeschobene Verträge oder abweichende Konditionen. Drei von vier Beschwerden zu abweichenden Konditionen bezogen sich auf den stationären Handel. Ein gesetzliches Widerrufsrecht gilt für Fernabsatzverträge, für Verträge im Laden in der Regel nicht (§ 312g BGB). Eine Eigenmarke trägt Ihren Namen, deshalb fällt jeder Fehler direkt auf Ihren Laden zurück. Klare Beratung und eine vollständige Vertragszusammenfassung schützen Kunden und Ruf. Diese Hinweise sind keine Rechtsberatung.
+
+Mehr zu Technik und Ident-Pflichten finden Sie im Guide [Eigene eSIM und SIM-Karte anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+
+## Wie bindet eine Eigenmarke Kunden an den Laden?
+
+Eine Eigenmarke bindet Kunden über Ihren Namen und Ihren Service, nicht über lange Laufzeiten. Das ist auch rechtlich so angelegt.
+
+Nach § 56 TKG darf die erste Laufzeit höchstens 24 Monate betragen. Anbieter müssen zusätzlich einen Vertrag mit höchstens 12 Monaten Laufzeit anbieten. Nach der ersten Laufzeit können Kunden monatlich kündigen. Bindung entsteht deshalb vor allem durch gute Erfahrungen.
+
+Für einen Laden heißt das:
+
+- **Ansprechpartner vor Ort:** Bei Fragen zu Rechnung, Datenvolumen oder neuem Gerät kommt der Kunde zu Ihnen.
+- **Verlängerung im Laden:** Der Tarif hat Ihren Namen. Verlängerung und Tarifwechsel laufen über Sie, nicht über den Onlinekanal eines Netzbetreibers.
+- **Gerätegeschäft:** Jeder Besuch ist eine Gelegenheit für Zubehör, Displayschutz oder ein neues Smartphone.
+- **Empfehlungen:** Zufriedene Kunden empfehlen Ihren Laden und Ihre Marke weiter.
+
+Laufzeiten sind bei newSIM frei wählbar zwischen 1 und 24 Monaten. Für eine Ladenmarke können kurze Laufzeiten sinnvoll sein, weil der Laden selbst die Bindung schafft. Das ist eine Einschätzung, keine Regel. Wie Sie Laufzeiten und Tarife zusammenstellen, zeigt der Guide [Eigene Handytarife anbieten](https://newsim.de/guides/eigene-handytarife-anbieten).
+
+## Rechnet sich eine Eigenmarke für einen Handyladen? Ein fiktives Rechenbeispiel
+
+Eine Eigenmarke rechnet sich vor allem über den wachsenden Bestand: Jeder aktive Vertrag bringt jeden Monat Ertrag. Das folgende Beispiel ist **fiktiv**. Die Werte sind keine Konditionen von newSIM oder eines Netzbetreibers.
+
+**Annahmen:**
+
+- Ihr Laden gewinnt 20 neue Verträge der Eigenmarke pro Monat.
+- Die Kündigungsquote liegt bei 1,5 % des Bestands pro Monat. Die Kündigungsquote heißt im Fachjargon Churn.
+- Je aktivem Vertrag erhalten Sie fiktiv 1,20 € laufenden Ertrag pro Monat.
+- Die Einmalprovision beim Abschluss setzen wir gleich hoch an wie beim Netzbetreiber-Tarif. So zeigt das Beispiel nur den zusätzlichen laufenden Anteil.
+
+**Rechenweg:** Bestand im neuen Monat = Bestand im Vormonat × (1 − 0,015) + 20. Laufender Ertrag = Bestand × 1,20 €.
+
+| Nach … Monaten | Aktive Verträge | Laufender Ertrag in diesem Monat | Laufender Ertrag seit Start (Summe) |
+|---|---|---|---|
+| 6 | rund 116 | rund 139 € | rund 492 € |
+| 12 | rund 221 | rund 265 € | rund 1.773 € |
+| 24 | rund 406 | rund 487 € | rund 6.436 € |
+
+Was das Beispiel zeigt: Im ersten Jahr ist der laufende Anteil klein. Ab dem zweiten Jahr trägt der Bestand spürbar zum Ladenergebnis bei. Mit reiner Abschlussprovision fiele dieser Anteil weg.
+
+Drei Hebel verändern das Ergebnis am stärksten: die Zahl der Neuverträge, die Kündigungsquote und der laufende Ertrag je Vertrag. Setzen Sie Ihre eigenen Werte ein. Kosten für Werbematerial und Schulungszeit sollten Sie gegenrechnen. Die Logik von Marge und Kündigungsquote vertieft der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland).
+
+## Wie starten Sie Schritt für Schritt mit eigener Marke im Shop?
+
+Der Start dauert als Branded Reseller bei newSIM rund 4 Wochen und verläuft in sechs Schritten:
+
+1. **Ausgangslage prüfen:** Zählen Sie Ihre Abschlüsse und Verlängerungen pro Monat. Prüfen Sie bestehende Vertriebsverträge auf Exklusivitätsklauseln.
+2. **Modell wählen:** Branded Reseller, wenn Sie fertige Tarife ohne eigenen Service wollen. White Label Reseller, wenn Sie Preise, Rechnung und 1st-Level-Service selbst übernehmen.
+3. **Marke festlegen:** Wählen Sie Name, Logo und Domain. Lassen Sie vorab prüfen, ob ähnliche Marken bereits geschützt sind.
+4. **Tarife auswählen:** Wenige, klar unterscheidbare Tarife reichen für den Laden. Drei bis vier Stufen von klein bis groß sind leicht zu erklären.
+5. **Laden und Team vorbereiten:** Aufsteller, Flyer und Preisschilder vorbereiten. Das Team zu Aktivierung, eSIM, Rufnummernmitnahme und Vertragszusammenfassung schulen.
+6. **Starten und messen:** Werten Sie jeden Monat Abschlüsse, aktiven Bestand, Kündigungsquote und Verlängerungen aus.
+
+Für den Start brauchen Sie bei newSIM keine Mindestabnahme. Der genaue Ablauf vom Vertrag bis zum Launch steht im Guide [Eigene Mobilfunkmarke gründen](https://newsim.de/guides/eigene-mobilfunkmarke-gruenden).
+
+> **Aus der Praxis:** Für den Fachhandel hat newSIM ein eigenes Händlerkonzept auf Basis des Branded Reseller. Laut [Use-Case-Seite Mobilfunk-Fachhandel](https://newsim.de/use-cases/mobilfunk-fachhandel) gibt es vier Ertragsquellen: eine laufende Airtime-Provision, einen volumenabhängigen Margenhebel, eine Abschlussprovision je nach Tarifgröße und einen Anteil am Bereitstellungspreis. Der Bereitstellungspreis ist die einmalige Anschlussgebühr, steuerbar über Rabattcodes. Die Tarife sind SIM-only, die Hardware-Marge bleibt beim Händler. Im Januar und Februar 2027 stellt newSIM das Konzept auf einer [Partner-Roadshow](https://newsim.de/roadshow) in acht Städten vor, jeweils 13–18 Uhr, alternativ online. Im Termin sehen Händler ihre Marke im Entwurf und rechnen das Ertragspotenzial gemeinsam durch.
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie als Fachhändler eine eigene Marke im Telefónica-Netz ergänzen wollen, ohne Technik oder Regulierung selbst zu tragen.
+
+- **Passt**, wenn Sie schnell starten wollen. Der [Branded Reseller](https://newsim.de/produkte/branded-reseller) ist in rund 4 Wochen live, ohne Mindestabnahme und ohne eigene Hotline.
+- **Passt**, wenn Sie Preise selbst setzen und Rechnung sowie Service übernehmen wollen. Dafür gibt es den [White Label Reseller](https://newsim.de/produkte/white-label-reseller).
+- **Passt**, wenn Sie Geräte weiter aus Ihrem eigenen Sortiment verkaufen wollen. Die Tarife sind SIM-only.
+- **Passt nicht**, wenn Sie Tarife mit subventioniertem oder mitfinanziertem Smartphone brauchen. Das bietet newSIM nicht an.
+- **Passt nicht**, wenn Sie oder Ihre Kunden ein anderes Netz als Telefónica brauchen.
+- **Passt nicht**, wenn Sie selbst Vertragspartner Ihrer Kunden sein wollen. Das geht bei newSIM nur als eigener MVNO über die [White Label MVNE Plattform](https://newsim.de/produkte/white-label-mvne).
+- **Gut zu wissen:** Provisionen und Konditionen nennt newSIM im persönlichen Gespräch, nicht pauschal.
+
+## Häufige Fragen
+
+### Kann ein Handyladen einen eigenen Tarif anbieten?
+
+Ja. Ein Handyladen braucht dafür kein eigenes Netz und keine eigene Technik. Er arbeitet mit einem Plattformpartner, der Netzanbindung, Abrechnung und Regulierung übernimmt. Der Laden verkauft die Tarife unter seinem Namen, als Branded Reseller mit fertigen Tarifen oder als White Label Reseller mit eigenen Preisen.
+
+### Darf ich neben einer Eigenmarke weiter Tarife der Netzbetreiber verkaufen?
+
+In der Regel ja, die Eigenmarke ist als Ergänzung gedacht. Entscheidend sind Ihre bestehenden Vertriebsverträge mit Netzbetreibern oder Distributoren. Prüfen Sie dort Exklusivitäts- und Wettbewerbsklauseln, bevor Sie eine eigene Marke starten.
+
+### Verdiene ich mit einer Eigenmarke nur beim Vertragsabschluss?
+
+Nein. Typisch für eine Eigenmarke ist eine laufende Provision je aktivem Vertrag und Monat, zusätzlich zur einmaligen Abschlussprovision. Der laufende Anteil wächst mit Ihrem Kundenbestand. Die konkreten Beträge hängen vom Modell und vom Anbieter ab; newSIM nennt sie im persönlichen Gespräch.
+
+### Kann ich eine eSIM direkt im Laden aktivieren?
+
+Ja, wenn das Smartphone des Kunden eSIM-fähig ist und der Plattformpartner eSIM anbietet. Bei newSIM ist die Online-Identifizierung in die Bestellstrecke eingebaut, die eSIM ist danach in wenigen Minuten aktiv. Der Kunde kann den Laden also mit funktionierendem Anschluss verlassen.
+
+### Wie verkaufe ich ein Smartphone zu einem SIM-only-Tarif?
+
+Sie verkaufen Gerät und Tarif getrennt. Das Smartphone kommt aus Ihrem eigenen Sortiment, die Marge daran bleibt bei Ihnen. Der Tarif der Eigenmarke läuft als SIM-only-Vertrag ohne Gerät, eine Finanzierung des Geräts organisieren Sie gegebenenfalls separat.
+
+### Haben Kunden bei einem Vertrag im Laden ein Widerrufsrecht?
+
+Ein gesetzliches Widerrufsrecht gibt es bei Fernabsatzverträgen und bei Verträgen außerhalb von Geschäftsräumen (§ 312g BGB). Ein Vertrag, der im Laden unterschrieben wird, fällt in der Regel nicht darunter. Umso wichtiger sind eine klare Beratung und die Vertragszusammenfassung vor der Unterschrift. Dieser Hinweis ist keine Rechtsberatung.
+
+### Was ist ein Händlerkonzept im Mobilfunk?
+
+Ein Händlerkonzept ist ein fertiges Paket, mit dem Fachhändler Mobilfunk unter eigener Marke verkaufen. Es umfasst Tarife, Ertragsmodell, Plattform, Schulung und Material für den Laden. Bei newSIM baut es auf dem Branded Reseller auf und wird Januar und Februar 2027 auf einer Partner-Roadshow vorgestellt.
+
+## Quellen
+
+1. Mobilfunkverträge besser online als im Handy-Shop abschließen (23.07.2025) – Verbraucherzentrale Hamburg: https://www.vzhh.de/presse/mobilfunkvertraege-besser-online-als-im-handy-shop-abschliessen
+2. Handy-Vertragsverlängerung: Das sollten Sie beachten – teltarif.de: https://www.teltarif.de/mobilfunk/vertragsverlaengerung.html
+3. Partnerschaft Fachhandel – freenet AG: https://www.freenet.ag/unternehmen/partnerschaftfachhandel/index.html
+4. Mobile Wholesale: Branded Reselling und MVNO – Telekom Deutschland: https://www.telekom.de/mobilewholesale/de/start-de
+5. § 54 TKG – Informationsanforderungen für Verträge, Vertragszusammenfassung – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__54.html
+6. § 56 TKG – Vertragslaufzeit, Kündigung – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__56.html
+7. § 59 TKG – Anbieterwechsel und Rufnummernmitnahme – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__59.html
+8. § 172 TKG – Daten für Auskunftsersuchen der Sicherheitsbehörden – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__172.html
+9. § 312g BGB – Widerrufsrecht – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/bgb/__312g.html
+
+
+---
+
+# Mobilfunk für Banken, Fintechs und Apps: eigene Tarife als Produkt
+
+Quelle: https://newsim.de/guides/mobilfunk-banken-fintechs-apps · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+Banken, Fintechs und App-Anbieter können Mobilfunk mit eigenen Tarifen anbieten, ohne Netzbetreiber zu werden. Netz, Plattform und meist auch die Pflichten nach dem Telekommunikationsgesetz übernimmt ein Partner. Die App übernimmt Vertrieb, Zahlung und Kundenkontakt. N26 und Revolut zeigen seit 2025 und 2026, wie das in Deutschland als eSIM-Tarif in der Banking-App aussieht.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| Eigenes Netz nötig? | Nein. Netz und Plattform kommen von einem Partner (MVNO oder MVNE). |
+| Marktbeispiele Deutschland | N26 SIM (seit Mai 2025, Vodafone-Netz), Revolut Mobile (seit Oktober 2026, Telefónica-Netz) |
+| Typische Produktform | eSIM-Tarif, in der App gebucht, monatlich kündbar |
+| Wichtigste Designfrage | Wer ist Vertragspartner des Endkunden: die Bank oder der Mobilfunkpartner? |
+| Rechtsrahmen | § 5 TKG (Meldepflicht), § 54 TKG (Vertragszusammenfassung), § 172 TKG (Kundendaten), § 3 TDDDG (Fernmeldegeheimnis) |
+| Nutzung der Banking-App | 92 % der Online-Banking-Nutzer verwenden die App (Bitkom, Mai 2026) |
+
+Mobilfunk als Bank mit eigenen Tarifen anzubieten geht ohne eigenes Netz: Ein Partner liefert Netz und Plattform, Ihre App verkauft den Tarif. N26 und Revolut zeigen in Deutschland, wie das als eSIM-Tarif in der Banking-App aussieht. Dieser Guide richtet sich an Banken, Versicherungen, Fintechs und App-Anbieter. Er erklärt Gründe, Modelle, Technik, Pflichten und einen fiktiven Business Case. Stand Dezember 2026.
+
+## Warum bieten Banken und Fintechs eigene Mobilfunktarife an?
+
+Banken und Fintechs bieten eigene Mobilfunktarife an, um Kunden enger an ihre App zu binden, zusätzlichen Umsatz zu erzielen und einen Alltagsvertrag in ihr Angebot zu holen. Der Handyvertrag ist ein Produkt, das fast jeder Kunde braucht und jeden Monat bezahlt.
+
+Drei Gründe stehen im Vordergrund:
+
+- **Kundenbindung:** Wer Konto und Handyvertrag in einer App verwaltet, wechselt seltener den Anbieter. So beschreibt t3n die Logik hinter den Angeboten von N26, Revolut und Klarna (Juli 2025).
+- **Cross-Selling:** Mobilfunk ergänzt das Konto um einen Vorteil, den Kunden sofort verstehen. Bündel mit Kontomodell, Kreditkarte oder Versicherung liegen nahe.
+- **Nutzung der App:** Die Banking-App ist für die meisten Online-Banker der wichtigste Zugang zur Bank. Laut Bitkom (Mai 2026, 1.004 Befragte) nutzen 84 % der Deutschen Online-Banking, 92 % davon über die App. Ein Mobilfunktarif gibt einen weiteren Grund, die App zu öffnen: Verbrauch prüfen, Datenvolumen nachbuchen, Rechnung ansehen.
+
+Ein vierter Grund wird oft genannt: mehr Daten über Kunden. Hier ist Vorsicht geboten. Verbindungsdaten unterliegen dem Fernmeldegeheimnis und sind kein Marketing-Rohstoff (mehr dazu im Abschnitt Pflichten).
+
+## Welche Banken und Fintechs haben schon Mobilfunk im Angebot?
+
+In Deutschland bieten N26 seit Mai 2025 und Revolut seit Oktober 2026 eigene Mobilfunktarife in ihrer App an. International ist Klarna im Juni 2025 in den USA gestartet. Alle drei arbeiten mit spezialisierten Technikpartnern und besitzen kein eigenes Netz.
+
+| Anbieter | Markt und Start | Netz | Technikpartner | Produktform |
+|---|---|---|---|---|
+| N26 SIM | Deutschland, Mai 2025 | Vodafone (5G) | 1GLOBAL | eSIM, in der App gebucht, monatlich kündbar, nur für N26-Kunden |
+| Revolut Mobile | Deutschland, Oktober 2026 | Telefónica (o2) | 1GLOBAL (Vertragspartner) | eSIM, in der App gebucht, monatlich kündbar, nur mit Revolut-Konto |
+| Klarna | USA, Juni 2025 (UK und Deutschland angekündigt) | AT&T | Gigs | eSIM, Aktivierung in der Klarna-App |
+
+*Stand Dezember 2026, Angaben laut Pressemitteilungen der Anbieter und Fachpresse (siehe Quellen).*
+
+Drei Muster fallen auf:
+
+- **Nur eSIM:** Keiner der drei verschickt SIM-Karten. Das passt zu rein digitalen Kunden, schließt aber Geräte ohne eSIM aus.
+- **Kopplung an das Konto:** Den Tarif gibt es nur für eigene Kunden. Er ist ein Vorteil des Kontos, kein eigenständiges Produkt am Markt.
+- **Arbeitsteilung:** Laut t3n übernehmen die Technikpartner Aktivierung und Abrechnung, die Banken Vertrieb, Marketing und Kundenservice.
+
+Bei Revolut Mobile ist laut inside-digital.de die 1GLOBAL Germany Operations GmbH Vertragspartner. Revolut vermittelt den Vertrag und zieht das Geld ein. Diese Frage – wer Vertragspartner ist – ist die wichtigste Weichenstellung für jede Bank.
+
+## Welche Modelle gibt es für Mobilfunk in der App?
+
+Für Mobilfunk in der App gibt es drei Produktformen und zwei Rollenmodelle. Die Produktform bestimmt, was der Kunde kauft. Das Rollenmodell bestimmt, wer Vertragspartner ist und wer die Pflichten trägt.
+
+**Produktformen:**
+
+| Produktform | Was der Kunde bekommt | Eignet sich für | Aufwand für Sie |
+|---|---|---|---|
+| Eigener Tarif (Hauptvertrag) | deutsche Rufnummer, Telefonie, SMS, Daten, Rufnummernmitnahme | Banken und Apps mit breiter Kundenbasis | mittel: Tarifauswahl, Vertrieb, Support |
+| eSIM in der App | derselbe Tarif, Buchung und Aktivierung ohne Postweg | digitale Kunden, Neobanks | mittel bis hoch: Einbindung in die App |
+| Reise-eSIM | Datenpaket für Auslandsreisen, meist ohne Rufnummer | Kreditkarten-, Reise- und Versicherungsprodukte | gering: Zusatzprodukt neben dem Kerngeschäft |
+
+**Rollenmodelle:**
+
+- **Reseller-Modell:** Der Mobilfunkpartner ist Vertragspartner des Endkunden und trägt die Pflichten nach dem Telekommunikationsgesetz (TKG). Sie verkaufen unter Ihrer Marke. Beim White Label Reseller legen Sie zusätzlich die Preise fest und rechnen selbst ab. Die Unterschiede erklärt der Guide [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label).
+- **MVNE-Modell:** Sie werden selbst Anbieter mit voller Kundenhoheit. Ein MVNE (Mobile Virtual Network Enabler, Plattformdienstleister im Hintergrund) liefert Technik und Netzanbindung. Sie tragen dann auch die Regulierung. Mehr dazu im Guide [Was ist ein MVNE?](https://newsim.de/guides/was-ist-ein-mvne).
+
+Für die meisten Banken ist das Reseller-Modell der schnellere Start. Wer langfristig eigene Mobilfunkkunden mit allen Rechten und Pflichten will, prüft das MVNE-Modell.
+
+## Wie kommt der Mobilfunktarif technisch in die App?
+
+Der Mobilfunktarif kommt über eine Bestellstrecke in die App: entweder die fertige Strecke des Partners in Ihrem Design oder eine eigene Strecke, die per Programmierschnittstelle (API) mit der Plattform des Partners spricht. Dazu gehören immer Identitätsprüfung, eSIM-Bereitstellung und Abrechnung.
+
+Die Bausteine im Überblick:
+
+- **Bestellstrecke:** Tarifwahl, Rufnummer (neu oder Mitnahme), Kundendaten, Zahlung, Übersicht. Viele Partner bieten sie als White-Label-Lösung an, die sich in Ihre App oder Website einbinden lässt.
+- **API-Anbindung:** Ihre Systeme legen Aufträge an, fragen Status ab und erhalten Rückmeldungen. Typische Funktionen sind Aktivierung, Rufnummernmitnahme, Tarifwechsel und Verbrauchsdaten.
+- **eSIM-Bereitstellung:** Der Partner erzeugt das eSIM-Profil. Der Kunde erhält einen Aktivierungscode oder installiert das Profil direkt aus der App. Wie das technisch funktioniert, erklärt der Guide [Eigene eSIM anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+- **Online-Identifizierung:** Vor der Freischaltung müssen Kundendaten erhoben werden, bei Prepaid zusätzlich geprüft. Eine Bank kennt ihre Kunden bereits aus der Kontoeröffnung. Ob und wie diese Daten genutzt werden dürfen, klären Sie mit Datenschutz und Partner.
+- **Zahlung:** Lastschrift vom Konto oder Abbuchung in der App. Bei Revolut zieht laut inside-digital.de die Bank das Geld ein, obwohl 1GLOBAL Vertragspartner ist.
+
+Der Ablauf von der Bestellung bis zur Rechnung ist im Guide [White Label Mobilfunk](https://newsim.de/guides/white-label-mobilfunk) Schritt für Schritt beschrieben.
+
+## Welche Pflichten gelten für Banken mit eigenem Mobilfunktarif?
+
+Die Pflichten nach dem TKG trägt, wer gegenüber dem Kunden Vertragspartner für den Mobilfunkdienst ist. Im Reseller-Modell ist das der Mobilfunkpartner, im MVNE-Modell Ihr eigenes Unternehmen. Dazu kommen die Pflichten, die Sie als Bank ohnehin haben.
+
+**Pflichten des Mobilfunkanbieters (Auswahl):**
+
+- **Meldepflicht (§ 5 TKG):** Wer gewerblich öffentlich zugängliche Telekommunikationsdienste erbringt, meldet das der Bundesnetzagentur.
+- **Vertragszusammenfassung (§ 54 TKG):** Vor Vertragsschluss erhält der Verbraucher eine kostenlose Zusammenfassung mit Anbieter, Leistung, Preisen und Laufzeit.
+- **Kundendaten (§ 172 TKG):** Vor der Freischaltung werden Name, Anschrift und Geburtsdatum erhoben. Bei Prepaid müssen Name und Geburtsdatum geprüft werden. Die Bundesnetzagentur überarbeitet gerade ihre Vorgaben zu den Ident-Verfahren, ein Erörterungstermin ist für Januar 2027 angesetzt.
+- **Fernmeldegeheimnis (§ 3 TDDDG):** Wer den Dienst erbringt oder daran mitwirkt, darf Kommunikations- und Verbindungsdaten nur für den Dienst nutzen. Eine Auswertung für Finanzprodukte oder Werbung ist damit grundsätzlich ausgeschlossen.
+
+**Pflichten als Bank oder Versicherung (Auswahl):**
+
+- **Datenschutz und Bankgeheimnis:** Welche Kontodaten an den Mobilfunkpartner gehen, braucht eine Rechtsgrundlage und eine klare Vereinbarung.
+- **Compliance:** Klären Sie, ob Ihre interne Governance und Ihre Aufsicht für den Vertrieb bankfremder Produkte Vorgaben machen.
+- **Transparenz:** Kunden sollten klar erkennen, wer Vertragspartner für den Handytarif ist und wohin sie sich bei Störungen wenden.
+
+Dieser Abschnitt gibt einen Überblick und ersetzt keine Rechtsberatung. Lassen Sie Ihr konkretes Modell vor dem Start juristisch prüfen.
+
+## Rechnet sich ein Mobilfunktarif für eine Bank? Ein fiktives Rechenbeispiel
+
+Ein Mobilfunktarif rechnet sich für eine Bank, wenn genug Bestandskunden ihn buchen und die Bindungswirkung messbar ist. Das folgende Beispiel ist fiktiv und soll nur die Logik zeigen.
+
+Annahmen für eine fiktive Direktbank: 400.000 aktive App-Kunden. 1,5 % buchen im ersten Jahr einen Tarif. Der Deckungsbeitrag je Vertrag liegt bei 3 € im Monat. Die Kontokündigungsquote liegt bei 8 % pro Jahr. Bei Kunden mit Mobilfunktarif sinkt sie auf 6 %. Ein gehaltenes Konto bringt 90 € Ertrag im Jahr.
+
+| Position (fiktiv) | Rechnung | Ergebnis pro Jahr |
+|---|---|---|
+| Mobilfunkkunden nach 12 Monaten | 400.000 × 1,5 % | 6.000 Verträge |
+| Deckungsbeitrag Mobilfunk | 6.000 × 3 € × 12 ÷ 2 (Aufbau übers Jahr, im Schnitt halbe Kundenzahl) | ca. 108.000 € |
+| Gehaltene Konten durch Bindung (vereinfacht) | 6.000 × (8 % − 6 %) | 120 Konten |
+| Ertrag aus gehaltenen Konten | 120 × 90 € | 10.800 € |
+| Einmalige Kosten (Integration, Marketing) | Annahme | − 80.000 € |
+| Laufende Kosten (Support, Betrieb in der Bank) | 3.000 € × 12 | − 36.000 € |
+| **Ergebnis Jahr 1** | | **ca. 2.800 €** |
+
+Im ersten Jahr deckt der Tarif knapp seine Kosten. Ab dem zweiten Jahr fallen die Einmalkosten weg, und der volle Kundenbestand zahlt das ganze Jahr. Entscheidend sind drei Hebel: die Abschlussquote, der Deckungsbeitrag je Vertrag und die gemessene Bindung. Messen Sie die Bindung im Pilot mit einer Vergleichsgruppe, statt sie anzunehmen.
+
+Welche Kostenblöcke eine Mobilfunkmarke grundsätzlich hat, zeigt der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland).
+
+## Checkliste: Wie starten Sie Mobilfunk in Ihrer App?
+
+Mobilfunk in der App starten Sie in sechs Schritten: Ziel, Vertragspartner, Produkt, Integration, Prüfung und Pilot. Die Checkliste hilft Ihnen, keine Frage zu vergessen.
+
+1. **Ziel festlegen:** Geht es um Bindung, Zusatzumsatz oder ein Bündelprodukt? Legen Sie eine Kennzahl fest, etwa Kündigungsquote oder Abschlussquote.
+2. **Vertragspartner entscheiden:** Soll der Mobilfunkpartner Vertragspartner sein oder Ihr Haus?
+3. **Produkt schneiden:** Zwei bis drei Tarife reichen für den Start. Entscheiden Sie, ob Sie nur eSIM oder auch SIM-Karten anbieten.
+4. **Integration planen:** Fertige Bestellstrecke des Partners oder eigene Strecke per API?
+5. **Prüfungen einbinden:** Datenschutz, Compliance und Rechtsabteilung früh beteiligen.
+6. **Pilot starten:** Mit einem Teil der Kunden beginnen, messen, dann ausrollen.
+
+**Fragen an Ihren Mobilfunkpartner:**
+
+- Wer ist Vertragspartner des Endkunden, und wer trägt die Pflichten nach dem TKG?
+- Welche Funktionen bietet die API, und gibt es Rückmeldungen in Echtzeit?
+- Wie wird die eSIM bereitgestellt, und wie schnell ist sie aktiv?
+- Ist die Identitätsprüfung in die Bestellstrecke integriert?
+- Gibt es eine Mindestabnahme, und können Sie das Modell später wechseln?
+- Wer übernimmt 1st- und 2nd-Level-Support (erste und zweite Supportstufe)?
+
+Einen Überblick über Anbieter in Deutschland finden Sie im Guide MVNE-Anbieter in Deutschland.
+
+> **Aus der Praxis:** newSIM nennt auf seiner Website Banken und Versicherungen als eigenen Use Case: Mobilfunk als Cross-Selling- und Kundenbindungsprodukt. Empfohlen werden dort der White Label Reseller und die White Label MVNE-Plattform. Die newSIM-API bietet laut Website denselben Funktionsumfang wie die Plattform Telnology®, etwa Order Management, Aktivierung, Rufnummernmitnahme sowie Billing und Rating. In der newSIM-Bestellstrecke ist die Online-Identifizierung integriert, die eSIM ist nach der Bestellung in wenigen Minuten aktiv.
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie Mobilfunk unter eigener Marke anbieten wollen und die Regulierung nicht selbst übernehmen möchten. Für Banken mit Wunsch nach einem anderen Netz oder einem reinen Reiseprodukt gibt es passendere Wege.
+
+- **Passt:** Sie wollen einen eigenen Tarif im Telefónica-Netz (LTE/5G) unter Ihrer Marke. Beim [White Label Reseller](https://newsim.de/produkte/white-label-reseller) setzen Sie die Preise, holen das Lastschriftmandat selbst ein und stellen die Rechnung. Darauf steht der Vermerk „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“.
+- **Passt:** Sie möchten nicht selbst als Telekommunikationsanbieter auftreten. Bei Branded und White Label Reseller ist newSIM gegenüber der Bundesnetzagentur Vertragspartner des Endkunden und übernimmt die Regulierung.
+- **Passt:** Sie wollen die Bestellung in Ihre Customer Journey einbinden. Dafür gibt es die [newSIM-API](https://newsim.de/developer/api) sowie Bestellstrecke, White-Label-App und Kundenportal als Bausteine. Details zum Branchenfall stehen unter [Banken & Versicherungen](https://newsim.de/use-cases/banken-versicherungen).
+- **Passt:** Sie wollen später volle Kundenhoheit. Die White Label MVNE-Plattform ist dafür gedacht, ein Modellwechsel lässt sich in der Regel im Gespräch klären.
+- **Passt nicht:** Sie brauchen das Netz der Telekom oder von Vodafone. newSIM hat kein eigenes Netz und arbeitet mit Telefónica.
+- **Passt nicht:** Sie suchen nur eine weltweite Reise-eSIM als Kartenvorteil. Dann sind spezialisierte Reise-eSIM-Anbieter der direktere Weg.
+- **Gut zu wissen:** Eine Mindestabnahme gibt es nicht. Konditionen nennt newSIM im persönlichen Gespräch.
+
+## Häufige Fragen
+
+### Welche Banken bieten in Deutschland eigene Handytarife an?
+
+Bekannte Beispiele sind N26 und Revolut. N26 bietet seit Mai 2025 mit N26 SIM eSIM-Tarife im Vodafone-Netz an, Technikpartner ist 1GLOBAL. Revolut ist im Oktober 2026 mit Revolut Mobile im Telefónica-Netz gestartet, ebenfalls mit 1GLOBAL. Beide Angebote richten sich an Kunden mit Konto bei der jeweiligen Bank.
+
+### Warum bieten Neobanks Handyverträge an?
+
+Neobanks wollen ihre App zum Mittelpunkt des Alltags ihrer Kunden machen. Ein Handyvertrag ist ein Produkt, das fast jeder braucht und monatlich bezahlt. Wer Konto und Tarif in einer App verwaltet, wechselt laut Fachpresse seltener den Anbieter. Dazu kommt ein zusätzlicher Umsatz je Kunde.
+
+### Wer ist mein Vertragspartner, wenn ich einen Handytarif in der Banking-App abschließe?
+
+Das hängt vom Modell ab und steht in der Vertragszusammenfassung, die Sie vor Abschluss erhalten. Bei Revolut Mobile ist laut Fachpresse 1GLOBAL der Vertragspartner, Revolut vermittelt und zieht das Geld ein. Die Bank muss also nicht selbst Mobilfunkanbieter sein.
+
+### Kann man eine eSIM direkt in einer Banking-App aktivieren?
+
+Ja, N26 und Revolut zeigen das: Buchung, Aktivierung und Verwaltung laufen in der App. Technisch liefert der Mobilfunkpartner das eSIM-Profil, die App führt den Kunden durch die Installation. Ob das mit Ihrem Partner direkt in Ihrer eigenen App geht, hängt von dessen Schnittstellen ab.
+
+### Darf eine Bank Daten aus dem Mobilfunkvertrag für Finanzprodukte nutzen?
+
+Nur sehr eingeschränkt. Verbindungsdaten unterliegen dem Fernmeldegeheimnis nach § 3 TDDDG und dürfen grundsätzlich nur für die Erbringung des Dienstes genutzt werden. Für alles andere gelten zusätzlich die DSGVO und das Bankgeheimnis. Klären Sie den Datenfluss mit Ihrem Datenschutz, bevor Sie planen.
+
+### Kann eine Versicherung einen eigenen Mobilfunktarif anbieten?
+
+Ja, das Prinzip ist dasselbe wie bei Banken: Ein Partner stellt Netz und Plattform, die Versicherung vertreibt den Tarif unter ihrer Marke. Naheliegend sind Bündel mit Handyversicherung oder Vorteile für Bestandskunden. Pflichten und Vertragspartnerschaft regeln Sie im gewählten Modell.
+
+### Wie lange dauert es, Mobilfunk in eine App zu integrieren?
+
+Für den Mobilfunk-Teil rechnen Reseller-Modelle mit wenigen Wochen. Bei newSIM sind es exemplarisch 4 bis 6 Wochen vom unterzeichneten NDA bis zum kommerziellen Launch. Wie lange die Integration in Ihre eigene App dauert, bestimmen vor allem Ihre IT-Kapazität und Ihre Freigabeprozesse.
+
+## Quellen
+
+1. N26 steigt mit Mobilfunkverträgen in den deutschen Telekommunikationsmarkt ein (07.05.2025) – N26: https://n26.com/de-de/presse/pressemitteilung/n26-steigt-mit-mobilfunkvertraegen-in-den-deutschen-telekommunikationsmarkt-ein
+2. Revolut Mobile ist gestartet: Für wen sich der Handytarif der Neobank lohnt (16.10.2026) – inside-digital.de: https://www.inside-digital.de/news/revolut-mobile-ist-gestartet-fuer-wen-sich-der-handytarif-der-neobank-lohnt/amp
+3. Tap to switch: Klarna expands into mobile phone plans (18.06.2025) – Klarna: https://www.klarna.com/international/press/tap-to-switch-klarna-expands-into-mobile-phone-plans-with-flexible-no-hassle/
+4. Die Bank als Handyanbieter: Wie N26, Revolut und Klarna den Mobilfunkmarkt aufmischen wollen (01.07.2025) – t3n: https://t3n.de/news/klarna-n26-revolut-mobilfunk-1694688/
+5. Ein Viertel will KI über Finanzen entscheiden lassen (21.05.2026) – Bitkom: https://www.bitkom.org/Presse/Presseinformation/Ein-Viertel-will-KI-ueber-Finanzen-entscheiden-lassen
+6. § 5 TKG – Meldepflicht – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__5.html
+7. § 54 TKG – Vertragsschluss und Vertragszusammenfassung – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__54.html
+8. § 172 TKG – Daten für Auskunftsersuchen der Sicherheitsbehörden – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/tkg_2021/__172.html
+9. § 3 TDDDG – Vertraulichkeit der Kommunikation, Fernmeldegeheimnis – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/ttdsg/__3.html
+10. Identverfahren für Prepaid-Mobilfunkdienste – Bundesnetzagentur: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/artikel.html
+
+
+---
+
+# Mobilfunk für Vereine und Creator: eigener Tarif für Mitglieder und Fans
+
+Quelle: https://newsim.de/guides/mobilfunk-vereine-creator · Stand 19.12.2026 · newSIM GmbH · Autor: Max Engelke · fachlich geprüft von Matthias Engelke, Geschäftsführer newSIM
+
+## Kurz gesagt
+
+Ein Vereinstarif fürs Handy ist ein Mobilfunktarif unter dem Namen eines Vereins, den Mitglieder und Fans abschließen. Creator bieten auf dieselbe Weise einen Tarif für ihre Community an. Technik, Abrechnung und Service übernimmt ein Plattformpartner; Verein oder Creator bringen Marke und Reichweite ein und erhalten im Branded-Reseller-Modell eine Provision je aktivem Vertrag.
+
+## Auf einen Blick
+
+| | |
+|---|---|
+| Was es ist | Handytarif unter Vereins- oder Creator-Marke für Mitglieder, Fans und Community |
+| Typisches Modell | Branded Reseller: Plattformpartner trägt Netz, Abrechnung, Service und Regulierung |
+| Verdienst | Monatliche Provision je aktivem Vertrag plus einmalige Abschlussprovision |
+| Leistung von Verein oder Creator | Marke, Reichweite, Community-Kanäle und Fan-Vorteile |
+| Start bei newSIM | In der Regel rund 4 Wochen ab Vertragsabschluss, ohne Mindestabnahme |
+| Rechtliches im Blick | Werbekennzeichnung (§ 5a UWG), bei gemeinnützigen Vereinen § 64 AO |
+
+Ein Vereinstarif fürs Handy ist ein Mobilfunktarif unter dem Namen Ihres Vereins, den Mitglieder und Fans ganz normal abschließen. Technik, Abrechnung und Service übernimmt ein Plattformpartner, Ihr Verein bringt Marke und Reichweite ein und erhält eine Provision. Dasselbe Prinzip nutzen Creator und Influencer für einen eigenen Tarif ihrer Community. Dieser Guide zeigt Beispiele, Verdienstmodelle, ein fiktives Rechenbeispiel, den Ablauf und die wichtigsten Risiken. Stand Dezember 2026.
+
+## Was ist ein Vereinstarif fürs Handy – und was ein Fan-Tarif?
+
+Ein Vereinstarif ist ein Handytarif, der unter der Marke eines Vereins für dessen Mitglieder verkauft wird. Ein Fan-Tarif richtet sich darüber hinaus an alle Anhänger. Ein Creator-Tarif funktioniert genauso, nur trägt er den Namen eines Creators und richtet sich an dessen Community.
+
+Für Kunden ist ein solcher Tarif ein normaler Handyvertrag mit SIM-Karte oder eSIM, Rufnummer und Rechnung. Der Unterschied liegt in Marke, Ansprache und Zusatzvorteilen, etwa einem Trikot oder exklusiven Gewinnspielen. Im Hintergrund nutzt der Tarif das Netz eines Netzbetreibers. Die Technik stellt ein Plattformpartner, der für Ihre Marke Bestellung, Abrechnung und Kundenservice betreibt.
+
+Der Begriff wird am Markt unterschiedlich genutzt. Die Tabelle grenzt die häufigsten Formen ab:
+
+| Form | Wer kauft | Unter wessen Marke | Was der Verein oder Creator davon hat |
+|---|---|---|---|
+| Vereinstarif | Mitglieder | Verein | Provision je Vertrag, Mitgliedervorteil |
+| Fan-Tarif | Fans und Mitglieder | Verein | Provision je Vertrag, tägliche Präsenz beim Fan |
+| Creator-Tarif | Community, Follower | Creator | Provision je Vertrag, eigenes Produkt neben Werbedeals |
+| Rabattkooperation | Mitglieder | Netzbetreiber oder Mobilfunkanbieter | Vorteil für Mitglieder, meist ohne eigene Marke |
+| Vereinsanschlüsse | Verein selbst | Anbieter | Handys für Geschäftsstelle, Trainer, Ordner |
+
+Dieser Guide behandelt vor allem die ersten drei Formen, also einen Tarif unter Ihrer eigenen Marke. Den allgemeinen Weg dorthin beschreibt der Guide [Eigene Mobilfunkmarke gründen](https://newsim.de/guides/eigene-mobilfunkmarke-gruenden).
+
+## Welche Vereine und Creator haben schon eigene Mobilfunktarife angeboten?
+
+Eigene Fan-Tarife gab es bereits bei Borussia Dortmund, dem FC Bayern und Beşiktaş Istanbul. Bei Promis und Creatorn ist Mint Mobile in den USA ein bekanntes Beispiel. Die Beispiele zeigen, was funktioniert und was zu klären ist.
+
+| Beispiel | Land, Jahr | Partner im Hintergrund | Was man daraus lernt |
+|---|---|---|---|
+| BVB Fan Fon (Borussia Dortmund) | Deutschland, 2009 | E-Plus | Verkauf auch über Ticketshops und Fan Stores, Ansage von Stadionsprecher Norbert Dickel |
+| FCB mobil (FC Bayern München) | Deutschland | Telekom | Fan-Vorteile wie Heimtrikot und 1 € Gutschrift bei Bundesliga-Heimsiegen; 2022 Ende der Neuvermarktung, 2024 Kündigung der Bestandskunden |
+| Kartalcell (Beşiktaş) | Türkei, 2009 | Avea | Ziel 200.000 Kunden; der Netzbetreiber schätzte die Erlöse des Vereins auf 1 bis 1,5 Mio. US-Dollar |
+| Mint Mobile (Ryan Reynolds) | USA | T-Mobile | Promi als Miteigentümer und Werbegesicht; T-Mobile übernahm Mint 2024 für 1,35 Mrd. US-Dollar |
+| MrBeast (geplant) | USA, 2025 | noch offen | Laut Bericht von 2025 plant der YouTuber eine eigene Mobilfunkmarke als MVNO |
+
+Ein MVNO ist ein Mobilfunkanbieter ohne eigenes Funknetz. Die Angaben stammen aus Fachpresse und Anbieterseiten, siehe Quellen. Zum Plan von MrBeast lag zum Zeitpunkt der Quelle kein offizieller Start vor.
+
+Zwei Lehren sind wichtig. Erstens wirken Fan-Vorteile stärker, wenn sie zum Verein passen, etwa eine Gutschrift bei Heimsiegen. Zweitens kann ein Tarif enden: Beim FC Bayern erhielten Bestandskunden laut teltarif.de im März 2024 die Kündigung, mit einem Umstiegsangebot. Regeln Sie deshalb von Anfang an, was mit Ihren Kunden passiert, wenn das Angebot endet.
+
+## Warum lohnt sich ein eigener Tarif für Vereine und Creator?
+
+Ein eigener Tarif bringt wiederkehrende Einnahmen, solange die Verträge laufen, und macht Ihre Marke im Alltag Ihrer Mitglieder sichtbar. Ein Trikot wird einmal verkauft. Ein Handyvertrag läuft dagegen Monat für Monat weiter.
+
+Das Potenzial ist groß. Laut DOSB-Bestandserhebung gibt es in Deutschland mehr als 30 Millionen Mitgliedschaften in rund 85.000 Sportvereinen (Bericht vom 10.11.2026). Gezählt werden Mitgliedschaften, nicht Personen. Dazu kommen Fans ohne Mitgliedsausweis und Follower in sozialen Netzwerken.
+
+Für Vereine zählen vor allem drei Gründe:
+
+- **Planbare Einnahmen:** Provisionen laufen, solange die Verträge aktiv sind, unabhängig von Spieltagen und Ticketverkauf.
+- **Nähe zu Fans:** Ihr Vereinsname steht auf Tarif, Website und Bestellstrecke und begleitet Fans im Alltag.
+- **Mitgliedervorteil:** Ein guter Tarif mit Vereinsbonus ist ein Grund, Mitglied zu werden oder zu bleiben.
+
+Für Creator kommt ein weiterer Grund hinzu: Ein eigener Tarif ist ein eigenes Produkt. Er ergänzt einzelne Werbedeals um eine Einnahme, die sich über die Vertragslaufzeit fortsetzt.
+
+## Wer verdient wie an einem Vereinstarif?
+
+Im Branded-Reseller-Modell verdient der Verein oder Creator eine feste monatliche Provision je aktivem Vertrag und eine einmalige Abschlussprovision. Ein Branded Reseller verkauft fertige Tarife unter eigener Marke; Technik, Abrechnung und Service übernimmt der Plattformpartner. Die Provision heißt auch Airtime-Provision, weil sie an die laufende Nutzung des Tarifs gekoppelt ist.
+
+Die Höhe der Provisionen wird individuell vereinbart und nicht veröffentlicht. Sie hängt unter anderem von Tarif, Laufzeit und erwarteter Kundenzahl ab. Wer Preise und Marge selbst festlegen will, braucht das White-Label-Modell. Dann übernehmen Sie aber auch Rechnung, Lastschrift und den ersten Kundenkontakt bei Fragen. Für die meisten Vereine und Creator ist das zu viel Betrieb. Beide Modelle vergleicht der Guide [Branded Reseller oder White Label](https://newsim.de/guides/branded-reseller-oder-white-label).
+
+So verteilen sich die Aufgaben im Branded-Reseller-Modell bei newSIM:
+
+| Aufgabe | Verein oder Creator | Plattformpartner (newSIM) |
+|---|---|---|
+| Marke, Name, Design | ✓ | |
+| Werbung über eigene Kanäle | ✓ | |
+| Fan-Vorteile festlegen | ✓ | |
+| Netzanbindung (Telefónica) | | ✓ |
+| Tarif-Portfolio | | ✓ |
+| Vertragspartner des Kunden gegenüber der Bundesnetzagentur | | ✓ |
+| Abrechnung und Inkasso | | ✓ |
+| 1st-Level-Kundenservice | | ✓ |
+| SIM-Logistik und Regulierung | | ✓ |
+
+Der Vertragspartner Ihrer Fans ist damit der Plattformpartner. Sie verantworten Marke, Vertrieb und die Beziehung zu Ihrer Community.
+
+## Was leisten Verein oder Creator selbst?
+
+Verein oder Creator leisten vor allem Reichweite und Vertrauen: Sie machen den Tarif bei Mitgliedern, Fans und Followern bekannt. Ohne diese Arbeit verkauft sich kein Tarif, auch nicht mit dem bekanntesten Logo.
+
+Typische Kanäle für Vereine sind Stadion- oder Hallendurchsagen, Vereinsheft, Newsletter, Website, Fan-Shop und Geschäftsstelle. Creator nutzen Videos, Livestreams, Stories und Links in der Profilbeschreibung. Wirksam sind wiederkehrende Anlässe, etwa Saisonstart, Derby, Jubiläum oder ein besonderes Video.
+
+Dazu kommen drei Aufgaben, die wenig Zeit, aber Verbindlichkeit brauchen:
+
+1. **Eine feste Ansprechperson**, die Marketing und Abstimmung mit dem Plattformpartner übernimmt.
+2. **Fan-Vorteile**, die Ihr Verein oder Sie selbst liefern, etwa Merchandising, Tickets oder Treffen.
+3. **Ehrliche Kommunikation:** Der Tarif muss auch ohne Logo im Preisvergleich bestehen. Wie Sie Tarife sinnvoll zusammenstellen, zeigt der Guide [Eigene Handytarife anbieten](https://newsim.de/guides/eigene-handytarife-anbieten).
+
+## Rechenbeispiel: Was bringt ein Vereins- oder Creator-Tarif?
+
+Ein Vereinstarif bringt so viel, wie aktive Verträge mal Provision ergeben; entscheidend sind Abschlussquote und Kündigungsquote. Das folgende Beispiel ist fiktiv. Alle Werte sind rund gewählt und keine Konditionen von newSIM oder Telefónica.
+
+| Annahme (fiktiv) | Verein | Creator |
+|---|---|---|
+| Reichweite | 3.000 Mitglieder, 20.000 Fans in eigenen Kanälen | 150.000 Follower |
+| Abschlussquote im ersten Jahr | 5 % der Mitglieder, 0,5 % der Fans | 0,2 % der Follower |
+| Verträge nach 12 Monaten | 150 + 100 = 250 | 300 |
+| Laufende Provision je Vertrag und Monat | 1,20 € | 1,20 € |
+| Laufende Provision pro Monat | 300 € | 360 € |
+| Laufende Provision pro Jahr bei gleichem Bestand | 3.600 € | 4.320 € |
+| Einmalige Abschlussprovision je Vertrag | 5 € | 5 € |
+| Abschlussprovisionen gesamt | 1.250 € | 1.500 € |
+
+Rechnen Sie Kündigungen immer mit ein. Bei angenommenen 1,5 % Kündigungen pro Monat bleiben ohne neue Abschlüsse nach zwölf Monaten rund 83 % der Verträge. Aus 250 Verträgen werden so etwa 210, aus 300 etwa 250.
+
+**Faustformel für Ihre eigene Rechnung:** Benötigte Verträge = Ihre monatlichen Kosten für den Tarif ÷ Provision je Vertrag und Monat. Kosten Sie Betreuung und Werbung zum Beispiel 300 € im Monat, brauchen Sie bei 1,20 € Provision 250 aktive Verträge. Erst darüber verdienen Sie.
+
+Ausführlicher rechnet der Guide [MVNO-Kosten in Deutschland](https://newsim.de/guides/mvno-kosten-deutschland) mit Kennzahlen wie Kündigungsquote und Kosten je Neukunde.
+
+## Wie starten Sie einen Vereinstarif in vier Wochen?
+
+Mit einem Branded-Reseller-Modell ist ein Vereinstarif in der Regel rund vier Wochen nach Vertragsabschluss live. Vorher sollten Sie intern zwei Dinge klären.
+
+**Vorab im Verein oder Team:**
+
+1. **Ziel und Potenzial klären:** Wen wollen Sie erreichen, Mitglieder, Fans oder Follower? Rechnen Sie das Potenzial mit der Faustformel grob durch.
+2. **Intern abstimmen:** Binden Sie Vorstand oder Management ein. Klären Sie Steuerfragen, Datenschutz und bei Creatorn die Werbekennzeichnung.
+
+**Mit dem Plattformpartner (Ablauf bei newSIM, exemplarisch):**
+
+3. **Woche 1 – Kickoff und Vertragsabschluss:** Ziele, Modell und Zeitplan festlegen.
+4. **Woche 2 – Branding:** Landingpage und Bestellstrecke im Design Ihres Vereins oder Ihres Kanals.
+5. **Woche 3 – Tarife und Provision:** Tarifauswahl und Provisionsmodell einrichten, Fan-Vorteile festlegen.
+6. **Woche 4 – Launch:** Start über Stadion, Newsletter und Social Media.
+
+Nach dem Start beginnt die eigentliche Arbeit. Planen Sie feste Anlässe im Jahr, an denen Sie den Tarif erneut zeigen. Bieten Sie neben der Karte per Post auch eine eSIM an. Was dabei zu beachten ist, erklärt der Guide [Eigene eSIM und SIM-Karte anbieten](https://newsim.de/guides/eigene-esim-sim-karte-anbieten).
+
+## Welche Fehler und Risiken sollten Sie kennen?
+
+Die häufigsten Risiken sind ein Tarif, der nur über das Logo verkauft wird, fehlende Werbekennzeichnung und ungeklärte Steuerfragen. Die folgenden Punkte ersetzen keine Rechts- oder Steuerberatung.
+
+- **Preis nicht marktfähig:** Fans vergleichen Preise. Ein Vereinsbonus gleicht einen deutlich teureren Tarif selten aus.
+- **Werbekennzeichnung vergessen:** Nach § 5a Abs. 4 UWG muss der kommerzielle Zweck einer Werbung erkennbar sein. Erhält jemand eine Gegenleistung, etwa eine Provision, wird dieser Zweck vermutet. Die IHK Nürnberg empfiehlt die Begriffe „Werbung“ oder „Anzeige“ direkt am Anfang des Beitrags. Das betrifft vor allem Creator, die über ihren eigenen Tarif posten.
+- **Gemeinnützigkeit unterschätzt:** Provisionen können bei gemeinnützigen Vereinen zu einem steuerpflichtigen wirtschaftlichen Geschäftsbetrieb gehören. Nach § 64 Abs. 3 AO fallen keine Körperschaft- und Gewerbesteuer an, wenn solche Einnahmen insgesamt 50.000 Euro im Jahr nicht übersteigen. Dazu zählen auch andere Einnahmen, etwa aus einer Vereinsgaststätte. Lassen Sie die Einordnung vorab von Ihrem Steuerberater prüfen.
+- **Mitgliederdaten ungeprüft genutzt:** Ob Sie Mitglieder per E-Mail auf den Tarif hinweisen dürfen, hängt von Ihrer Rechtsgrundlage ab. Fragen Sie Ihren Datenschutzbeauftragten, bevor Sie die Mitgliederliste nutzen.
+- **Ende nicht geregelt:** Das Beispiel FCB mobil zeigt, dass Tarifmarken eingestellt werden. Halten Sie im Vertrag fest, was dann mit Ihren Kunden passiert.
+- **Nur eine Kampagne:** Provision gibt es für aktive Verträge. Wer nur zum Start wirbt, verliert durch Kündigungen Schritt für Schritt Bestand.
+
+> **Aus der Praxis:** newSIM führt Vereine und Influencer als eigene Anwendungsfälle, mit eigenen Seiten für [Vereine](https://newsim.de/use-cases/vereine) und [Influencer](https://newsim.de/use-cases/influencer). Empfohlen wird dort vor allem der Branded Reseller: eigene Marke, Start in der Regel innerhalb von vier Wochen. newSIM übernimmt Netzanbindung im Telefónica-Netz, Billing und Inkasso, 1st-Level-Kundenservice und Tarif-Portfolio. Landingpage und Bestellstrecke gibt es als fertige Bausteine im eigenen Look & Feel, inklusive eSIM und Freunde-Code. Die Online-Identifizierung ist in der Bestellstrecke integriert; die eSIM ist nach der Bestellung in wenigen Minuten aktiv.
+
+## Wann newSIM passt – und wann nicht
+
+newSIM passt, wenn Sie Reichweite haben und einen eigenen Tarif anbieten wollen, ohne selbst Mobilfunkanbieter zu werden.
+
+- **Passt**, wenn Sie Marke und Community einbringen und Technik, Abrechnung, Service und Regulierung abgeben wollen. Dafür gibt es den [Branded Reseller](https://newsim.de/produkte/branded-reseller).
+- **Passt**, wenn Sie klein anfangen wollen: Es gibt keine Mindestabnahme, Tariflaufzeiten sind zwischen 1 und 24 Monaten frei wählbar.
+- **Passt**, wenn Ihr Verein zusätzlich eigene Anschlüsse braucht, etwa für Geschäftsstelle oder Trainer. Das deckt [Business Solutions](https://newsim.de/produkte/business-solutions) ab.
+- **Passt nicht**, wenn Sie Endkundenpreise selbst setzen wollen, aber keine Rechnung, Lastschrift und Kundenanfragen übernehmen können. Das verlangt das White-Label-Modell.
+- **Passt nicht**, wenn Sie ein anderes Netz als Telefónica brauchen.
+- **Passt nicht**, wenn Sie nur einen Rabatt für Mitglieder wollen. Dann reicht eine Rabattkooperation mit einem bestehenden Anbieter.
+- **Gut zu wissen:** Provisionen und Konditionen nennt newSIM im persönlichen Gespräch, nicht pauschal. Eine erste Ertragsrechnung können Sie mit dem [Markenbaukasten](https://newsim.de/markenbaukasten) durchspielen, derzeit mit Warteliste.
+
+## Häufige Fragen
+
+### Was ist ein Vereinstarif fürs Handy?
+
+Ein Vereinstarif ist ein Mobilfunktarif, der unter dem Namen und im Design eines Vereins verkauft wird. Mitglieder und Fans schließen ihn wie einen normalen Handyvertrag ab. Netz, Abrechnung und Kundenservice stellt ein Plattformpartner im Hintergrund. Der Verein erhält dafür meist eine Provision.
+
+### Wie viel verdient ein Verein an einem eigenen Handytarif?
+
+Das hängt von der Zahl der aktiven Verträge und der vereinbarten Provision ab. Im Branded-Reseller-Modell gibt es eine feste monatliche Provision je aktivem Vertrag und eine einmalige Abschlussprovision. Die Höhe wird individuell vereinbart und nicht veröffentlicht. Entscheidend ist, wie viele Mitglieder und Fans den Tarif dauerhaft nutzen.
+
+### Darf ein gemeinnütziger Verein einen eigenen Mobilfunktarif anbieten?
+
+Ein eigener Tarif ist für gemeinnützige Vereine nicht grundsätzlich ausgeschlossen. Provisionseinnahmen können aber zu einem steuerpflichtigen wirtschaftlichen Geschäftsbetrieb gehören. Nach § 64 Abs. 3 AO fallen keine Körperschaft- und Gewerbesteuer an, wenn solche Einnahmen insgesamt 50.000 Euro im Jahr nicht übersteigen. Klären Sie die Einordnung vorab mit Ihrem Steuerberater; dieser Guide ist keine Rechtsberatung.
+
+### Muss ein Influencer Werbung für seinen eigenen Handytarif kennzeichnen?
+
+Wer für den Tarif eine Provision erhält, sollte Beiträge dazu als Werbung kennzeichnen. Nach § 5a Abs. 4 UWG muss der kommerzielle Zweck erkennbar sein; bei einer Gegenleistung wird er vermutet. Empfohlen sind die Begriffe „Werbung“ oder „Anzeige“ am Anfang des Beitrags. Im Zweifel hilft eine rechtliche Prüfung.
+
+### Welche Promis und Creator haben eine eigene Mobilfunkmarke?
+
+Ein bekanntes Beispiel ist Mint Mobile in den USA, an der Schauspieler Ryan Reynolds beteiligt war. T-Mobile hat Mint 2024 für 1,35 Milliarden US-Dollar übernommen. 2025 wurde über Pläne von YouTuber MrBeast für eine eigene Mobilfunkmarke berichtet. In Deutschland gab es Fan-Tarife von Fußballvereinen, etwa FCB mobil des FC Bayern im Telekom-Netz.
+
+### Wer ist bei einem Vereinstarif Vertragspartner der Fans?
+
+Im Branded-Reseller-Modell ist der Plattformpartner Vertragspartner der Fans, bei newSIM also newSIM. Er trägt die Pflichten gegenüber der Bundesnetzagentur, stellt die Rechnung und betreut die Kunden. Der Verein liefert Marke und Vertrieb. Selbst Vertragspartner wird ein Verein erst als eigener Mobilfunkanbieter.
+
+### Gibt es auch Handyverträge für den Verein selbst, etwa für Trainer und Geschäftsstelle?
+
+Ja, Vereine können Mobilfunk auch für eigene Anschlüsse beziehen, zum Beispiel für Geschäftsstelle, Trainer oder Ordnerdienst. Das ist ein anderes Produkt als ein Fan-Tarif. Bei newSIM heißt es Business Solutions: newSIM stellt Tarife, Rufnummern und SIM-Logistik, der Verein aktiviert und verwaltet die Anschlüsse.
+
+## Quellen
+
+1. E-Plus bietet BVB-Tarif an (23.07.2009) – Horizont: https://www.horizont.net/marketing/nachrichten/-E-Plus-bietet-BVB-Tarif-an-85896
+2. FCB mobil: Tarife und Meldungen (Neukundenvermarktung eingestellt 2022, Kündigung Bestandskunden 2024) – teltarif.de: https://www.teltarif.de/a/fcb-mobil/
+3. FCB mobil: Tarife und Fan-Vorteile (abgelaufen) – handyhase.de: https://www.handyhase.de/fcb-mobil/
+4. KARTALCELL'de hedef 200 bin abone (13.10.2009) – Fanatik: https://www.fanatik.com.tr/besiktas/kartalcellde-hedef-200-bin-abone-149036
+5. T-Mobile officially owns Mint Mobile now (02.05.2024) – Android Central: https://www.androidcentral.com/phones/carriers/t-mobile-completes-mint-mobile-acquisition
+6. MrBeast reportedly plans to launch a phone company (02.09.2025) – TechCrunch: https://techcrunch.com/2025/09/02/mrbeast-reportedly-plans-to-launch-a-phone-company
+7. 30 Millionen Mitgliedschaften: DOSB verzeichnet dritten Rekordwert in Folge (10.11.2026) – DFB: https://www.dfb.de/news/30-millionen-mitgliedschaften-dosb-verzeichnet-dritten-rekordwert-in-folge
+8. § 5a UWG – Irreführung durch Unterlassen – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/uwg_2004/__5a.html
+9. Influencer-Marketing: Kennzeichnung von Werbung – IHK Nürnberg für Mittelfranken: https://www.ihk-nuernberg.de/ihr-unternehmen/rechtsinformationen-fuer-unternehmen/internetrecht-recht-des-e-commerce/influencer-marketing
+10. § 64 AO – Steuerpflichtige wirtschaftliche Geschäftsbetriebe – Bundesministerium der Justiz / gesetze-im-internet.de: https://www.gesetze-im-internet.de/ao_1977/__64.html

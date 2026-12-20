@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke#article",
+      "headline": "Eigenmarke für den Mobilfunk-Fachhandel: mehr als nur Provision",
+      "description": "Mobilfunkshop mit eigener Marke: Wie Fachhändler neben Provisionen laufend verdienen. Modelle, Ablauf im Laden, eSIM und ein fiktives Rechenbeispiel.",
+      "abstract": "Ein Mobilfunkshop mit eigener Marke verkauft neben den Tarifen der Netzbetreiber eigene SIM-only-Tarife unter seinem Namen. Netz, Plattform, Abrechnung und Regulierung liefert ein Plattformpartner im Hintergrund. Der Händler berät, aktiviert und verlängert im Laden und verdient laufend an jedem aktiven Vertrag, nicht nur einmalig beim Abschluss. Vertragspartner des Endkunden bleibt in den Reseller-Modellen in der Regel der Plattformpartner.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke",
+      "image": "https://newsim.de/og/guides/mobilfunk-fachhandel-eigenmarke.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "Mobilfunkshop eigene Marke",
+        "Handyladen eigener Tarif",
+        "Fachhändler Eigenmarke",
+        "Händlerkonzept",
+        "Mobilfunk Fachhandel Eigenmarke",
+        "Handyshop eigene Tarife",
+        "Eigenmarke Mobilfunk Händler"
+      ],
+      "citation": [
+        "https://www.vzhh.de/presse/mobilfunkvertraege-besser-online-als-im-handy-shop-abschliessen",
+        "https://www.teltarif.de/mobilfunk/vertragsverlaengerung.html",
+        "https://www.freenet.ag/unternehmen/partnerschaftfachhandel/index.html",
+        "https://www.telekom.de/mobilewholesale/de/start-de",
+        "https://www.gesetze-im-internet.de/tkg_2021/__54.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__56.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__59.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.gesetze-im-internet.de/bgb/__312g.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kann ein Handyladen einen eigenen Tarif anbieten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Ein Handyladen braucht dafür kein eigenes Netz und keine eigene Technik. Er arbeitet mit einem Plattformpartner, der Netzanbindung, Abrechnung und Regulierung übernimmt. Der Laden verkauft die Tarife unter seinem Namen, als Branded Reseller mit fertigen Tarifen oder als White Label Reseller mit eigenen Preisen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf ich neben einer Eigenmarke weiter Tarife der Netzbetreiber verkaufen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Regel ja, die Eigenmarke ist als Ergänzung gedacht. Entscheidend sind Ihre bestehenden Vertriebsverträge mit Netzbetreibern oder Distributoren. Prüfen Sie dort Exklusivitäts- und Wettbewerbsklauseln, bevor Sie eine eigene Marke starten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verdiene ich mit einer Eigenmarke nur beim Vertragsabschluss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Typisch für eine Eigenmarke ist eine laufende Provision je aktivem Vertrag und Monat, zusätzlich zur einmaligen Abschlussprovision. Der laufende Anteil wächst mit Ihrem Kundenbestand. Die konkreten Beträge hängen vom Modell und vom Anbieter ab; newSIM nennt sie im persönlichen Gespräch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich eine eSIM direkt im Laden aktivieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, wenn das Smartphone des Kunden eSIM-fähig ist und der Plattformpartner eSIM anbietet. Bei newSIM ist die Online-Identifizierung in die Bestellstrecke eingebaut, die eSIM ist danach in wenigen Minuten aktiv. Der Kunde kann den Laden also mit funktionierendem Anschluss verlassen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie verkaufe ich ein Smartphone zu einem SIM-only-Tarif?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie verkaufen Gerät und Tarif getrennt. Das Smartphone kommt aus Ihrem eigenen Sortiment, die Marge daran bleibt bei Ihnen. Der Tarif der Eigenmarke läuft als SIM-only-Vertrag ohne Gerät, eine Finanzierung des Geräts organisieren Sie gegebenenfalls separat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Haben Kunden bei einem Vertrag im Laden ein Widerrufsrecht?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein gesetzliches Widerrufsrecht gibt es bei Fernabsatzverträgen und bei Verträgen außerhalb von Geschäftsräumen (§ 312g BGB). Ein Vertrag, der im Laden unterschrieben wird, fällt in der Regel nicht darunter. Umso wichtiger sind eine klare Beratung und die Vertragszusammenfassung vor der Unterschrift. Dieser Hinweis ist keine Rechtsberatung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist ein Händlerkonzept im Mobilfunk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ein Händlerkonzept ist ein fertiges Paket, mit dem Fachhändler Mobilfunk unter eigener Marke verkaufen. Es umfasst Tarife, Ertragsmodell, Plattform, Schulung und Material für den Laden. Bei newSIM baut es auf dem Branded Reseller auf und wird Januar und Februar 2027 auf einer Partner-Roadshow vorgestellt."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Eigenmarke für den Mobilfunk-Fachhandel",
+          "item": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke#howto",
+      "name": "Eigenmarke im Mobilfunkshop starten: Schritt für Schritt",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ausgangslage prüfen: monatliche Abschlüsse und Verlängerungen zählen, bestehende Vertriebsverträge auf Exklusivität prüfen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Modell wählen: Branded Reseller mit fertigen Tarifen oder White Label Reseller mit eigenen Preisen, Rechnung und 1st-Level-Service."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Marke festlegen: Name, Logo und Domain wählen und vorab auf bestehende Markenrechte prüfen lassen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Tarife auswählen: wenige, klar unterscheidbare Tarife für die eigene Stammkundschaft festlegen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Laden und Team vorbereiten: Werbematerial, Schulung zu Aktivierung, eSIM, Rufnummernmitnahme und Vertragszusammenfassung."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Starten und messen: Abschlüsse, aktiven Bestand, Kündigungsquote und Verlängerungen jeden Monat auswerten."
+        }
+      ]
+    }
+  ]
+}

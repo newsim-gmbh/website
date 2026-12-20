@@ -1,0 +1,190 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/white-label-mobilfunk#article",
+      "headline": "White Label Mobilfunk: So funktioniert es vom Checkout bis zur Rechnung",
+      "description": "White Label Mobilfunk Schritt für Schritt: Bestellung, Ident, eSIM, Rufnummernmitnahme, Rechnung und Lastschrift. Wer macht was, was zeigt die Rechnung?",
+      "abstract": "White Label Mobilfunk heißt: Sie verkaufen Handytarife unter Ihrer Marke, ein Plattformpartner liefert Netz, Abrechnungssystem und Regulierung. Als White Label Reseller setzen Sie die Preise, holen das Lastschriftmandat ein und stellen die Rechnung. Vertragspartner des Endkunden bleibt der Plattformpartner. Ein Auftrag läuft in acht Schritten von der Bestellung über Ident, eSIM und Rufnummernmitnahme bis zu Rechnung und Service.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/white-label-mobilfunk",
+      "image": "https://newsim.de/og/guides/white-label-mobilfunk.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "White Label Mobilfunk",
+        "White Label SIM",
+        "Mobilfunk unter eigener Marke",
+        "White Label Tarife",
+        "White Label Reseller",
+        "Mobilfunk White Label Anbieter",
+        "Customer Ownership",
+        "Commercial Ownership",
+        "Mobilfunkrechnung eigene Marke"
+      ],
+      "citation": [
+        "https://www.gesetze-im-internet.de/tkg_2021/__54.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__59.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__61.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__62.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/artikel.html",
+        "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr/serviceangebot/sepa/glaeubiger-identifikationsnummer",
+        "https://www.gesetze-im-internet.de/bgb/__675x.html",
+        "https://www.gesetze-im-internet.de/bgb/__312j.html",
+        "https://breko-eg.de/breko-white-label-mobilfunk/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/white-label-mobilfunk#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was bedeutet White Label Mobilfunk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White Label Mobilfunk bedeutet, dass ein Unternehmen Handytarife unter seiner eigenen Marke verkauft, ohne ein eigenes Netz zu betreiben. Netzanbindung, Abrechnungssystem und Regulierung kommen von einem Plattformpartner im Hintergrund. Der Kunde sieht nur die Marke des Unternehmens: in Bestellstrecke, App, Rechnung und Hotline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist eine White Label SIM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine White Label SIM ist eine SIM-Karte oder eSIM, die unter der Marke eines Anbieters ohne eigenes Netz verkauft wird. Technisch funktioniert sie im Netz eines Netzbetreibers, bei newSIM im Telefónica-Netz. Ob Karte oder Verpackung mit Ihrem Logo bedruckt werden, klären Sie mit Ihrem Plattformpartner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer stellt beim White Label Mobilfunk die Rechnung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Modell White Label Reseller stellen Sie die Rechnung unter Ihrer Marke und ziehen den Betrag per Lastschrift ein. Die Abrechnungsdaten liefert das System des Plattformpartners. Beim Branded Reseller übernimmt dagegen der Plattformpartner Rechnung und Inkasso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet „im Namen und für Rechnung“ auf einer Handyrechnung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Vermerk zeigt, dass der Rechnungssteller nicht selbst Vertragspartner für die Mobilfunkleistung ist, sondern für ein anderes Unternehmen abrechnet. Beim White Label Reseller von newSIM lautet er „Mobilfunkdienstleistung im Namen und für Rechnung der newSIM GmbH“. Die Marke und die Preise gehören dem Reseller, Vertragspartner gegenüber der Bundesnetzagentur ist newSIM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich für White Label Mobilfunk eine Gläubiger-ID?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, wenn Sie als White Label Reseller selbst per SEPA-Lastschrift einziehen. Die Gläubiger-Identifikationsnummer vergibt in Deutschland die Deutsche Bundesbank. Zusätzlich muss Ihre Bank dem Lastschrifteinzug zustimmen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert, wenn ein Kunde die Lastschrift zurückbucht?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eine autorisierte SEPA-Basislastschrift kann der Kunde innerhalb von acht Wochen ohne Begründung zurückholen. Sie brauchen deshalb einen Prozess für Rücklastschriften mit Zahlungserinnerung und Mahnung. Eine Sperre wegen Zahlungsverzugs ist nach § 61 TKG erst ab 100 Euro Rückstand und nach schriftlicher Ankündigung mit zwei Wochen Vorlauf zulässig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer kümmert sich bei einer White-Label-Marke um die Rufnummernmitnahme?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Den technischen Ablauf der Rufnummernmitnahme übernimmt in der Regel der Plattformpartner, bei newSIM End-to-End. Ihre Bestellstrecke muss dafür Name, Anschrift, Geburtsdatum und Rufnummer genau so erfassen, wie sie beim bisherigen Anbieter hinterlegt sind. Weichen die Daten ab, scheitert die Mitnahme."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "White Label Mobilfunk",
+          "item": "https://newsim.de/guides/white-label-mobilfunk"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/white-label-mobilfunk#howto",
+      "name": "White Label Mobilfunk: ein Kundenauftrag vom Checkout bis zur Rechnung",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Bestellung: Der Kunde wählt in Ihrer Bestellstrecke Tarif, Rufnummer, SIM-Form und Zahlungsweise und erteilt das Lastschriftmandat."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Vertragsinformation: Der Kunde erhält die Vertragszusammenfassung und bestellt über einen eindeutig beschrifteten Bestellbutton."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Daten und Identität: Name, Anschrift und Geburtsdatum werden vor der Freischaltung erhoben, bei Prepaid zusätzlich geprüft."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Bereitstellung: Die Plattform stellt das eSIM-Profil bereit oder versendet die SIM-Karte und schaltet den Anschluss frei."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Rufnummernmitnahme: Die bisherige Nummer wird am vereinbarten Tag übertragen, spätestens am folgenden Arbeitstag."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Nutzung und Rating: Die Plattform erfasst Verbindungsdaten und bewertet sie nach dem gebuchten Tarif."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Rechnung und Lastschrift: Sie stellen die Monatsrechnung unter Ihrer Marke und ziehen den Betrag per SEPA-Lastschrift ein."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 8,
+          "name": "Service: Ihr Team beantwortet Kundenanfragen im 1st Level, technische Fälle gehen an den 2nd Level des Plattformpartners."
+        }
+      ]
+    }
+  ]
+}

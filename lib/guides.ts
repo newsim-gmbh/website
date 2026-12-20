@@ -84,6 +84,12 @@ export const GUIDE_ORDER = [
   "branded-reseller-oder-white-label",
   "eigene-handytarife-anbieten",
   "eigene-esim-sim-karte-anbieten",
+  "was-ist-ein-mvne",
+  "white-label-mobilfunk",
+  "mobilfunk-stadtwerke-glasfaser",
+  "mobilfunk-fachhandel-eigenmarke",
+  "mobilfunk-banken-fintechs-apps",
+  "mobilfunk-vereine-creator",
 ] as const;
 
 export function slugifyHeading(text: string): string {
@@ -113,8 +119,20 @@ function assertGuideIsClean(slug: string, raw: string) {
   }
 }
 
-function renderBodyHtml(markdown: string): string {
+/**
+ * Links auf noch nicht freigegebene Guides (z. B. Entwurf mvne-anbieter-deutschland)
+ * dürfen keinen 404 erzeugen: das <a> fällt weg, der Linktext bleibt als reiner Text stehen.
+ * Sobald der Ziel-Guide freigegeben ist, erscheint der Link beim nächsten Build automatisch wieder.
+ */
+function stripUnapprovedGuideLinks(html: string, approvedSlugs: readonly string[]): string {
+  return html.replace(/<a href="\/guides\/([a-z0-9-]+)">([\s\S]*?)<\/a>/g, (match, slug: string, text: string) =>
+    approvedSlugs.includes(slug) ? match : text
+  );
+}
+
+function renderBodyHtml(markdown: string, approvedSlugs: readonly string[] = []): string {
   let html = marked.parse(markdown, { gfm: true, async: false }) as string;
+  html = stripUnapprovedGuideLinks(html, approvedSlugs);
 
   // H2-Überschriften bekommen Sprung-IDs (für Inhaltsverzeichnis + Scroll-Spy).
   html = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner) => {
@@ -157,6 +175,7 @@ function loadGuideFile(slug: string): { frontmatter: Record<string, unknown>; bo
 
 function toGuide(slug: string, frontmatter: Record<string, unknown>, body: string): Guide {
   const fm = frontmatter as Record<string, never>;
+  const approvedSlugs = getApprovedSlugs();
   return {
     slug,
     title: fm.title,
@@ -178,10 +197,10 @@ function toGuide(slug: string, frontmatter: Record<string, unknown>, body: strin
     faq: fm.faq ?? [],
     howTo: fm.howTo,
     sources: fm.sources ?? [],
-    related: fm.related ?? [],
+    related: ((fm.related ?? []) as string[]).filter((s) => approvedSlugs.includes(s)),
     productLinks: fm.productLinks ?? [],
     cta: fm.cta,
-    bodyHtml: renderBodyHtml(body),
+    bodyHtml: renderBodyHtml(body, approvedSlugs),
     toc: extractToc(body),
     // draftNotes bewusst nicht übernommen — darf nie gerendert werden.
   };
@@ -212,4 +231,11 @@ export function getGuidesForProductPath(path: string, limit = 3): Guide[] {
   return getAllApprovedGuides()
     .filter((g) => g.productLinks.includes(path))
     .slice(0, limit);
+}
+
+/** "Passende Guides" aus einer festen, explizit vorgegebenen Slug-Liste (z. B. Use-Case-Seiten, Welle 2). Nicht freigegebene Slugs fallen weg. */
+export function getGuidesBySlugs(slugs: string[]): Guide[] {
+  return slugs
+    .map((slug) => getGuide(slug))
+    .filter((g): g is Guide => g !== null);
 }
