@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps#article",
+      "headline": "Mobilfunk für Banken, Fintechs und Apps: eigene Tarife als Produkt",
+      "description": "Mobilfunk für Banken, Fintechs und Apps: eigene Tarife ohne eigenes Netz. Modelle, eSIM in der App, TKG-Pflichten, Marktbeispiele und Rechenbeispiel.",
+      "abstract": "Banken, Fintechs und App-Anbieter können Mobilfunk mit eigenen Tarifen anbieten, ohne Netzbetreiber zu werden. Netz, Plattform und meist auch die Pflichten nach dem Telekommunikationsgesetz übernimmt ein Partner. Die App übernimmt Vertrieb, Zahlung und Kundenkontakt. N26 und Revolut zeigen seit 2025 und 2026, wie das in Deutschland als eSIM-Tarif in der Banking-App aussieht.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps",
+      "image": "https://newsim.de/og/guides/mobilfunk-banken-fintechs-apps.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "Mobilfunk Bank eigene Tarife",
+        "Neobank Mobilfunk",
+        "Fintech eSIM",
+        "Mobilfunk in der App",
+        "Banking-App Handytarif",
+        "Mobilfunk Versicherung",
+        "Mobilfunk als Cross-Selling"
+      ],
+      "citation": [
+        "https://n26.com/de-de/presse/pressemitteilung/n26-steigt-mit-mobilfunkvertraegen-in-den-deutschen-telekommunikationsmarkt-ein",
+        "https://www.inside-digital.de/news/revolut-mobile-ist-gestartet-fuer-wen-sich-der-handytarif-der-neobank-lohnt/amp",
+        "https://www.klarna.com/international/press/tap-to-switch-klarna-expands-into-mobile-phone-plans-with-flexible-no-hassle/",
+        "https://t3n.de/news/klarna-n26-revolut-mobilfunk-1694688/",
+        "https://www.bitkom.org/Presse/Presseinformation/Ein-Viertel-will-KI-ueber-Finanzen-entscheiden-lassen",
+        "https://www.gesetze-im-internet.de/tkg_2021/__5.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__54.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.gesetze-im-internet.de/ttdsg/__3.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/IdentverfahrenPrepaid/artikel.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welche Banken bieten in Deutschland eigene Handytarife an?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bekannte Beispiele sind N26 und Revolut. N26 bietet seit Mai 2025 mit N26 SIM eSIM-Tarife im Vodafone-Netz an, Technikpartner ist 1GLOBAL. Revolut ist im Oktober 2026 mit Revolut Mobile im Telefónica-Netz gestartet, ebenfalls mit 1GLOBAL. Beide Angebote richten sich an Kunden mit Konto bei der jeweiligen Bank."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum bieten Neobanks Handyverträge an?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neobanks wollen ihre App zum Mittelpunkt des Alltags ihrer Kunden machen. Ein Handyvertrag ist ein Produkt, das fast jeder braucht und monatlich bezahlt. Wer Konto und Tarif in einer App verwaltet, wechselt laut Fachpresse seltener den Anbieter. Dazu kommt ein zusätzlicher Umsatz je Kunde."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer ist mein Vertragspartner, wenn ich einen Handytarif in der Banking-App abschließe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom Modell ab und steht in der Vertragszusammenfassung, die Sie vor Abschluss erhalten. Bei Revolut Mobile ist laut Fachpresse 1GLOBAL der Vertragspartner, Revolut vermittelt und zieht das Geld ein. Die Bank muss also nicht selbst Mobilfunkanbieter sein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann man eine eSIM direkt in einer Banking-App aktivieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, N26 und Revolut zeigen das: Buchung, Aktivierung und Verwaltung laufen in der App. Technisch liefert der Mobilfunkpartner das eSIM-Profil, die App führt den Kunden durch die Installation. Ob das mit Ihrem Partner direkt in Ihrer eigenen App geht, hängt von dessen Schnittstellen ab."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf eine Bank Daten aus dem Mobilfunkvertrag für Finanzprodukte nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur sehr eingeschränkt. Verbindungsdaten unterliegen dem Fernmeldegeheimnis nach § 3 TDDDG und dürfen grundsätzlich nur für die Erbringung des Dienstes genutzt werden. Für alles andere gelten zusätzlich die DSGVO und das Bankgeheimnis. Klären Sie den Datenfluss mit Ihrem Datenschutz, bevor Sie planen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann eine Versicherung einen eigenen Mobilfunktarif anbieten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, das Prinzip ist dasselbe wie bei Banken: Ein Partner stellt Netz und Plattform, die Versicherung vertreibt den Tarif unter ihrer Marke. Naheliegend sind Bündel mit Handyversicherung oder Vorteile für Bestandskunden. Pflichten und Vertragspartnerschaft regeln Sie im gewählten Modell."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange dauert es, Mobilfunk in eine App zu integrieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für den Mobilfunk-Teil rechnen Reseller-Modelle mit wenigen Wochen. Bei newSIM sind es exemplarisch 4 bis 6 Wochen vom unterzeichneten NDA bis zum kommerziellen Launch. Wie lange die Integration in Ihre eigene App dauert, bestimmen vor allem Ihre IT-Kapazität und Ihre Freigabeprozesse."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mobilfunk für Banken, Fintechs und Apps",
+          "item": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps#howto",
+      "name": "Mobilfunk mit eigenen Tarifen in einer Bank- oder Fintech-App starten",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ziel festlegen: Kundenbindung, Zusatzumsatz oder Bündelprodukt – und eine messbare Kennzahl dazu."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Vertragspartner entscheiden: Mobilfunkpartner (Reseller-Modell) oder eigene Rolle als Anbieter (MVNE-Modell)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Produkt schneiden: zwei bis drei Tarife, eSIM und SIM-Karte oder nur eSIM, optional Reise-eSIM."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Integration planen: Bestellstrecke des Partners einbinden oder eigene Strecke per API bauen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Datenschutz, Compliance und Rechtsprüfung einbinden: Datenflüsse, Vertragszusammenfassung, Ident-Verfahren."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Pilot mit einem Teil der Kunden starten, Kennzahlen messen, dann ausrollen."
+        }
+      ]
+    }
+  ]
+}

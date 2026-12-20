@@ -5,7 +5,7 @@
       "@type": "CollectionPage",
       "@id": "https://newsim.de/guides#page",
       "name": "Guides: Eigene Mobilfunkmarke, MVNO, eSIM & Tarife | newSIM",
-      "description": "Praxis-Guides für Unternehmen, die eigene Mobilfunkprodukte anbieten wollen: MVNO, Kosten, Modelle, eigene Tarife und eSIM – auf Deutsch, mit Quellen.",
+      "description": "Praxis-Guides für eigene Mobilfunkprodukte: MVNO, MVNE, Kosten, Modelle, Tarife, eSIM und Branchen wie Stadtwerke, Handel und Apps – mit Quellen.",
       "url": "https://newsim.de/guides",
       "inLanguage": "de-DE",
       "isPartOf": {
@@ -32,6 +32,24 @@
         },
         {
           "@id": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/was-ist-ein-mvne#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/white-label-mobilfunk#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps#article"
+        },
+        {
+          "@id": "https://newsim.de/guides/mobilfunk-vereine-creator#article"
         }
       ]
     },
@@ -79,6 +97,42 @@
           "position": 7,
           "url": "https://newsim.de/guides/eigene-esim-sim-karte-anbieten",
           "name": "Eigene eSIM anbieten: eSIM und SIM-Karte unter eigener Marke"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://newsim.de/guides/was-ist-ein-mvne",
+          "name": "Was ist ein MVNE? Aufgaben, Auswahl und 10 Fragen an Ihren Anbieter"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://newsim.de/guides/white-label-mobilfunk",
+          "name": "White Label Mobilfunk: So funktioniert es vom Checkout bis zur Rechnung"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser",
+          "name": "Mobilfunk für Stadtwerke und Glasfaseranbieter: Quad Play mit eigener Marke"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "url": "https://newsim.de/guides/mobilfunk-fachhandel-eigenmarke",
+          "name": "Eigenmarke für den Mobilfunk-Fachhandel: mehr als nur Provision"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://newsim.de/guides/mobilfunk-banken-fintechs-apps",
+          "name": "Mobilfunk für Banken, Fintechs und Apps: eigene Tarife als Produkt"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "url": "https://newsim.de/guides/mobilfunk-vereine-creator",
+          "name": "Mobilfunk für Vereine und Creator: eigener Tarif für Mitglieder und Fans"
         }
       ]
     },

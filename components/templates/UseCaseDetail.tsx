@@ -10,12 +10,20 @@ import { PhoneMockup } from "../PhoneMockup";
 import { RevealGroup, revealItem, Reveal } from "../Reveal";
 import { Icon } from "../Icon";
 import { FaqAccordion } from "../FaqAccordion";
+import { RelatedGuides } from "../guides/RelatedGuides";
 import type { UseCase } from "@/lib/content";
+import type { Guide } from "@/lib/guides";
 import { useLocale } from "@/lib/i18n/context";
 import { useStrings } from "@/lib/i18n/strings";
 import { basePath } from "@/lib/basePath";
 
-export function UseCaseDetail({ useCase }: { useCase: UseCase }) {
+export function UseCaseDetail({
+  useCase,
+  relatedGuides = [],
+}: {
+  useCase: UseCase;
+  relatedGuides?: Pick<Guide, "slug" | "title" | "summary">[];
+}) {
   const { content } = useLocale();
   const { models, site } = content;
   const t = useStrings().useCaseDetail;
@@ -351,6 +359,14 @@ export function UseCaseDetail({ useCase }: { useCase: UseCase }) {
             <Reveal delay={0.1} className="mt-10 max-w-3xl">
               <FaqAccordion items={useCase.faq} />
             </Reveal>
+          </Container>
+        </section>
+      )}
+
+      {relatedGuides.length > 0 && (
+        <section className="bg-background pb-20 sm:pb-28">
+          <Container>
+            <RelatedGuides guides={relatedGuides} />
           </Container>
         </section>
       )}

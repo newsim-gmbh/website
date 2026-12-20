@@ -1,10 +1,10 @@
 {
   "url": "https://newsim.de/guides",
   "seoTitle": "Guides: Eigene Mobilfunkmarke, MVNO, eSIM & Tarife | newSIM",
-  "metaDescription": "Praxis-Guides für Unternehmen, die eigene Mobilfunkprodukte anbieten wollen: MVNO, Kosten, Modelle, eigene Tarife und eSIM – auf Deutsch, mit Quellen.",
+  "metaDescription": "Praxis-Guides für eigene Mobilfunkprodukte: MVNO, MVNE, Kosten, Modelle, Tarife, eSIM und Branchen wie Stadtwerke, Handel und Apps – mit Quellen.",
   "eyebrow": "newSIM Guides",
   "h1": "Wissen für Ihre eigene Mobilfunkmarke.",
-  "lead": "Praxis-Guides für Unternehmen, die eigene Mobilfunkprodukte anbieten wollen: MVNO, Kosten, Modelle, eigene Tarife und eSIM – auf Deutsch, mit Quellen und fachlich geprüft.",
+  "lead": "Praxis-Guides für Unternehmen, die eigene Mobilfunkprodukte anbieten wollen: MVNO, Kosten, Modelle, eigene Tarife, eSIM und Lösungen für Ihre Branche – auf Deutsch, mit Quellen und fachlich geprüft.",
   "searchPlaceholder": "Guides durchsuchen, z. B. „MVNO Kosten“",
   "popular": [
     [
@@ -57,7 +57,8 @@
     "Marke gründen",
     "Grundlagen",
     "Modelle & Kosten",
-    "Tarife & SIM"
+    "Tarife & SIM",
+    "Branchen"
   ],
   "faq": [
     {
@@ -88,7 +89,7 @@
     },
     {
       "term": "MVNE",
-      "guide": "mvno-mvne-mvna-unterschied"
+      "guide": "was-ist-ein-mvne"
     },
     {
       "term": "MVNA",
@@ -113,6 +114,14 @@
     {
       "term": "White Label Reseller",
       "guide": "branded-reseller-oder-white-label"
+    },
+    {
+      "term": "White Label Mobilfunk",
+      "guide": "white-label-mobilfunk"
+    },
+    {
+      "term": "Quad Play",
+      "guide": "mobilfunk-stadtwerke-glasfaser"
     },
     {
       "term": "Customer Ownership",

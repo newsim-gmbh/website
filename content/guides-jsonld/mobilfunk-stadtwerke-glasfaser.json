@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser#article",
+      "headline": "Mobilfunk für Stadtwerke und Glasfaseranbieter: Quad Play mit eigener Marke",
+      "description": "Mobilfunk für Stadtwerke und Glasfaseranbieter: Bündelmodelle, Branded oder White Label, Zeitplan und fiktive Rechnung für Quad Play mit Ihrer Marke.",
+      "abstract": "Mobilfunk für Stadtwerke und Glasfaseranbieter heißt: Sie verkaufen Handytarife unter Ihrer eigenen Marke und bündeln sie mit Glasfaser, Telefonie und TV zum Quad Play. Ein eigenes Mobilfunknetz brauchen Sie dafür nicht. Netz, Plattform und Regulierung liefert ein Partner im Hintergrund. Als Reseller sind Sie in wenigen Wochen am Markt und sprechen zuerst Ihre Bestandskunden an.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser",
+      "image": "https://newsim.de/og/guides/mobilfunk-stadtwerke-glasfaser.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "Mobilfunk Stadtwerke",
+        "Glasfaser Mobilfunk Bundle",
+        "ISP Mobilfunk anbieten",
+        "Quad Play",
+        "Mobilfunk für Glasfaseranbieter",
+        "Stadtwerke Handytarif",
+        "BREKO White Label Mobilfunk",
+        "Open Access Glasfaser"
+      ],
+      "citation": [
+        "https://brekoverband.de/wp-content/uploads/2026/09/BREKO_Marktanalyse_2026.pdf",
+        "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf",
+        "https://breko-eg.de/breko-white-label-mobilfunk/",
+        "https://www.gesetze-im-internet.de/tkg_2021/__66.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__56.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__155.html",
+        "https://www.telekom.de/magenta-eins",
+        "https://www.vodafone.de/privat/gigakombi.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum bieten Stadtwerke Mobilfunk an?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stadtwerke und regionale Glasfaseranbieter ergänzen mit Mobilfunk ihr Angebot aus Internet, Telefonie und TV. So können sie Kunden alles aus einer Hand anbieten, wie es nationale Anbieter tun. Mobilfunk soll Kunden binden und zusätzlichen Umsatz im Bestand bringen. Ein eigenes Funknetz ist dafür nicht nötig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist Quad Play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quad Play ist ein Paket aus vier Diensten: Internet, Festnetztelefonie, Fernsehen und Mobilfunk. Triple Play umfasst nur die ersten drei. Laut Bundesnetzagentur nutzten Ende 2025 rund 1,6 Mio. Kundinnen und Kunden Angebote mit vier Diensten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Können Stadtwerke Mobilfunk auch außerhalb ihres Glasfasergebiets verkaufen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Mobilfunk ist nicht an Ihr Leitungsnetz gebunden. Mit einem Partner im Telefónica-Netz sind Ihre Tarife bundesweit nutzbar. Sie können damit auch Kunden gewinnen, die noch keinen Glasfaseranschluss von Ihnen haben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist BREKO White Label Mobilfunk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BREKO White Label Mobilfunk ist ein Angebot der BREKO eG für ihre Mitglieder. Netzbetreiber im Verband können damit Mobilfunk unter eigener Marke anbieten, umgesetzt mit newSIM im Telefónica-Netz. Zur Wahl stehen Branded Reseller und White Label Reseller. Mitglieder erhalten Vorzugskonditionen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet Open Access für Glasfaseranbieter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Access heißt, dass andere Anbieter über Ihr Glasfasernetz eigene Produkte verkaufen. In öffentlich geförderten Netzen ist ein offener Netzzugang nach § 155 TKG vorgeschrieben, sonst geschieht das meist über Kooperationen. Für Sie bedeutet das: Nicht mehr die Leitung allein entscheidet, sondern das Gesamtangebot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann der Kunde bei Glasfaser und Mobilfunk im Bündel alles zusammen kündigen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt von der Vertragsgestaltung ab. Liegt ein Paketvertrag nach § 66 TKG vor, gelten zentrale Kundenschutzregeln für alle Bestandteile, und ein Sonderkündigungsrecht kann das ganze Paket erfassen. Laufen Glasfaser und Mobilfunk als getrennte Verträge mit Kombi-Vorteil, ist die Lage anders. Lassen Sie Ihre Bündel rechtlich prüfen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie können Stadtwerke Kunden bis zum Glasfaseranschluss versorgen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mit Mobile Broadband: Der Kunde erhält einen 5G-Router mit SIM-Karte und surft über das Mobilfunknetz, bis sein Glasfaseranschluss aktiv ist. newSIM bietet dafür die Lösung „Flying Start Glasfaser“ mit SIM-Only-Tarifen über 300 oder 500 GB an. So beginnt die Kundenbeziehung schon vor der Aktivierung."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mobilfunk für Stadtwerke und Glasfaseranbieter",
+          "item": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/mobilfunk-stadtwerke-glasfaser#howto",
+      "name": "Mobilfunk als Stadtwerk oder Glasfaseranbieter einführen",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Bestand analysieren: Zahl der Glasfaserkunden, Haushalte im Ausbaugebiet, Vertriebskanäle und Kundencenter erfassen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Bündel und Modell festlegen: Kombi-Vorteil, Tarifportfolio und Modell (Branded oder White Label Reseller) bestimmen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Vertragsbasis schaffen: NDA für Vertrag und API, Angebot zu Tarifen und Provisionen (Woche 0–1)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Tarife, Endkundenpreise, Provisionen und Bestellstrecke festlegen (Woche 2–3)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Onboarding: Webportal einrichten, Systemschulung zu Plattform und API (Woche 3–4)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Launch: Kundencenter und Vertrieb zu Aktivierung und Kundenprozessen schulen, Bestandskunden ansprechen (Woche 4–6)."
+        }
+      ]
+    }
+  ]
+}

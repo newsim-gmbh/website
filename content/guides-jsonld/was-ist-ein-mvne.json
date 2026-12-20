@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://newsim.de/guides/was-ist-ein-mvne#article",
+      "headline": "Was ist ein MVNE? Aufgaben, Auswahl und 10 Fragen an Ihren Anbieter",
+      "description": "Was ist ein MVNE? Was er liefert, welche Arten es gibt, welche Pflichten bei Ihnen bleiben – plus 10 Fragen, die Sie jedem MVNE vor dem Vertrag stellen.",
+      "abstract": "Ein MVNE (Mobile Virtual Network Enabler) ist ein Technikdienstleister, der Mobilfunkmarken ohne eigenes Netz die Plattform im Hintergrund liefert: Abrechnung, SIM und eSIM, Rufnummernmitnahme und Netzanbindung. Er verkauft nur an Unternehmen. Bei der Auswahl zählt vor allem, wer Vertragspartner des Endkunden ist, welches Netz dahintersteht und wie Sie später wieder herauskommen.",
+      "inLanguage": "de-DE",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://newsim.de/guides/was-ist-ein-mvne",
+      "image": "https://newsim.de/og/guides/was-ist-ein-mvne.png",
+      "author": {
+        "@type": "Person",
+        "name": "Max Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        }
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Matthias Engelke",
+        "worksFor": {
+          "@id": "https://newsim.de/#organization"
+        },
+        "jobTitle": "Geschäftsführer"
+      },
+      "publisher": {
+        "@id": "https://newsim.de/#organization"
+      },
+      "keywords": [
+        "MVNE",
+        "was ist ein MVNE",
+        "Mobile Virtual Network Enabler",
+        "MVNE Plattform",
+        "MVNE Anbieter Deutschland",
+        "MVNE auswählen",
+        "MVNE Checkliste",
+        "MVNE Kernnetz",
+        "MVNO Enabler"
+      ],
+      "citation": [
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_np.pdf?__blob=publicationFile&v=2",
+        "https://en.wikipedia.org/wiki/Mobile_virtual_network_enabler",
+        "https://www.gesetze-im-internet.de/tkg_2021/__59.html",
+        "https://www.gesetze-im-internet.de/tkg_2021/__172.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Meldepflicht/start.html",
+        "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/Autom_Auskunftsverfahren/start.html",
+        "https://www.telefonica.de/partners/partner-models-and-mvno.html",
+        "https://www.vodafone.de/business/carrier-services/",
+        "https://breko-eg.de/breko-white-label-mobilfunk/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://newsim.de/guides/was-ist-ein-mvne#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Braucht ein MVNE ein eigenes Kernnetz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Sinne des IMSI-Nummernplans der Bundesnetzagentur ja: Dort ist ein MVNE ein Vorleistungsanbieter mit eigenem Kernnetz, aber ohne Funknetz. Nur dann kann er eigene SIM-Kennungen (IMSI-Blöcke) erhalten. Im Marktsprachgebrauch heißen auch Plattformanbieter MVNE, die Kernnetz-Funktionen beim Netzbetreiber nutzen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen MVNE und MVNA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der MVNE liefert Technik und Prozesse, also Plattform, Abrechnung, SIM-Verwaltung und Netzanbindung. Der MVNA (Mobile Virtual Network Aggregator) kauft Netzleistung im Großhandel und verkauft sie an kleinere Anbieter weiter. Der eine ist Technikdienstleister, der andere Großhändler. In der Praxis übernimmt ein Anbieter oft beide Rollen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist „MVNO in a Box“ dasselbe wie ein MVNE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "„MVNO in a Box“ ist ein Marketingbegriff für ein fertig gebündeltes MVNE-Angebot, meist mit Plattform, Tarifen, Bestellstrecke und Service. Ein fester Leistungsumfang ist damit nicht verbunden. Lassen Sie sich deshalb schriftlich geben, welche Bausteine enthalten sind und wer welche Pflichten trägt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wer ist bei einem MVNE Vertragspartner des Endkunden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt vom Modell ab. Nutzen Sie eine MVNE-Plattform als eigener MVNO, sind Sie Vertragspartner des Endkunden und tragen die Pflichten nach TKG. Im Reseller-Modell ist es in der Regel der Enabler oder Diensteanbieter im Hintergrund. Klären Sie das vor Vertragsschluss schriftlich."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann man den MVNE später wechseln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, aber ein Wechsel ist aufwendig und sollte vorab im Vertrag geregelt sein. Wichtig sind Datenexport, Übergabe der Kundenverträge und der Umgang mit Rufnummern. Wechselt dabei auch das Netz oder der Block der SIM-Kennungen, brauchen Ihre Kunden in der Regel neue SIM-Karten oder eSIM-Profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was sollte im Vertrag mit einem MVNE stehen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mindestens: Leistungsumfang je Baustein, Customer und Commercial Ownership, Service-Level mit Verfügbarkeit und Reaktionszeiten, Mindestabnahme oder deren Verzicht, Laufzeit und Kündigung sowie Exit-Regeln mit Datenexport. Dazu gehört eine klare Aufteilung der regulatorischen Pflichten. Lassen Sie den Entwurf rechtlich prüfen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Pflichten gegenüber der Bundesnetzagentur bleiben beim MVNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wer selbst öffentlich zugängliche Telekommunikationsdienste erbringt, muss das nach § 5 TKG melden. Dazu kommen unter anderem Bestandsdaten vor der Freischaltung, Anbieterwechsel und Rufnummernmitnahme sowie das automatisierte Auskunftsverfahren. Ein MVNE kann die Technik dafür liefern, die rechtliche Verantwortung bleibt aber beim Anbieter. Diese Antwort ist keine Rechtsberatung."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "newsim.de",
+          "item": "https://newsim.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://newsim.de/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Was ist ein MVNE? Aufgaben, Auswahl und 10 Fragen an Ihren Anbieter",
+          "item": "https://newsim.de/guides/was-ist-ein-mvne"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://newsim.de/guides/was-ist-ein-mvne#howto",
+      "name": "Einen MVNE in fünf Schritten auswählen",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Rolle festlegen: Wollen Sie selbst Vertragspartner des Endkunden sein oder als Reseller starten?"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Netz festlegen: Netzqualität in Ihrer Region und benötigte Technik wie 5G und eSIM prüfen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Longlist bilden: drei bis fünf MVNE oder Enabler auswählen, die zu Rolle und Netz passen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Allen Anbietern dieselben 10 Fragen stellen und die Antworten schriftlich vergleichen."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Portal und API vorführen lassen, ein Referenzgespräch führen und den Vertragsentwurf auf Service-Level und Exit prüfen."
+        }
+      ]
+    }
+  ]
+}
